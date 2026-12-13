@@ -75,27 +75,33 @@ td.job-name summary{font-size:15.5px}
 <header>
 <div class="eyebrow">HermesTam Runtime · .240 美股投資助手</div>
 <h1>每日運行報告</h1>
-<div class="sub">更新：2026-12-13 00:47 HKT · 資料來源：.240 Hermes cron 系統，每日自動同步一次</div>
-<div class="verdict warn">今日有 1 個 job 出錯：Cron Jobs 自動備份至 Gitea。其餘全部正常。</div>
+<div class="sub">更新：2026-12-14 00:47 HKT · 資料來源：.240 Hermes cron 系統，每日自動同步一次</div>
+<div class="verdict warn">今日有 2 個 job 出錯：投資助理_本地Git備份、Cron Jobs 自動備份至 Gitea。其餘全部正常。</div>
 <div class="stats">
 <div class="stat"><b>39</b><span>Job 總數</span></div>
 <div class="stat"><b>37</b><span>啟用中</span></div>
-<div class="stat"><b style="color:var(--ok)">36</b><span>最近運行正常</span></div>
-<div class="stat"><b style="color:var(--err)">1</b><span>最近出錯</span></div>
+<div class="stat"><b style="color:var(--ok)">35</b><span>最近運行正常</span></div>
+<div class="stat"><b style="color:var(--err)">2</b><span>最近出錯</span></div>
 </div>
 </header>
 <main>
 <section class="attention-sec"><h2>今日要留意</h2><div class="attention err">
-  <div class="att-title"><span class="dot err"></span><span>Cron Jobs 自動備份至 Gitea</span><span class="badge err">出錯</span></div>
-  <div class="att-err">Script exited with code 1
+  <div class="att-title"><span class="dot err"></span><span>投資助理_本地Git備份</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Script exited with code 127
 stderr:
-/home/jasonckfan/.hermes/scripts/backup_cron_jobs.sh: line 17: cd: /home/jasonckfan/backup-repos/jason-investment-agent-code: No such file or directory</div>
-  <div class="att-meta">最後運行 12-12 23:39 · 下次 12-13 09:00 · 頻率 <code>0 9 * * *</code></div>
+/home/jasonckfan/.hermes/scripts/backup_investment_agent_git.sh: line 24: git: command not found</div>
+  <div class="att-meta">最後運行 12-13 14:06 · 下次 12-14 09:15 · 頻率 <code>15 9 * * *</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>Cron Jobs 自動備份至 Gitea</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Script exited with code 127
+stderr:
+/home/jasonckfan/.hermes/scripts/backup_cron_jobs.sh: line 69: git: command not found</div>
+  <div class="att-meta">最後運行 12-13 14:05 · 下次 12-14 09:00 · 頻率 <code>0 9 * * *</code></div>
 </div></section>
 <section><h2>今日市場報告</h2><p class="sec-note">以下係今日最新嘅市場報告，按最近更新排序，直接睇得，唔使逐個撳開。</p><article class="article">
-  <div class="art-head"><h3>美股科技股新聞推送</h3><span class="art-time">最後更新 12-13 00:00</span></div>
-  <div class="art-meta">頻率 <code>0 */2 * * *</code> · 下次 12-13 02:00 · 推送 telegram</div>
-  <div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-13 00:00:36</p>
+  <div class="art-head"><h3>美股科技股新聞推送</h3><span class="art-time">最後更新 12-14 00:00</span></div>
+  <div class="art-meta">頻率 <code>0 */2 * * *</code> · 下次 12-14 02:00 · 推送 telegram</div>
+  <div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-14 00:00:56</p>
 <hr>
 <p>✅ 已從本地配置載入 API Keys (default model=gemini-4-neon-xhigh, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=gemini-4-neon-xhigh, portfolio_analysis=gemini-4-neon-xhigh<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
 <p>📭 沒有找到符合條件的新聞</p>
@@ -193,10 +199,19 @@ stderr:
 <p><strong>NVDA</strong> — $127.53<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $139.70 | 20DMA $145.71 | 50DMA $184.84 | 200DMA $200.23<br>📏 50DMA 偏離 -31.0% | ATR 8.9%/日 | RSI 51<br>🎯 距 52週高位 $243.37 (-47.6%)<br>⚠️ 警號: 🔴 短線破位 (跌穿 10DMA &amp; 10&lt;20)<br>🛑 短線阻力: $135.51 (+6.3%)<br>─────────────────────────<br><strong>TSLA</strong> — $349.17<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $387.71 | 20DMA $384.07 | 50DMA $382.03 | 200DMA $379.81<br>📏 50DMA 偏離 -8.6% | ATR 6.0%/日 | RSI 51<br>🎯 距 52週高位 $498.83 (-30.0%)<br>🛑 短線阻力: $376.08 (+7.7%)<br>─────────────────────────<br><strong>SOXL</strong> — $33.73<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $37.95 | 20DMA $40.28 | 50DMA $75.77 | 200DMA $121.74<br>📏 50DMA 偏離 -55.5% | ATR 21.0%/日 | RSI 52<br>🎯 距 52週高位 $302.00 (-88.8%)<br>⚠️ 警號: 🔴 短線破位 (跌穿 10DMA &amp; 10&lt;20)<br>🛑 短線阻力: $36.82 (+9.1%)<br>─────────────────────────<br><strong>AMD</strong> — $420.28<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $440.40 | 20DMA $454.34 | 50DMA $511.69 | 200DMA $445.81<br>📏 50DMA 偏離 -17.9% | ATR 8.1%/日 | RSI 49<br>🎯 距 52週高位 $658.52 (-36.2%)<br>⚠️ 警號: 🔴 短線破位 (跌穿 10DMA &amp; 10&lt;20)<br>🛑 短線阻力: $427.19 (+1.6%)<br>─────────────────────────<br><strong>QQQ</strong> — $640.57<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $654.17 | 20DMA $651.37 | 50DMA $688.70 | 200DMA $686.11<br>📏 50DMA 偏離 -7.0% | ATR 2.8%/日 | RSI 59<br>🎯 距 52週高位 $762.86 (-16.0%)<br>🛑 建議止損: $634.55 (-0.9%)<br>─────────────────────────</p>
 <p>⚠️ 僅供參考，不構成投資建議<br>💡 框架: 茄利略 CUP (@KelileoCUP) Hard Penny Market 識別法</p></div>
 </article></section>
-
+<section><h2>今日市場分析輸出</h2><article class="article"><div class="art-head"><h3>bull_flag_20261214.md</h3></div><div class="md"><h4 class="md-h1">Bull Flag 突破訊號 — 2026-12-14</h4>
+<blockquote>掃描時間: 2026-12-14 00:46 HKT<br>掃描範圍: 501 隻<br>過濾: 上升趨勢 + Pole ≥ +15.0% + Flag 5-15 日 + 上沿突破 + 量能 1.5x</blockquote>
+<h5 class="md-h2">Setup 列表</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">Ticker</th><th style="text-align:left">信心</th><th style="text-align:left">進場</th><th style="text-align:left">止損</th><th style="text-align:left">T1</th><th style="text-align:left">T2</th><th style="text-align:left">R:R</th><th style="text-align:left">Pole%</th><th style="text-align:left">Flag 日</th><th style="text-align:left">緊度</th><th style="text-align:left">量能</th></tr></thead><tbody><tr><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td></tr></tbody></table></div>
+<h5 class="md-h2">策略說明</h5>
+<p><strong>Bull Flag</strong> 係 O&#x27;Neil/Weinstein 經典形態:</p>
+<ul><li><strong>Pole</strong>: 急漲段, 5-15 日 +15% 或更多</li><li><strong>Flag</strong>: 急漲後窄幅整理, 5-15 日, 回撤不超過 Pole 38.2% Fibonacci</li><li><strong>突破</strong>: Flag 上沿 + 量能 1.5x = 續勢爆發</li><li><strong>量度目標</strong> (Flag pole projection): T1 = entry + Pole 高度</li></ul>
+<h5 class="md-h2">風控</h5>
+<ul><li>Stop = Flag 低位 × 0.99 (旗下緣失守 = 形態失效)</li><li>T1 = entry + Pole 高度</li><li>T2 = entry + 1.5× Pole 高度 (跑長線)</li><li>R:R 必須 ≥ 1.5, 否則棄置</li></ul>
+<p>_由 Hermes bull_flag_scanner 自動生成_<br>_不構成投資建議_</p></div></article></section>
 <section><h2>全部 Job 狀態</h2>
 <p class="sec-note">共 39 個 job（啟用 37 個）。撳 job 名稱可以睇最新輸出。</p>
-<div class="filters"><button data-f="all" class="chip on">全部 39</button><button data-f="err" class="chip">出錯 1</button><button data-f="ok" class="chip">正常 36</button><button data-f="off" class="chip">已停用 2</button></div>
+<div class="filters"><button data-f="all" class="chip on">全部 39</button><button data-f="err" class="chip">出錯 2</button><button data-f="ok" class="chip">正常 35</button><button data-f="off" class="chip">已停用 2</button></div>
 <input id="search" type="search" placeholder="搜尋 job 名稱…">
 <div class="tbl-wrap"><table class="status"><thead><tr><th>狀態</th><th>Job</th><th class="hide-m">類別</th><th class="hide-m">頻率</th><th>上次運行</th><th>下次</th></tr></thead><tbody>
 <tr class="job" data-name="voo/qqq 預測_收市後" data-status="ok">
@@ -293,15 +308,15 @@ stderr:
 </tr>
 <tr class="job" data-name="美股科技股新聞推送" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>美股科技股新聞推送</summary><div class="row-out"><div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-13 00:00:36</p>
+  <td class="job-name"><details><summary>美股科技股新聞推送</summary><div class="row-out"><div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-14 00:00:56</p>
 <hr>
 <p>✅ 已從本地配置載入 API Keys (default model=gemini-4-neon-xhigh, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=gemini-4-neon-xhigh, portfolio_analysis=gemini-4-neon-xhigh<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
 <p>📭 沒有找到符合條件的新聞</p>
 <p>[敏感行已遮蔽]</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>0 */2 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-13 00:00</td>
-  <td class="nowrap" data-label="下次">12-13 02:00</td>
+  <td class="nowrap" data-label="上次運行">12-14 00:00</td>
+  <td class="nowrap" data-label="下次">12-14 02:00</td>
 </tr>
 <tr class="job" data-name="美股開市前簡報" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -347,11 +362,15 @@ stderr:
 </tr>
 <tr class="job" data-name="h bull flag intraday scanner" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>H Bull Flag intraday scanner</summary><div class="row-out"><div class="md"><p>Interpreter not found: ~/.hermes/scripts/.venv_trader/bin/python3</p></div></div></details></td>
+  <td class="job-name"><details><summary>H Bull Flag intraday scanner</summary><div class="row-out"><div class="md"><p>🚩 &lt;b&gt;牛旗 突破訊號&lt;/b&gt; (2026-12-14 HKT)<br>急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+<p>⚠️ &lt;b&gt;掃描結果&lt;/b&gt;<br>目前無可交易 setup。<br>💡 條件:</p>
+<ul><li>Pole = 5-15 日急漲 ≥ +15%</li><li>Flag = 5-15 日窄幅整理 (回撤 &lt; 38.2%)</li><li>突破上沿 + 量能 1.5x = 進場</li></ul>
+<p>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+<p>💡 &lt;b&gt;玩法&lt;/b&gt;<br>突破 Flag 上沿 + 量能買入, T1 = entry + Pole 高度<br>Bull Flag = O&#x27;Neil/Weinstein 經典形態, 勝率 55-65%</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/15 22-23,0-3 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 22:56</td>
-  <td class="nowrap" data-label="下次">12-14 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-14 00:46</td>
+  <td class="nowrap" data-label="下次">12-14 01:00</td>
 </tr>
 <tr class="job" data-name="j cup &amp;amp; handle daily scanner" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -373,19 +392,19 @@ stderr:
 </tr>
 <tr class="job" data-name="交易輔助_abcd策略備忘錄" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_ABCD策略備忘錄</summary><div class="row-out"><div class="md"><p>Interpreter not found: ~/.hermes/scripts/.venv_trader/bin/python3</p></div></div></details></td>
+  <td class="job-name"><details><summary>交易輔助_ABCD策略備忘錄</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>5,35 * * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 22:56</td>
-  <td class="nowrap" data-label="下次">12-14 00:05</td>
+  <td class="nowrap" data-label="上次運行">12-14 00:35</td>
+  <td class="nowrap" data-label="下次">12-14 01:05</td>
 </tr>
 <tr class="job" data-name="交易輔助_excel統一報告" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_Excel統一報告</summary><div class="row-out"><div class="md"><p>Interpreter not found: ~/.hermes/scripts/.venv_trader/bin/python3</p></div></div></details></td>
+  <td class="job-name"><details><summary>交易輔助_Excel統一報告</summary><div class="row-out"><div class="md"><p>📊 Excel 報告: ~/美股投資/交易記錄/unified_signals_20261214.xlsx<br>總信號: 0<br>ℹ️  保留現有 Excel (unified_signals_20261214.xlsx, mtime=00:00:57), 不覆寫<br>ℹ️  今日無新信號, 跳過 Telegram 附件推送</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 21-23,0-5 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 22:56</td>
-  <td class="nowrap" data-label="下次">12-14 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-14 00:30</td>
+  <td class="nowrap" data-label="下次">12-14 01:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_humbled_scannera_盤前gappers" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -432,8 +451,8 @@ stderr:
   <td class="job-name"><details><summary>交易輔助_WatchlistCurated_監控</summary><div class="row-out"><div class="md"><p>ℹ No curated watchlist for today</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 20-23,0-4 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 22:56</td>
-  <td class="nowrap" data-label="下次">12-14 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-14 00:30</td>
+  <td class="nowrap" data-label="下次">12-14 01:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_月度universe更新" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -548,18 +567,18 @@ stderr:
   <td class="job-name"><details><summary>茄利略CUP_新影片監控</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">KOL／專題監控</td>
   <td class="hide-m"><code>0 */6 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-13 00:00</td>
-  <td class="nowrap" data-label="下次">12-13 06:00</td>
+  <td class="nowrap" data-label="上次運行">12-14 00:00</td>
+  <td class="nowrap" data-label="下次">12-14 06:00</td>
 </tr>
 <tr class="job" data-name="cron jobs 自動備份至 gitea" data-status="err">
   <td data-label="狀態"><span class="dot err"></span> 出錯</td>
-  <td class="job-name"><details><summary>Cron Jobs 自動備份至 Gitea</summary><div class="row-out"><div class="err-msg">Script exited with code 1
+  <td class="job-name"><details><summary>Cron Jobs 自動備份至 Gitea</summary><div class="row-out"><div class="err-msg">Script exited with code 127
 stderr:
-/home/jasonckfan/.hermes/scripts/backup_cron_jobs.sh: line 17: cd: /home/jasonckfan/backup-repos/jason-investment-agent-code: No such file or directory</div><div class="md"><p>Script exited with code 1<br>stderr:<br>~/.hermes/scripts/backup_cron_jobs.sh: line 17: cd: ~/backup-repos/jason-investment-agent-code: No such file or directory</p></div></div></details></td>
+/home/jasonckfan/.hermes/scripts/backup_cron_jobs.sh: line 69: git: command not found</div><div class="md"><p>Script exited with code 127<br>stderr:<br>~/.hermes/scripts/backup_cron_jobs.sh: line 69: git: command not found</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>0 9 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 23:39</td>
-  <td class="nowrap" data-label="下次">12-13 09:00</td>
+  <td class="nowrap" data-label="上次運行">12-13 14:05</td>
+  <td class="nowrap" data-label="下次">12-14 09:00</td>
 </tr>
 <tr class="job" data-name="dashboard 每日重生 + push gitea" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -577,21 +596,23 @@ stderr:
   <td class="nowrap" data-label="上次運行">12-12 23:39</td>
   <td class="nowrap" data-label="下次">12-14 23:30</td>
 </tr>
-<tr class="job" data-name="投資助理_本地git備份" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>投資助理_本地Git備份</summary><div class="row-out"><div class="md"><p>Script exited with code 1<br>stderr:<br>ERROR: backup git repo missing: ~/backup-repos/jason-investment-agent-code</p></div></div></details></td>
+<tr class="job" data-name="投資助理_本地git備份" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>投資助理_本地Git備份</summary><div class="row-out"><div class="err-msg">Script exited with code 127
+stderr:
+/home/jasonckfan/.hermes/scripts/backup_investment_agent_git.sh: line 24: git: command not found</div><div class="md"><p>Script exited with code 127<br>stderr:<br>~/.hermes/scripts/backup_investment_agent_git.sh: line 24: git: command not found</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>15 9 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 22:56</td>
-  <td class="nowrap" data-label="下次">12-13 09:15</td>
+  <td class="nowrap" data-label="上次運行">12-13 14:06</td>
+  <td class="nowrap" data-label="下次">12-14 09:15</td>
 </tr>
 <tr class="job" data-name="每日工作報告" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
   <td class="job-name"><details><summary>每日工作報告</summary><div class="row-out"><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>0 23 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-12 23:27</td>
-  <td class="nowrap" data-label="下次">12-13 23:00</td>
+  <td class="nowrap" data-label="上次運行">12-13 23:04</td>
+  <td class="nowrap" data-label="下次">12-14 23:00</td>
 </tr>
 </tbody></table></div></section>
 </main>
