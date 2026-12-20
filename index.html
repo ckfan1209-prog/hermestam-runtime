@@ -75,13 +75,13 @@ td.job-name summary{font-size:15.5px}
 <header>
 <div class="eyebrow">HermesTam Runtime · .240 美股投資助手</div>
 <h1>每日運行報告</h1>
-<div class="sub">更新：2026-12-20 00:47 HKT · 資料來源：.240 Hermes cron 系統，每日自動同步一次</div>
-<div class="verdict warn">今日有 1 個 job 出錯：交易輔助_Humbled_ScannerA_盤前Gappers。其餘全部正常。</div>
+<div class="sub">更新：2026-12-21 00:47 HKT · 資料來源：.240 Hermes cron 系統，每日自動同步一次</div>
+<div class="verdict warn">今日有 2 個 job 出錯：交易輔助_Humbled_ScannerA_盤前Gappers、每日工作報告。其餘全部正常。</div>
 <div class="stats">
 <div class="stat"><b>39</b><span>Job 總數</span></div>
 <div class="stat"><b>37</b><span>啟用中</span></div>
-<div class="stat"><b style="color:var(--ok)">36</b><span>最近運行正常</span></div>
-<div class="stat"><b style="color:var(--err)">1</b><span>最近出錯</span></div>
+<div class="stat"><b style="color:var(--ok)">35</b><span>最近運行正常</span></div>
+<div class="stat"><b style="color:var(--err)">2</b><span>最近出錯</span></div>
 </div>
 </header>
 <main>
@@ -95,11 +95,15 @@ Traceback (most recent call last):
     return opener.open(url, data, timeout)
            ^</div>
   <div class="att-meta">最後運行 12-18 20:31 · 下次 12-21 20:30 · 頻率 <code>30 20 * * 1-5</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>每日工作報告</span><span class="badge err">出錯</span></div>
+  <div class="att-err">RuntimeError: Connection error.</div>
+  <div class="att-meta">最後運行 12-20 23:07 · 下次 12-21 23:00 · 頻率 <code>0 23 * * *</code></div>
 </div></section>
 <section><h2>今日市場報告</h2><p class="sec-note">以下係今日最新嘅市場報告，按最近更新排序，直接睇得，唔使逐個撳開。</p><article class="article">
-  <div class="art-head"><h3>美股科技股新聞推送</h3><span class="art-time">最後更新 12-20 00:00</span></div>
-  <div class="art-meta">頻率 <code>0 */2 * * *</code> · 下次 12-20 02:00 · 推送 telegram</div>
-  <div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-20 00:00:44</p>
+  <div class="art-head"><h3>美股科技股新聞推送</h3><span class="art-time">最後更新 12-21 00:00</span></div>
+  <div class="art-meta">頻率 <code>0 */2 * * *</code> · 下次 12-21 02:00 · 推送 telegram</div>
+  <div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-21 00:00:47</p>
 <hr>
 <p>✅ 已從本地配置載入 API Keys (default model=group/deepseek-v4.1-flash, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=group/deepseek-v4.1-flash, portfolio_analysis=group/deepseek-v4.1-flash<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
 <p>📭 沒有找到符合條件的新聞</p>
@@ -198,10 +202,19 @@ Traceback (most recent call last):
 <p><strong>QQQ</strong> — 🟡 橫行 | 信心 48% | 收市 667.39<br>2 週預測區間: <strong>618.23 – 716.55</strong> (中值 667.39)<br>回測命中 (walk-forward, 1336 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)<br>四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 FLAT<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
 <p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261218_2000.png: OK<br>send QQQ_20261218_2001.png: OK</p></div>
 </article></section>
-
+<section><h2>今日市場分析輸出</h2><article class="article"><div class="art-head"><h3>bull_flag_20261221.md</h3></div><div class="md"><h4 class="md-h1">Bull Flag 突破訊號 — 2026-12-21</h4>
+<blockquote>掃描時間: 2026-12-21 00:46 HKT<br>掃描範圍: 501 隻<br>過濾: 上升趨勢 + Pole ≥ +15.0% + Flag 5-15 日 + 上沿突破 + 量能 1.5x</blockquote>
+<h5 class="md-h2">Setup 列表</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">Ticker</th><th style="text-align:left">信心</th><th style="text-align:left">進場</th><th style="text-align:left">止損</th><th style="text-align:left">T1</th><th style="text-align:left">T2</th><th style="text-align:left">R:R</th><th style="text-align:left">Pole%</th><th style="text-align:left">Flag 日</th><th style="text-align:left">緊度</th><th style="text-align:left">量能</th></tr></thead><tbody><tr><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td></tr></tbody></table></div>
+<h5 class="md-h2">策略說明</h5>
+<p><strong>Bull Flag</strong> 係 O&#x27;Neil/Weinstein 經典形態:</p>
+<ul><li><strong>Pole</strong>: 急漲段, 5-15 日 +15% 或更多</li><li><strong>Flag</strong>: 急漲後窄幅整理, 5-15 日, 回撤不超過 Pole 38.2% Fibonacci</li><li><strong>突破</strong>: Flag 上沿 + 量能 1.5x = 續勢爆發</li><li><strong>量度目標</strong> (Flag pole projection): T1 = entry + Pole 高度</li></ul>
+<h5 class="md-h2">風控</h5>
+<ul><li>Stop = Flag 低位 × 0.99 (旗下緣失守 = 形態失效)</li><li>T1 = entry + Pole 高度</li><li>T2 = entry + 1.5× Pole 高度 (跑長線)</li><li>R:R 必須 ≥ 1.5, 否則棄置</li></ul>
+<p>_由 Hermes bull_flag_scanner 自動生成_<br>_不構成投資建議_</p></div></article></section>
 <section><h2>全部 Job 狀態</h2>
 <p class="sec-note">共 39 個 job（啟用 37 個）。撳 job 名稱可以睇最新輸出。</p>
-<div class="filters"><button data-f="all" class="chip on">全部 39</button><button data-f="err" class="chip">出錯 1</button><button data-f="ok" class="chip">正常 36</button><button data-f="off" class="chip">已停用 2</button></div>
+<div class="filters"><button data-f="all" class="chip on">全部 39</button><button data-f="err" class="chip">出錯 2</button><button data-f="ok" class="chip">正常 35</button><button data-f="off" class="chip">已停用 2</button></div>
 <input id="search" type="search" placeholder="搜尋 job 名稱…">
 <div class="tbl-wrap"><table class="status"><thead><tr><th>狀態</th><th>Job</th><th class="hide-m">類別</th><th class="hide-m">頻率</th><th>上次運行</th><th>下次</th></tr></thead><tbody>
 <tr class="job" data-name="voo/qqq 預測_收市後" data-status="ok">
@@ -296,15 +309,15 @@ Traceback (most recent call last):
 </tr>
 <tr class="job" data-name="美股科技股新聞推送" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>美股科技股新聞推送</summary><div class="row-out"><div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-20 00:00:44</p>
+  <td class="job-name"><details><summary>美股科技股新聞推送</summary><div class="row-out"><div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-21 00:00:47</p>
 <hr>
 <p>✅ 已從本地配置載入 API Keys (default model=group/deepseek-v4.1-flash, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=group/deepseek-v4.1-flash, portfolio_analysis=group/deepseek-v4.1-flash<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
 <p>📭 沒有找到符合條件的新聞</p>
 <p>[敏感行已遮蔽]</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>0 */2 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-20 00:00</td>
-  <td class="nowrap" data-label="下次">12-20 02:00</td>
+  <td class="nowrap" data-label="上次運行">12-21 00:00</td>
+  <td class="nowrap" data-label="下次">12-21 02:00</td>
 </tr>
 <tr class="job" data-name="美股開市前簡報" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -357,15 +370,15 @@ Traceback (most recent call last):
 </tr>
 <tr class="job" data-name="h bull flag intraday scanner" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>H Bull Flag intraday scanner</summary><div class="row-out"><div class="md"><p>🚩 &lt;b&gt;牛旗 突破訊號&lt;/b&gt; (2026-12-18 HKT)<br>急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+  <td class="job-name"><details><summary>H Bull Flag intraday scanner</summary><div class="row-out"><div class="md"><p>🚩 &lt;b&gt;牛旗 突破訊號&lt;/b&gt; (2026-12-21 HKT)<br>急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>⚠️ &lt;b&gt;掃描結果&lt;/b&gt;<br>目前無可交易 setup。<br>💡 條件:</p>
 <ul><li>Pole = 5-15 日急漲 ≥ +15%</li><li>Flag = 5-15 日窄幅整理 (回撤 &lt; 38.2%)</li><li>突破上沿 + 量能 1.5x = 進場</li></ul>
 <p>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>💡 &lt;b&gt;玩法&lt;/b&gt;<br>突破 Flag 上沿 + 量能買入, T1 = entry + Pole 高度<br>Bull Flag = O&#x27;Neil/Weinstein 經典形態, 勝率 55-65%</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/15 22-23,0-3 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-18 23:47</td>
-  <td class="nowrap" data-label="下次">12-21 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-21 00:46</td>
+  <td class="nowrap" data-label="下次">12-21 01:00</td>
 </tr>
 <tr class="job" data-name="j cup &amp;amp; handle daily scanner" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -399,17 +412,16 @@ Traceback (most recent call last):
   <td class="job-name"><details><summary>交易輔助_ABCD策略備忘錄</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>5,35 * * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-18 23:35</td>
-  <td class="nowrap" data-label="下次">12-21 00:05</td>
+  <td class="nowrap" data-label="上次運行">12-21 00:35</td>
+  <td class="nowrap" data-label="下次">12-21 01:05</td>
 </tr>
 <tr class="job" data-name="交易輔助_excel統一報告" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_Excel統一報告</summary><div class="row-out"><div class="md"><p>📊 Excel 報告: ~/美股投資/交易記錄/unified_signals_20261218.xlsx<br>總信號: 20<br>E VCP 形態: 4 個 (AMD, PLTR, META, AVGO)<br>F ORB 突破: 5 個 (FCEL, ARRY, FORM, UPST, SHLS)<br>I 板塊相對強度: 11 個 (XLC, XLRE, XLU, XLI, XLB, XLK, XLV, XLE, XLF, XLP, XLY)</p>
-<p>✅ Telegram 附件已推送</p></div></div></details></td>
+  <td class="job-name"><details><summary>交易輔助_Excel統一報告</summary><div class="row-out"><div class="md"><p>📊 Excel 報告: ~/美股投資/交易記錄/unified_signals_20261221.xlsx<br>總信號: 0<br>ℹ️  保留現有 Excel (unified_signals_20261221.xlsx, mtime=00:00:48), 不覆寫<br>ℹ️  今日無新信號, 跳過 Telegram 附件推送</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 21-23,0-5 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-18 23:31</td>
-  <td class="nowrap" data-label="下次">12-21 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-21 00:30</td>
+  <td class="nowrap" data-label="下次">12-21 01:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_humbled_scannera_盤前gappers" data-status="err">
   <td data-label="狀態"><span class="dot err"></span> 出錯</td>
@@ -468,8 +480,8 @@ Traceback (most recent call last):
   <td class="job-name"><details><summary>交易輔助_WatchlistCurated_監控</summary><div class="row-out"><div class="md"><p>ℹ No curated watchlist for today</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 20-23,0-4 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-18 23:31</td>
-  <td class="nowrap" data-label="下次">12-21 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-21 00:30</td>
+  <td class="nowrap" data-label="下次">12-21 01:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_月度universe更新" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -655,19 +667,25 @@ Traceback (most recent call last):
 </tr>
 <tr class="job" data-name="茄利略cup_新影片監控" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>茄利略CUP_新影片監控</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
+  <td class="job-name"><details><summary>茄利略CUP_新影片監控</summary><div class="row-out"><div class="md"><p>📺 <strong>茄利略 CUP 發佈新影片</strong></p>
+<p>🟢 <strong>AI 做交易研究的問題：為何換甚麼模型，答案都一樣？【中文字幕/ English Subtitle】</strong><br>📅 2026-12-20</p>
+<p>📝 重點:</p>
+<ul><li><strong>AI分析結論偏向「人云亦云」，唔可以照單全收</strong>：影片主講人問AI美股由10月6號見頂後係牛市調整定熊市反彈，AI用六分鐘得出結論「最似2000年科網爆煲」，但論點大部分係周街都睇到嘅大路嘢，換model再問套路差唔多，AI仲會講錯方向。<strong>投資建議</strong>：唔好倚賴AI直接畀結論或預測，尤其係「見底未」呢類判斷，AI只係搬字過紙，冇獨立優勢。</li></ul>
+<ul><li><strong>正確用法係「自己提假設，叫AI用獨有數據驗證」</strong>：片中用兩個真實例子示範——12月15號標普500跌穿11月低位後，用自己嘅市寬紀錄去睇；同埋用二十幾年數據檢驗自己交易系統入面一道閘到底有無用。<strong>投資建議</strong>：投資者應該先有自己嘅假設同框架，再叫AI幫手翻查一手年報、獨有數據庫去做驗證，咁先至有增值；唔好調轉頭叫AI幫你諗結論。</li></ul>
+<ul><li><strong>冇數據庫嘅投資者要識避開「AI slop」</strong>：影片最後講到，如果你冇自己嘅數據庫，就要小心AI生成嘅垃圾內容（AI slop），避免被似是而非嘅分析誤導。<strong>目標股票/市場</strong>：影片聚焦<strong>美股大市（標普500）</strong>嘅見底判斷同市寬指標，並以<strong>2000年科網股爆破</strong>作為歷史對照；文中冇點名個別目標股票，重點係提醒投資者唔好因為AI話「最似2000年」就貿然行動。</li></ul>
+<p>🔗 https://www.youtube.com/watch?v=XXcuWDTg36c</p></div></div></details></td>
   <td class="hide-m">KOL／專題監控</td>
   <td class="hide-m"><code>0 */6 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-20 00:00</td>
-  <td class="nowrap" data-label="下次">12-20 06:00</td>
+  <td class="nowrap" data-label="上次運行">12-21 00:00</td>
+  <td class="nowrap" data-label="下次">12-21 06:00</td>
 </tr>
 <tr class="job" data-name="cron jobs 自動備份至 gitea" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
   <td class="job-name"><details><summary>Cron Jobs 自動備份至 Gitea</summary><div class="row-out"><div class="md"><p>⚠️  Local backup committed, Gitea push FAILED after retries: 39 jobs<br>Host may be down. Local backup preserved in ~/backup-repos/jason-investment-agent-code/cron_backup</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>0 9 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-19 09:01</td>
-  <td class="nowrap" data-label="下次">12-20 09:00</td>
+  <td class="nowrap" data-label="上次運行">12-20 09:01</td>
+  <td class="nowrap" data-label="下次">12-21 09:00</td>
 </tr>
 <tr class="job" data-name="dashboard 每日重生 + push gitea" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -687,19 +705,19 @@ Traceback (most recent call last):
 </tr>
 <tr class="job" data-name="投資助理_本地git備份" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>投資助理_本地Git備份</summary><div class="row-out"><div class="md"><p>Investment backup OK: changed=yes remote=failed head=14a63a7c</p></div></div></details></td>
+  <td class="job-name"><details><summary>投資助理_本地Git備份</summary><div class="row-out"><div class="md"><p>Investment backup OK: changed=yes remote=failed head=a7f7cf0b</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>15 9 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-19 09:16</td>
-  <td class="nowrap" data-label="下次">12-20 09:15</td>
+  <td class="nowrap" data-label="上次運行">12-20 09:16</td>
+  <td class="nowrap" data-label="下次">12-21 09:15</td>
 </tr>
-<tr class="job" data-name="每日工作報告" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>每日工作報告</summary><div class="row-out"><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
+<tr class="job" data-name="每日工作報告" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>每日工作報告</summary><div class="row-out"><div class="err-msg">RuntimeError: Connection error.</div><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>0 23 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-19 23:03</td>
-  <td class="nowrap" data-label="下次">12-20 23:00</td>
+  <td class="nowrap" data-label="上次運行">12-20 23:07</td>
+  <td class="nowrap" data-label="下次">12-21 23:00</td>
 </tr>
 </tbody></table></div></section>
 </main>
