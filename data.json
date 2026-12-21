@@ -1,10 +1,10 @@
 {
- "generated_at_hkt": "2026-12-21 00:47 HKT",
+ "generated_at_hkt": "2026-12-22 00:47 HKT",
  "source": ".240 hermestam Hermes cron",
  "total": 39,
  "enabled": 37,
- "ok": 35,
- "errors": 2,
+ "ok": 36,
+ "errors": 0,
  "jobs": [
   {
    "id": "d740ace88192",
@@ -31,14 +31,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "us_tech_stock_news_final.py",
-   "last_run_at": "2026-12-21T00:00:50.137615+08:00",
+   "last_run_at": "2026-12-22T00:00:52.469772+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T02:00:00+08:00",
+   "next_run_at": "2026-12-22T02:00:00+08:00",
    "output": {
-    "file": "2026-12-21_00-00-48.md",
-    "mtime": 1797782448.0425794,
-    "text": "# Cron Job: 美股科技股新聞推送\n\n**Job ID:** a1f7931bffc6\n**Run Time:** 2026-12-21 00:00:48\n**Mode:** no_agent (script)\n\n---\n\n🚀 美股科技股投資新聞推送系統 (完整中文版)\n⏰ 執行時間: 2026-12-21 00:00:47\n------------------------------------------------------------\n✅ 已從本地配置載入 API Keys (default model=group/deepseek-v4.1-flash, temp=0.3)\n   Available models: GLM-5.3-flash, gemini-4-neon-xhigh\n   Per-task models: translation=group/deepseek-v4.1-flash, portfolio_analysis=group/deepseek-v4.1-flash\n🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)\n\n📭 沒有找到符合條件的新聞\n\n📄 完整 cron log: /home/jasonckfan/.hermes/cron/output/a1f7931bffc6/2026-12-20_22-01-22.md\n[敏感行已遮蔽]"
+    "file": "2026-12-22_00-00-49.md",
+    "mtime": 1797868849.2994282,
+    "text": "# Cron Job: 美股科技股新聞推送\n\n**Job ID:** a1f7931bffc6\n**Run Time:** 2026-12-22 00:00:49\n**Mode:** no_agent (script)\n\n---\n\n🚀 美股科技股投資新聞推送系統 (完整中文版)\n⏰ 執行時間: 2026-12-22 00:00:49\n------------------------------------------------------------\n✅ 已從本地配置載入 API Keys (default model=group/deepseek-v4.1-flash, temp=0.3)\n   Available models: GLM-5.3-flash, gemini-4-neon-xhigh\n   Per-task models: translation=group/deepseek-v4.1-flash, portfolio_analysis=group/deepseek-v4.1-flash\n🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)\n\n📭 沒有找到符合條件的新聞\n\n📄 完整 cron log: /home/jasonckfan/.hermes/cron/output/a1f7931bffc6/2026-12-21_22-01-23.md\n[敏感行已遮蔽]"
    },
    "category": "市場報告"
   },
@@ -85,14 +85,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "market_monitor/pre_market_briefing.py",
-   "last_run_at": "2026-12-18T21:01:00.176322+08:00",
+   "last_run_at": "2026-12-21T21:00:52.036699+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T21:00:00+08:00",
+   "next_run_at": "2026-12-22T21:00:00+08:00",
    "output": {
-    "file": "2026-12-18_21-00-59.md",
-    "mtime": 1797598859.0072732,
-    "text": "# Cron Job: 美股開市前簡報\n\n**Job ID:** 96f195341bf8\n**Run Time:** 2026-12-18 21:00:58\n**Mode:** no_agent (script)\n\n---\n\n🌅 **美股開市前簡報** (2026-12-18 21:00 HKT)\n\n## 🌏 隔夜全球市場\n• 日經 225: 60,482.35 (+1.20%) 🟢\n• 恒指: 22,006.64 (+0.23%) ⚪\n• 歐洲 STOXX 50: 6,091.21 (+0.66%) 🟢\n• VIX 波幅: 20.71 (+1.62%) 🟢\n• 10Y 美債息率: 4.97 (+1.55%) 🟢\n• 美元指數 DXY: 106.14 (+0.09%) ⚪\n\n## 📊 美股期貨指示\n• S&P 500 期貨: 7,249.25 (-0.16%) ⚪\n• Nasdaq 100 期貨: 27,551.00 (-0.42%) ⚪\n• 道指期貨: 49,418.00 (+0.11%) ⚪\n\n## 🚀 大型科技股盤前\n• NVDA: $136.33 (+10.59%) 🟢🚀\n• TSLA: $374.08 (+2.89%) 🟢🚀\n• AMD: $501.09 (+10.26%) 🟢🚀\n• MSFT: $441.92 (+4.65%) 🟢🚀\n• META: $706.50 (+4.22%) 🟢🚀\n• GOOGL: $277.05 (+4.15%) 🟢🚀\n• AAPL: $329.77 (+0.98%) 🟢\n• QQQ: $663.60 (+3.86%) 🟢🚀\n• SOXL: $42.74 (+18.85%) 🟢🚀\n\n[持倉章節已於公開版遮蔽]\n### 🚨 立即注意\n- **TQQQ** 已接近止損位 $72.70 (現價 $50.59)\n\n## ⚡ 盤前大幅異動 (|%|≥2%)\n- **NVDA** +10.59%\n- **TSLA** +2.89%\n- **AMD** +10.26%\n- **MSFT** +4.65%\n- **META** +4.22%\n- **GOOGL** +4.15%\n- **QQQ** +3.86%\n- **SOXL** +18.85%\n\n---\n_⚠️ 盤前報價成交量薄,實際開市後可能反轉。不構成投資建議_"
+    "file": "2026-12-21_21-00-49.md",
+    "mtime": 1797858049.8967,
+    "text": "# Cron Job: 美股開市前簡報\n\n**Job ID:** 96f195341bf8\n**Run Time:** 2026-12-21 21:00:49\n**Mode:** no_agent (script)\n\n---\n\n🌅 **美股開市前簡報** (2026-12-21 21:00 HKT)\n\n## 🌏 隔夜全球市場\n• 日經 225: 61,438.76 (+1.58%) 🟢\n• 恒指: 22,214.80 (+0.95%) 🟢\n• 歐洲 STOXX 50: 6,174.62 (+0.88%) 🟢\n• VIX 波幅: 17.37 (-0.12%) ⚪\n• 10Y 美債息率: 4.98 (+0.16%) ⚪\n• 美元指數 DXY: 106.17 (-0.11%) ⚪\n\n## 📊 美股期貨指示\n• S&P 500 期貨: 7,408.00 (+0.49%) ⚪\n• Nasdaq 100 期貨: 28,222.00 (+0.37%) ⚪\n• 道指期貨: 50,209.00 (+0.41%) ⚪\n\n## 🚀 大型科技股盤前\n• NVDA: $143.49 (+4.15%) 🟢🚀\n• TSLA: $399.60 (+6.27%) 🟢🚀\n• AMD: $509.73 (+0.50%) 🟢\n• MSFT: $458.00 (+4.28%) 🟢🚀\n• META: $726.44 (+3.22%) 🟢🚀\n• GOOGL: $292.75 (+4.58%) 🟢🚀\n• AAPL: $337.97 (+2.81%) 🟢🚀\n• QQQ: $679.46 (+1.81%) 🟢\n• SOXL: $44.77 (-0.73%) 🔴\n\n[持倉章節已於公開版遮蔽]\n### 🚨 立即注意\n- **TQQQ** 已接近止損位 $72.70 (現價 $54.60)\n\n## ⚡ 盤前大幅異動 (|%|≥2%)\n- **NVDA** +4.15%\n- **TSLA** +6.27%\n- **MSFT** +4.28%\n- **META** +3.22%\n- **GOOGL** +4.58%\n- **AAPL** +2.81%\n\n---\n_⚠️ 盤前報價成交量薄,實際開市後可能反轉。不構成投資建議_"
    },
    "category": "市場報告"
   },
@@ -121,14 +121,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/pre_market_scanner.py",
-   "last_run_at": "2026-12-18T20:31:49.023037+08:00",
+   "last_run_at": "2026-12-21T20:31:32.165357+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T20:30:00+08:00",
+   "next_run_at": "2026-12-22T20:30:00+08:00",
    "output": {
-    "file": "1b58a326e3cb_20261218_203146.txt",
-    "mtime": 1797597106.487686,
-    "text": "Cronjob Response: 交易輔助_盤前掃描\n(job_id: 1b58a326e3cb)\n-------------\n\n📊 **盤前掃描** (2026-12-18 HKT)\n掃描 499 隻股, 找到 **10** 個 setup\n━━━━━━━━━━━━━━━\n\n**1. 🔄 VRSK** — 趨勢回調 (分數 0.814)\n`當前 $204.88`\n`Trigger $215.54 | Stop $202.95 | Target $240.73`\n`R:R 1:2.0 | 374 股 (≈$80,612, 風險 1.995%)`\nRSI 51.6 · 量 1.18x · 50DMA 斜率 2.2%\n\n**VRSK 趨勢回調｜交易摘要**\n\n1. **買點邏輯**：股價貼住 20DMA 橫向整理、50DMA 五日斜率持續上揚，RSI 回到中性區且量能溫和放大——這是強勢股「以盤代跌」的健康回踩，而非轉弱。\n2. **進場動作**：不預判、不搶先，等價格帶量站上觸發價並收盤確認再進；突破未伴隨量能放大寧可放棄，這筆交易本來就不該勉強。\n3. **失效條件**：跌破止損價（即失守 20DMA 下方）代表回踩結構被破壞，無條件出場，不討論、不加碼、不攤平。\n4. **大師原則**：Livermore：「關鍵點位沒過，錢就留在口袋」——只買確認後的強勢，不買想像中的強勢；O'Neil 的量能法則同樣要求突破必須有成交量背書。\n5. **風控紀律**：倉位已把帳戶風險鎖在 2% 以內、R:R 1:2，符合 Schwager 的風險法則；單筆對錯不重要，重要的是這次下注沒讓你出局（Douglas）。\n\n━━━━━━━━━━━━━━━\n\n**2. 🔄 HAS** — 趨勢回調 (分數 0.775)\n`當前 $115.15`\n`Trigger $120.63 | Stop $113.58 | Target $134.74`\n`R:R 1:2.0 | 669 股 (≈$80,701, 風險 1.998%)`\nRSI 50.5 · 量 0.85x · 50DMA 斜率 2.44%\n\nHAS 在 50DMA 上方持續墊高（5 日斜率逾 2%），股價回踩 20DMA 附近收斂、RSI 回到中性 50 左右——這正是強勢趨勢股洗盤後、動能重新蓄積的典型回調買點，而非破位。\n\n等量能放大並收復觸發價再進場，未確認前不追價；進場後若 3 日內無法站穩突破位、量能持續萎縮，先減碼觀察。\n\n止損以跌破 50DMA 並伴隨放量長黑為技術失效訊號，當日無條件出場，不因「只是回檔」而攤平；目標達 1:2 可先落袋一半，其餘移動停利。\n\nO'Neil 的原則：買點必須同時有趨勢、相對強度與量能三重確認——量能不出，突破就是假的。這筆風險僅佔帳戶 2%，用機率思考：錯就小賠出場，對就讓利潤奔跑。\n\n━━━━━━━━━━━━━━━\n\n**3. 🔄 CMCSA** — 趨勢回調 (分數 0.762)\n`當前 $25.54`\n`Trigger $26.96 | Stop $25.26 | Target $30.36`\n`R:R 1:2.0 | 2776 股 (≈$74,841, 風險 2.0%)`\nRSI 52.0 · 量 0.92x · 50DMA 斜率 1.98%\n\nCMCSA 正處於上升趨勢中的健康回調：50 日線斜率陡峭向上，股價貼近 20 日線整理且未破關鍵均線；這種在高檔盤整、消化漲勢後等待突破的形態，正是 O'Neil 所說「在正確的買點進場，而非追高」的典型。\n\nRSI 中性偏強、量能尚未放大，代表賣壓有限；待放量突破觸發價後進場，可確認買盤接手並推動新一段漲勢。\n\n進場後若股價重新跌破 20 日線，或回落至止損位，代表回調已轉為趨勢破壞，應立即出場，絕不補倉攤平，這是 Livermore 的鐵律。\n\n依 1:2 的風險報酬比與 2% 帳戶風險控管，此筆交易屬於「用小額可控風險換取趨勢延續」的機會；單筆虧損不影響整體帳戶，重點在紀律執行。\n\n━━━━━━━━━━━━━━━\n\n**4. 🔄 CBOE** — 趨勢回調 (分數 0.748)\n`當前 $364.22`\n`Trigger $378.8 | Stop $357.27 | Target $421.85`\n`R:R 1:2.0 | 219 股 (≈$82,957, 風險 1.998%)`\nRSI 51.2 · 量 0.88x · 50DMA 斜率 2.73%\n\n**買點邏輯**：50DMA 五日斜率逾 2.7% 陡升，股價貼著 20DMA 橫向整理、量能縮至均量以下——這是強勢股「量縮價穩」的健康休息，而非派發；RSI 回到 51 中性區，代表超買已消化、上檔空間重新打開。\n\n**進場條件**：不搶反彈，等量能放大（至少 1.5 倍以上）衝過觸發價才進場；若只是緩步蠕動、量能沒跟上，寧可減半倉或直接放棄，因為低量突破最容易被反殺。\n\n**失效與止損**：跌破回調低點、或失守 20DMA 後兩個交易日站不回，結構即破，無條件出場，不等它「再回來」。\n\n**Livermore**：錢是坐著賺來的，但只在關鍵點突破時才下注——趨勢對了你才進場，錯了立刻認錯，一次亏損不該傷到本金。\n\n**風險提醒**：目前量能僅 0.88x 是全場最大破綻，假突破機率高；且 2% 帳戶風險已觸上限，不允許再加碼或往下攤平，R:R 剛好 2:1 代表沒有僥倖空間，執行紀律就是唯一的優勢。\n\n━━━━━━━━━━━━━━━\n\n**5. 🔄 GEN** — 趨勢回調 (分數 0.742)\n`當前 $30.85`\n`Trigger $32.49 | Stop $30.31 | Target $36.86`\n`R:R 1:2.0 | 2165 股 (≈$70,341, 風險 2.0%)`\nRSI 53.0 · 量 1.01x · 50DMA 斜率 3.11%\n\nGEN 正處於強勢上升趨勢中的健康回調：50DMA 五日斜率逾 3%，股價貼近 20DMA 且未跌破，顯示多方仍掌控趨勢，RSI 回到中性區，代表回調已大致消化前波漲幅；這是典型的「強勢股回踩均線」型態。\n\n待股價突破 $32.49 的觸發價進場，量能倍數僅 1.01x，需待成交量同步放大，確認突破有效；若量能不足卻急拉，不宜追價。\n\n止損設在 $30.31：跌破該價位，即代表股價失守 20DMA 的關鍵支撐；一旦跌破，趨勢就由「回調」轉為「轉弱」，應無條件離場，不找理由。\n\nO'Neil 的原則指出：買點要靠量能確認，縮量突破往往不可靠。進場後上檔空間看目標價，風險嚴守 2%，以 1:2 的風險報酬比換取波段利潤。\n\n━━━━━━━━━━━━━━━\n\n**6. 🔄 AWK** — 趨勢回調 (分數 0.73)\n`當前 $153.58`\n`Trigger $160.81 | Stop $154.69 | Target $173.06`\n`R:R 1:2.0 | 771 股 (≈$123,985, 風險 1.999%)`\nRSI 52.9 · 量 0.89x · 50DMA 斜率 1.96%\n\n**AWK｜趨勢回調**\n\n1. 原因：50日線5日斜率近2%向上、股價貼著20日線盤整，RSI 53屬中性洗盤，趨勢未破，是強勢股典型的「回踩待續攻」位置。\n2. 進場後：突破觸發價須見量能放大（現量能僅0.89倍，未過1.5倍不做），確認後以20日線作移動支撐，達目標先減半倉。\n3. 失效：跌破止損即無條件出場，代表回踩轉為破位；若日線收在50日線之下，趨勢結構已毀，不等止損直接離場。\n4. Livermore：「只在關鍵點突破時買進，不確認就按兵不動」— 這次的關鍵點就是觸發價，量不配合寧可空手。\n5. 注意：止損距觸發僅約3.8%，屬緊貼型停損，易被日常震盪掃掉；若倉位用到2%風險上限，可考慮減碼換取較寬的結構性停損（50日線下方）。\n\n━━━━━━━━━━━━━━━\n\n**7. 🔄 MCD** — 趨勢回調 (分數 0.721)\n`當前 $279.68`\n`Trigger $289.46 | Stop $278.85 | Target $310.67`\n`R:R 1:2.0 | 444 股 (≈$128,520, 風險 1.996%)`\nRSI 54.4 · 量 0.78x · 50DMA 斜率 2.0%\n\n**MCD｜趨勢回調**\n- 買點理由:50日線斜率持續向上、20日線剛回測到位,股價在均線附近縮量止穩——這是多頭趨勢中的健康換手,不是轉弱。\n- 進場條件:等收盤站上觸發價、且當日量能放大過均量才進場;目前量能低於均量,是唯一的待確認缺口,量縮突破寧可放過。\n- 失效條件:跌破止損位代表20日線支撐確認失守、回調結構轉為破位,無條件出場,不攤平、不「再等一天」。\n- 大師原則:Livermore 只做「關鍵點」突破——不在關鍵點之前搶進,突破後才押注,錯了就走。\n- 倉位已把單筆風險鎖在帳戶約 2%,因此該看的是執行,不是這筆的輸贏(Douglas)。\n\n━━━━━━━━━━━━━━━\n\n**8. 🔄 V** — 趨勢回調 (分數 0.714)\n`當前 $423.64`\n`Trigger $434.95 | Stop $418.2 | Target $468.45`\n`R:R 1:2.0 | 281 股 (≈$122,221, 風險 1.994%)`\nRSI 50.9 · 量 0.89x · 50DMA 斜率 1.41%\n\n**V 趨勢回調 setup**\n\n買點邏輯：V 目前價格僅比 20 日均線高不到 0.3%，且 50 日均線仍維持穩定上揚，RSI 回到 50 附近的中性區；這是強勢股在趨勢延續中的健康洗盤，並非趨勢轉弱。回踩均線而不跌破，正是 Livermore 所說的「在正確的時機進場」。\n\n進場後動作：等價格向上突破觸發價且成交量放大（目前量能倍數偏低，尚未確認買盤回流）再進場；若突破時沒有成交量配合，寧可再等或減碼試探。進場後，股價朝目標價走時別急著加碼。\n\n失效與止損：跌破止損價，代表股價失守 50 日均線下方的關鍵支撐，趨勢結構遭到破壞，立即出場，不討論、不攤平。單筆風險已控制在帳戶約 2%，符合 Schwager 的風險法則，虧損一筆不足以影響後續交易能力。\n\nO'Neil 提醒：動能股的關鍵是「量能加上趨勢」，缺量突破通常失敗率較高，因此量能未確認前，不追高進場。\n\n━━━━━━━━━━━━━━━\n\n**9. 🔄 YUM** — 趨勢回調 (分數 0.713)\n`當前 $163.93`\n`Trigger $171.99 | Stop $165.52 | Target $184.94`\n`R:R 1:2.0 | 729 股 (≈$125,381, 風險 1.999%)`\nRSI 49.7 · 量 1.18x · 50DMA 斜率 1.93%\n\n**YUM 趨勢回調｜交易摘要**\n\n- **買點邏輯**：50DMA 持續上揚、股價回踩 20DMA 一帶，RSI 回到中性而非超買，這是強勢股「休息」而非「轉弱」，均線附近有買盤承接、量能溫和，屬於趨勢中的低風險上車位置。\n- **執行**：現價仍在觸發價下方，現在是「等」不是「追」；只有在突破時出現量能放大才進場，突破前不預埋、不搶跑。\n- **失效條件**：收盤跌破止損位（同時失守 20DMA）代表回調結構被破壞，當場出場、不攤平、不重新解讀；若突破前量能持續萎縮、股價跌破 50DMA，這個 setup 直接作廢，不重新計算目標。\n- **部位**：已按 2% 風險法則固定，進場後只做移動停利，目標區分批減碼，讓剩下的倉位跑完。\n- **Livermore**：「股票只在關鍵點突破時買進」，在正確的時機進場，才能用小風險換取大波段；現在要做的就是耐心等那個點。\n\n━━━━━━━━━━━━━━━\n\n**10. 🔄 COR** — 趨勢回調 (分數 0.671)\n`當前 $349.36`\n`Trigger $365.78 | Stop $349.54 | Target $398.25`\n`R:R 1:2.0 | 290 股 (≈$106,076, 風險 1.996%)`\nRSI 49.0 · 量 1.51x · 50DMA 斜率 1.22%\n\n**COR｜趨勢回調佈局**\n\n1. **為什麼買**：50DMA 五日斜率仍向上、股價僅距 20DMA 不到 1%，代表這只是強勢股的正常換手；回調時量能放大至 1.5 倍，說明有承接、不是派發。\n2. **觸發後動作**：必須等突破觸發價、且當日量能同步放大才進場，290 股一次到位；不追高、不因「差一點」提前卡位，也不在獲利時加碼攤平成本。\n3. **失效條件**：收盤跌破 50DMA（約當止損區）即認錯出場——那是回調演變成趨勢破壞的分界，不是「再等等」的理由。\n4. **大師原則**：Livermore 說的「等市場證明它值得買再上車」——RSI 49 動能尚未轉強，這筆交易是用耐心換取確定性，不是用預測換取便宜。\n5. **風險所在**：最大風險是假突破後橫向磨盤，時間成本會侵蝕 1:2 的賠率；以 1.996% 帳戶風險計，勝率須達 33% 以上才划算，連續兩次觸損就必須減碼而非復仇。\n\n━━━━━━━━━━━━━━━\n\n_由 live_watcher 於開盤後監控觸發, 觸發時推送 alert。_\n_不會自動下單, 請手動在 IBKR 執行。_\n\nTo stop or manage this job, send me a new message (e.g. \"stop reminder 交易輔助_盤前掃描\")."
+    "file": "1b58a326e3cb_20261221_203130.txt",
+    "mtime": 1797856290.260165,
+    "text": "Cronjob Response: 交易輔助_盤前掃描\n(job_id: 1b58a326e3cb)\n-------------\n\n📊 **盤前掃描** (2026-12-21 HKT)\n掃描 499 隻股, 找到 **10** 個 setup\n━━━━━━━━━━━━━━━\n\n**1. 🚀 PTC** — 動能突破 (分數 0.731)\n`當前 $195.9`\n`Trigger $197.35 | Stop $195.48 | Target $201.09`\n`R:R 1:2.0 | 2524 股 (≈$498,111, 風險 2.0%)`\nRSI 56.3 · 量 3.43x · 50DMA 斜率 0.67%\n\nPTC 距 52 週高僅一步之遙，成交量達 3.43 倍，顯示買方已做好準備；量能是突破必要條件，沒有量能配合的突破只是誘多，因此這 3.43 倍量能是真正的買點訊號。突破訊號出現即按計畫進場，不追高、不等回踩，進場後讓 50 日均線承接、讓動能延伸，把交易交給機率與紀律。失效條件很清楚：一旦回落並跌破前波支撐，且 50 日均線走勢轉為走平，就代表突破失敗；觸及止損價就無條件離場，不辯解、不補倉。Livermore 說：市場永遠不會錯，錯的是人；重點在順勢加碼與小虧離場，賣出虧損、讓獲利奔跑，這筆倉位風險控制為帳戶資金的 2%。\n\n━━━━━━━━━━━━━━━\n\n**2. 🔄 ROL** — 趨勢回調 (分數 0.723)\n`當前 $37.21`\n`Trigger $37.99 | Stop $35.77 | Target $42.41`\n`R:R 1:2.0 | 2126 股 (≈$80,767, 風險 2.0%)`\nRSI 51.1 · 量 1.81x · 50DMA 斜率 1.78%\n\nROL 正處於強勢股回踩 20DMA 的整理末段，50DMA 斜率向上代表主趨勢沒壞，RSI 回到中性、量能放大 1.81 倍顯示回踩有買盤承接，這是典型「趨勢中繼」而非反轉。等價格突破觸發價再進場，不提前猜底；進場後只用一筆資金承擔既定風險，讓 1:2 的賠率替你做決定。失效條件很明確：跌破止損價代表回踩失敗、50DMA 支撐失守，無條件出場，不凹單、不攤平。Livermore 說「順勢而為，錯了就認錯」，這筆的紀律比方向更重要。\n\n━━━━━━━━━━━━━━━\n\n**3. 🚀 DRI** — 動能突破 (分數 0.692)\n`當前 $245.37`\n`Trigger $250.78 | Stop $237.04 | Target $278.26`\n`R:R 1:2.0 | 343 股 (≈$86,018, 風險 1.997%)`\nRSI 63.2 · 量 3.05x · 50DMA 斜率 1.5%\n\n**DRI 動能突破交易摘要**\n\n1. 量能 3.05 倍配合股價逼近 52 週高，50DMA 穩步上揚、RSI 健康未過熱——這是典型「強者恆強」的續勢買點，不是追高，是等它自己證明。\n2. 突破觸發價即進場；若先回踩突破區間而不破，量縮守穩可加碼，讓市場替你把方向確認完再下手。\n3. 跌破止損即無條件出場，代表突破失敗、動能反轉，不辯解、不攤平——Livermore：**「市場永遠不會錯，錯的是你的看法。」**\n4. 倉位控制在帳戶 2% 以內、R:R 1:2，這筆的意義是「錯了小痛、對了讓利潤奔跑」，不是賭一把翻身。\n5. 失效訊號：量能萎縮、跌回突破前區間、50DMA 走平——出現任一即降倉或收手。\n\n━━━━━━━━━━━━━━━\n\n**4. 🔄 TYL** — 趨勢回調 (分數 0.692)\n`當前 $407.79`\n`Trigger $418.61 | Stop $393.67 | Target $468.48`\n`R:R 1:2.0 | 189 股 (≈$79,117, 風險 1.997%)`\nRSI 49.1 · 量 2.82x · 50DMA 斜率 1.91%\n\n**TYL 趨勢回調交易摘要**\n\n1. **買點邏輯**：強勢股回踩 20 日線下方僅 1.5%，RSI 回落至中性 49 顯示洗盤而非破位；50 日線仍陡峭上揚（5 日斜率近 2%），量能暴增 2.8 倍——這是典型「回檔縮量後的關鍵 K 線放量」，動能尚未耗盡。\n\n2. **進場執行**：待價格收復 20 日線並帶量突破前波高點區（觸發價）再進場，開盤即突破須確認收盤站穩；未突破前不猜底。\n\n3. **止損紀律**：一旦收盤跌回 50 日線下方（止損價），代表趨勢結構破壞、量能假突破，無條件出場，單筆風險鎖在總資金 2% 內。\n\n4. **目標與風報比**：上攻前波高點延伸區，風報比 1:2；每筆交易只承擔 1% 帳戶風險——這是 Schwager《Market Wizards》的鐵則：**先算好能虧多少，再想能賺多少**。\n\n5. **失效條件**：量能再度萎縮、50 日線走平翻下，或突破後隔日反吞——任一出現在觸發後 3 日內，減碼或認賠。\n\n━━━━━━━━━━━━━━━\n\n**5. 🔄 AWK** — 趨勢回調 (分數 0.691)\n`當前 $153.86`\n`Trigger $160.81 | Stop $154.72 | Target $172.99`\n`R:R 1:2.0 | 775 股 (≈$124,628, 風險 2.0%)`\nRSI 53.5 · 量 1.59x · 50DMA 斜率 1.89%\n\n**AWK 趨勢回調買點**\n\n50日線斜率穩步向上、股價貼著20日線橫盤換手，RSI 53.5 屬中性未過熱，量能放大1.59倍顯示回踩有承接——這是強勢股的健康整理，而非趨勢轉弱，屬順勢續攻前的低風險上車點。\n\n觸發價一到且量能同步再放大即進場，不提前卡位、不追高於觸發價之上；進場後讓趨勢自行展開，觸及目標價前不主動獲利了結。\n\n失效條件明確：跌破止損即為整理區下緣失守、突破失敗，當日無條件出場，不攤平、不重新解讀成「只是洗盤」。\n\nLivermore 的原則：市場證明你對之前，不要加碼——等突破確認再進場，讓價格自己說話。\n\n帳戶風險上限已鎖在2%，單筆結果不影響下一筆判斷；重點是執行紀律，不是猜對方向。\n\n━━━━━━━━━━━━━━━\n\n**6. 🔄 NOC** — 趨勢回調 (分數 0.687)\n`當前 $560.67`\n`Trigger $579.32 | Stop $549.23 | Target $639.49`\n`R:R 1:2.0 | 156 股 (≈$90,374, 風險 1.989%)`\nRSI 52.2 · 量 1.88x · 50DMA 斜率 1.49%\n\n**NOC 趨勢回調買點摘要**\n\n1. 這是買點：50DMA 斜率穩定向上、股價貼著 20DMA 橫向整理，RSI 回到中性 52 且量能放大 1.88x，代表強勢股在上升趨勢中完成洗盤、籌碼換手而非趨勢反轉。\n2. 突破進場：待股價帶量站上觸發價再進場，量能須維持放大；若只是無量假突破，寧可放棄、不追價。\n3. 失效條件：跌破止損價即無條件出場，代表回調轉為破位、多頭結構被破壞，不留戀不攤平。\n4. 大師原則：Livermore 說「只買強勢股、順勢而為」，這筆 setup 的邏輯正是買在趨勢中的回調、而非逆勢抄底，進場後讓利潤奔跑。\n5. 執行紀律：帳戶風險控制在 2% 內、R:R 1:2，用機率思考——單筆輸贏不影響紀律，觸發即執行。\n\n━━━━━━━━━━━━━━━\n\n**7. 🔄 AJG** — 趨勢回調 (分數 0.662)\n`當前 $280.49`\n`Trigger $284.08 | Stop $269.39 | Target $313.46`\n`R:R 1:2.0 | 321 股 (≈$91,190, 風險 1.998%)`\nRSI 51.7 · 量 1.7x · 50DMA 斜率 1.77%\n\n**AJG 趨勢回調買點摘要**\n\n1. 這是買點：強勢股在上升 50DMA 上方健康回踩，RSI 從超買冷卻到中性、價格貼近 20DMA，這是趨勢延續中的換手，不是破位；上升趨勢中的正常回調就是低風險的上車機會。\n2. 觸發後怎麼做：突破觸發價且量能明顯放大（1.7x）即確認買盤接手，果斷進場、依原計畫掛好止損與目標，不因短暫震盪提早離場，也不加碼攤平。\n3. 失效條件：跌破止損價即代表均線支撐失守、回調轉為趨勢反轉，無條件出場，不找理由、不辯護。\n4. Livermore：該在關鍵點位進場，錯了就認錯離場——市場永遠是對的，不要跟它爭論。\n5. 倉位已把單筆風險壓在帳戶 2% 以內，R:R 1:2 讓一次虧損可由一次獲利補回，用機率思考，接受單筆虧損是成本。\n\n━━━━━━━━━━━━━━━\n\n**8. 🔄 MSCI** — 趨勢回調 (分數 0.657)\n`當前 $635.79`\n`Trigger $646.5 | Stop $618.25 | Target $703.0`\n`R:R 1:2.0 | 167 股 (≈$107,966, 風險 1.999%)`\nRSI 48.9 · 量 1.93x · 50DMA 斜率 1.32%\n\nMSCI 是典型強勢股回調：50DMA 向上傾斜且價格貼近 20DMA，RSI 回落至中性區、量能放大近 2 倍，屬「洗盤而非轉弱」的健康回踩。\n\n等突破觸發價再接，量能同步放大才進場；不追高，只買確認後的第一根突破，倉位已控在帳戶風險 2% 內。\n\n止損以技術破位為準——收盤失守 50DMA 且伴隨放量下殺即無條件出場，不等價格觸及止損位。\n\n這筆交易 R:R 為 1:2，符合 Schwager 2% 風險法則：單筆虧損上限已鎖死，剩下的交給行情,不因短線波動改變計畫。\n\n失效條件：若突破當日量能萎縮或隔日迅速跌回 20DMA 之下,視為假突破,立即減碼。\n\n━━━━━━━━━━━━━━━\n\n**9. 🔄 YUM** — 趨勢回調 (分數 0.657)\n`當前 $165.65`\n`Trigger $171.99 | Stop $165.33 | Target $185.31`\n`R:R 1:2.0 | 708 股 (≈$121,769, 風險 1.998%)`\nRSI 53.5 · 量 2.36x · 50DMA 斜率 1.79%\n\n**YUM 趨勢回調買點**\n\n1. 為什麼買：50DMA 5日斜率 +1.79% 代表中期趨勢向上，股價剛回踩 20DMA（僅 -0.41%）且 RSI 53.5 不燙不冷，量能倍數 2.36x 顯示有資金承接；這是強勢股在高檔「休息換手」的經典回調，而非走弱破位。\n2. 進場動作：等股價帶量突破觸發價再進場，確認當日收盤價收於突破位之上，收盤價站上就以既定 708 股部位執行，三角避險倉位（2%）內打滿，不因怕高而打折。\n3. 失效條件：跌破止損價即無條件出場，這代表回調結構崩塌、20DMA 支撐失守；若成交額 shrinkage 在這價位成交量縮小，是提前警訊，不等反彈再走。\n4. 大師原則：Livermore 說「只買強勢股、順勢而為、嚴守止損」，所以進場靠突破確認、出場靠機械紀律；R:R 1:2 已符合 Schwager 的風險報酬要求，賺錢靠賠率不靠猜。\n5. 心法：Douglas 提醒用機率思考——這筆交易不重要，只是連續正期望值決定中的一筆；倉位已鎖死 2%，接受它可能失效，不要放大部位也不再加倉。\n\n━━━━━━━━━━━━━━━\n\n**10. 🔄 CME** — 趨勢回調 (分數 0.641)\n`當前 $312.28`\n`Trigger $316.8 | Stop $305.52 | Target $339.37`\n`R:R 1:2.0 | 418 股 (≈$132,422, 風險 1.998%)`\nRSI 51.4 · 量 1.78x · 50DMA 斜率 1.39%\n\nCME 目前處於上升趨勢中的健康回調：50DMA 斜率穩定向上、股價貼近 20DMA 但未跌破，RSI 51 顯示多頭動能尚未過熱。同時 1.78x 量能放大，顯示有承接意願。這是「強勢股回踩均線」的逢低介入點，並非追高。\n\n突破觸發價時進場，代表市場已用成交量確認突破，可先建立部位；若僅緩步上漲、量能未同步放大，則耐心等回踩均線後再進場。\n\n止損條件明確：跌破 50DMA 支撐區，多方結構即失效，應立刻出場，不討論、不攤平。風險報酬比為 1:2，倉位控制在帳戶風險約 2% 以內，符合 Schwager 的鐵則：單筆最大虧損不能威脅整體本金存活，保留下檔才是長期留在牌桌的唯一方式。\n\n━━━━━━━━━━━━━━━\n\n_由 live_watcher 於開盤後監控觸發, 觸發時推送 alert。_\n_不會自動下單, 請手動在 IBKR 執行。_\n\nTo stop or manage this job, send me a new message (e.g. \"stop reminder 交易輔助_盤前掃描\")."
    },
    "category": "交易掃描"
   },
@@ -139,14 +139,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/live_watcher.py",
-   "last_run_at": "2026-12-18T23:31:09.330693+08:00",
+   "last_run_at": "2026-12-21T23:30:57.914696+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T21:00:00+08:00",
+   "next_run_at": "2026-12-22T21:00:00+08:00",
    "output": {
-    "file": "2026-12-18_23-31-09.md",
-    "mtime": 1797607869.302098,
-    "text": "# Cron Job: 交易輔助_盤中監控_上半段\n\n**Job ID:** 041fc309b280\n**Run Time:** 2026-12-18 23:31:09\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-21_23-30-57.md",
+    "mtime": 1797867057.8852572,
+    "text": "# Cron Job: 交易輔助_盤中監控_上半段\n\n**Job ID:** 041fc309b280\n**Run Time:** 2026-12-21 23:30:57\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -157,14 +157,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/live_watcher.py",
-   "last_run_at": "2026-12-19T03:30:54.108347+08:00",
+   "last_run_at": "2026-12-22T00:30:51.865224+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-22T00:00:00+08:00",
+   "next_run_at": "2026-12-22T01:00:00+08:00",
    "output": {
-    "file": "2026-12-19_03-30-54.md",
-    "mtime": 1797622254.0810215,
-    "text": "# Cron Job: 交易輔助_盤中監控_後半段\n\n**Job ID:** 88c69370ec39\n**Run Time:** 2026-12-19 03:30:54\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-22_00-30-51.md",
+    "mtime": 1797870651.8335733,
+    "text": "# Cron Job: 交易輔助_盤中監控_後半段\n\n**Job ID:** 88c69370ec39\n**Run Time:** 2026-12-22 00:30:51\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -229,14 +229,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "us_stock_scanner/daily_top5_scanner.py",
-   "last_run_at": "2026-12-18T22:31:14.981779+08:00",
+   "last_run_at": "2026-12-21T22:31:01.110020+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T22:30:00+08:00",
+   "next_run_at": "2026-12-22T22:30:00+08:00",
    "output": {
-    "file": "2026-12-18_22-31-12.md",
-    "mtime": 1797604272.9314394,
-    "text": "# Cron Job: 每日活躍美股Top5掃描\n\n**Job ID:** b6b9125384d8\n**Run Time:** 2026-12-18 22:31:12\n**Mode:** no_agent (script)\n\n---\n\n🚀 **每日活躍美股 Top 5 即時掃描** (2026-12-18 HKT)\n掃描 23 隻活躍股，推薦 **Top 5**\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**1. ⚠️ AVGO** — 評分 56.8\n`當前 $383.25 (-1.49%) | 量能 0.10x`\n`RSI 70.1 | 20DMA $332 | 50DMA $335`\n`52W距離 -1.6% | Fwd PE 12.498428`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**2. ⚠️ AMZN** — 評分 54.3\n`當前 $261.28 (+0.71%) | 量能 0.17x`\n`RSI 52.9 | 20DMA $255 | 50DMA $257`\n`52W距離 -5.1% | Fwd PE 23.911503`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**3. 📊 SHOP** — 評分 41.5\n`當前 $163.94 (-1.61%) | 量能 0.06x`\n`RSI 74.5 | 20DMA $148 | 50DMA $155`\n`52W距離 -9.4% | Fwd PE 66.483635`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**4. 📊 NFLX** — 評分 35.9\n`當前 $60.65 (+0.28%) | 量能 0.11x`\n`RSI 46.4 | 20DMA $60 | 50DMA $63`\n`52W距離 -17.9% | Fwd PE 16.146503`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**5. 📊 META** — 評分 34.2\n`當前 $713.47 (+1.37%) | 量能 0.15x`\n`RSI 69.6 | 20DMA $644 | 50DMA $649`\n`52W距離 -8.4% | Fwd PE 20.061668`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n_分析基於七書理論框架 | 不構成投資建議_\n_檔案已存檔至 ~/美股投資/市場分析/_"
+    "file": "2026-12-21_22-30-59.md",
+    "mtime": 1797863459.0486522,
+    "text": "# Cron Job: 每日活躍美股Top5掃描\n\n**Job ID:** b6b9125384d8\n**Run Time:** 2026-12-21 22:30:59\n**Mode:** no_agent (script)\n\n---\n\n🚀 **每日活躍美股 Top 5 即時掃描** (2026-12-21 HKT)\n掃描 23 隻活躍股，推薦 **Top 5**\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**1. 💎 AMZN** — 評分 61.4\n`當前 $268.66 (+1.62%) | 量能 0.05x`\n`RSI 56.6 | 20DMA $256 | 50DMA $257`\n`52W距離 -2.4% | Fwd PE 24.568787`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**2. 💎 AVGO** — 評分 60.3\n`當前 $393.79 (+0.70%) | 量能 0.03x`\n`RSI 70.3 | 20DMA $337 | 50DMA $335`\n`52W距離 -0.3% | Fwd PE 12.835541`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**3. ⚠️ TSLA** — 評分 53.6\n`當前 $400.86 (+1.91%) | 量能 0.07x`\n`RSI 41.3 | 20DMA $384 | 50DMA $382`\n`52W距離 -6.9% | Fwd PE 186.73698`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**4. 📊 GOOGL** — 評分 40.9\n`當前 $294.96 (+4.42%) | 量能 0.11x`\n`RSI 46.8 | 20DMA $281 | 50DMA $296`\n`52W距離 -18.9% | Fwd PE 19.047457`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n**5. 📊 MSFT** — 評分 40.6\n`當前 $462.70 (+2.33%) | 量能 0.07x`\n`RSI 45.7 | 20DMA $461 | 50DMA $500`\n`52W距離 -17.1% | Fwd PE 19.078701`\n\n_LLM 分析生成中..._\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n_分析基於七書理論框架 | 不構成投資建議_\n_檔案已存檔至 ~/美股投資/市場分析/_"
    },
    "category": "交易掃描"
   },
@@ -265,14 +265,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/run_premarket_gappers_once.sh",
-   "last_run_at": "2026-12-18T20:31:13.913417+08:00",
-   "last_status": "error",
-   "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<stdin>\", line 13, in <module>\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 216, in urlopen\n    return opener.open(url, data, timeout)\n           ^",
-   "next_run_at": "2026-12-21T20:30:00+08:00",
+   "last_run_at": "2026-12-21T20:33:39.051236+08:00",
+   "last_status": "ok",
+   "last_error": null,
+   "next_run_at": "2026-12-22T20:30:00+08:00",
    "output": {
-    "file": "2026-12-18_20-31-11.md",
-    "mtime": 1797597071.7689292,
-    "text": "# Cron Job: 交易輔助_Humbled_ScannerA_盤前Gappers\n\n**Job ID:** 2290289cb158\n**Run Time:** 2026-12-18 20:31:11\n**Mode:** no_agent (script)\n**Status:** script failed\n\nScript exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<stdin>\", line 13, in <module>\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 216, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 519, in open\n    response = self._open(req, data)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 536, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 496, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 1391, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/urllib/request.py\", line 1352, in do_open\n    r = h.getresponse()\n        ^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/http/client.py\", line 1443, in getresponse\n    response.begin()\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/http/client.py\", line 337, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/http/client.py\", line 298, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/socket.py\", line 718, in readinto\n    return self._sock.recv_into(b)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/ssl.py\", line 1326, in recv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jasonckfan/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/ssl.py\", line 1178, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out"
+    "file": "2026-12-21_20-33-36.md",
+    "mtime": 1797856416.989742,
+    "text": "# Cron Job: 交易輔助_Humbled_ScannerA_盤前Gappers\n\n**Job ID:** 2290289cb158\n**Run Time:** 2026-12-21 20:33:36\n**Mode:** no_agent (script)\n\n---\n\nPremarket Gappers: 0 names. Top:"
    },
    "category": "交易掃描"
   },
@@ -283,14 +283,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/trend_join_long_scanner.py",
-   "last_run_at": "2026-12-18T23:31:11.902086+08:00",
+   "last_run_at": "2026-12-21T23:30:59.451264+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T22:00:00+08:00",
+   "next_run_at": "2026-12-22T22:00:00+08:00",
    "output": {
-    "file": "2026-12-18_23-31-09.md",
-    "mtime": 1797607869.8391118,
-    "text": "# Cron Job: 交易輔助_Humbled_ScannerB_TJL_晚段\n\n**Job ID:** 971501df1bd8\n**Run Time:** 2026-12-18 23:31:09\n**Mode:** no_agent (script)\n\n---\n\n⚡ **Trend Join Long Scanner** (2026-12-18T10:31:00.176135-05:00 ET)\n來源: watchlist:watchlist_2026-12-18.json / yfinance(Yahoo online) | 檢查 10 隻 | 命中 1 隻\n\n**PASS / 新訊號:**\n🟢 **V** $430.19 () — PMH $425.5378, HOD $430.15, PDH $424.27; 無 catalyst 資料\nMETA ✅ V (tjl): 3/6 PASS |   ✅ E1 |   ✅ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ❌ E6\n\n_只作 alert；不自動下單。資料源為 Yahoo/yfinance，可能延遲或缺少 premarket bars，請在 IBKR 手動確認。_"
+    "file": "2026-12-21_23-30-59.md",
+    "mtime": 1797867059.4252489,
+    "text": "# Cron Job: 交易輔助_Humbled_ScannerB_TJL_晚段\n\n**Job ID:** 971501df1bd8\n**Run Time:** 2026-12-21 23:30:59\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -301,14 +301,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/trend_join_long_scanner.py",
-   "last_run_at": "2026-12-19T01:30:56.823554+08:00",
+   "last_run_at": "2026-12-22T00:30:54.268699+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-22T00:00:00+08:00",
+   "next_run_at": "2026-12-22T01:00:00+08:00",
    "output": {
-    "file": "2026-12-19_01-30-56.md",
-    "mtime": 1797615056.7998598,
-    "text": "# Cron Job: 交易輔助_Humbled_ScannerB_TJL_凌晨段\n\n**Job ID:** 93ab8a2af180\n**Run Time:** 2026-12-19 01:30:56\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-22_00-30-54.md",
+    "mtime": 1797870654.2415345,
+    "text": "# Cron Job: 交易輔助_Humbled_ScannerB_TJL_凌晨段\n\n**Job ID:** 93ab8a2af180\n**Run Time:** 2026-12-22 00:30:54\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -319,14 +319,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/large_cap_midday_swing_scanner.py",
-   "last_run_at": "2026-12-19T00:30:56.445248+08:00",
+   "last_run_at": "2026-12-22T00:30:51.669335+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-22T00:30:00+08:00",
+   "next_run_at": "2026-12-23T00:30:00+08:00",
    "output": {
-    "file": "2026-12-19_00-30-56.md",
-    "mtime": 1797611456.3016825,
-    "text": "# Cron Job: 交易輔助_策略D_8EMA中午Swing\n\n**Job ID:** dff00c6cf7aa\n**Run Time:** 2026-12-19 00:30:56\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-22_00-30-51.md",
+    "mtime": 1797870651.612577,
+    "text": "# Cron Job: 交易輔助_策略D_8EMA中午Swing\n\n**Job ID:** dff00c6cf7aa\n**Run Time:** 2026-12-22 00:30:51\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -337,14 +337,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "backup_investment_agent_git.sh",
-   "last_run_at": "2026-12-20T09:16:56.623175+08:00",
-   "last_status": "ok",
+   "last_run_at": "2026-12-21T09:17:22.761558+08:00",
+   "last_status": "delivery_failed",
    "last_error": null,
-   "next_run_at": "2026-12-21T09:15:00+08:00",
+   "next_run_at": "2026-12-22T09:15:00+08:00",
    "output": {
-    "file": "2026-12-20_09-16-54.md",
-    "mtime": 1797729414.5623357,
-    "text": "# Cron Job: 投資助理_本地Git備份\n\n**Job ID:** 2480e3dfe54e\n**Run Time:** 2026-12-20 09:16:54\n**Mode:** no_agent (script)\n\n---\n\nInvestment backup OK: changed=yes remote=failed head=a7f7cf0b"
+    "file": "2026-12-21_09-16-54.md",
+    "mtime": 1797815814.6104014,
+    "text": "# Cron Job: 投資助理_本地Git備份\n\n**Job ID:** 2480e3dfe54e\n**Run Time:** 2026-12-21 09:16:54\n**Mode:** no_agent (script)\n\n---\n\nInvestment backup OK: changed=yes remote=failed head=3be20597"
    },
    "category": "系統維護"
   },
@@ -355,14 +355,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/sector_rs_scanner.py",
-   "last_run_at": "2026-12-18T20:01:01.274021+08:00",
+   "last_run_at": "2026-12-21T20:00:51.929301+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T20:00:00+08:00",
+   "next_run_at": "2026-12-22T20:00:00+08:00",
    "output": {
-    "file": "2026-12-18_20-00-59.md",
-    "mtime": 1797595259.2065072,
-    "text": "# Cron Job: 交易輔助_板塊RS_Sector_RS\n\n**Job ID:** 2939b402f2f2\n**Run Time:** 2026-12-18 20:00:59\n**Mode:** no_agent (script)\n\n---\n\n📊 <b>板塊相對強度 報告</b> (2026-12-18 HKT)\n基準 SPY: 1週 +2.22% | 4週 -1.51% | 13週 -5.59%\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📋 <b>完整排名</b> (RS Score 降序)\n<pre>\n#      ETF          板塊     RS   超SPY 1w   超SPY 4w  超SPY 13w\n───────────────────────────────────────────────────────────\n1      XLC        通訊服務  +3.52    -0.77%    +6.76%    +6.20%\n2     XLRE         房地產  +3.43    -0.29%    +2.87%   +10.41%\n3      XLV          醫療  +3.26    -3.25%    -0.35%   +11.58%\n4      XLP        必需消費  +1.26    -4.33%    -1.95%   +12.59%\n5      XLY       非必需消費  +1.12    -1.35%    -1.71%    +9.71%\n6      XLU        公用事業  +0.92    -2.60%    -0.39%   +10.29%\n7      XLK          科技  +0.40    +5.09%    +2.53%    -7.03%\n8      XLI          工業  -0.44    -1.50%    +0.90%    +2.25%\n9      XLF          金融  -0.74    -2.99%    -2.33%    +3.05%\n10     XLB          材料  -2.27    -4.80%    -2.43%    +2.99%\n11     XLE          能源  -2.83    -7.24%    -2.73%    -2.61%\n</pre>\n\n🎯 <b>重點摘要</b>\n　🟢 重倉 Top 3: XLC, XLRE, XLV\n　🔴 避開 Bottom 3: XLF, XLB, XLE\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>如何用 (ABCD 策略加權過濾)</b>\nTop 3 sector 內成分股 → 維持或加倉\nBottom 3 sector 內成分股 → 降倉或避開\nXLE/RS 排名 = 觀察板塊輪動訊號\n\n_基於 IBD/O'Neil RS Rating 改進算法_"
+    "file": "2026-12-21_20-00-49.md",
+    "mtime": 1797854449.8579075,
+    "text": "# Cron Job: 交易輔助_板塊RS_Sector_RS\n\n**Job ID:** 2939b402f2f2\n**Run Time:** 2026-12-21 20:00:49\n**Mode:** no_agent (script)\n\n---\n\n📊 <b>板塊相對強度 報告</b> (2026-12-21 HKT)\n基準 SPY: 1週 +3.47% | 4週 +1.94% | 13週 -5.65%\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📋 <b>完整排名</b> (RS Score 降序)\n<pre>\n#      ETF          板塊     RS   超SPY 1w   超SPY 4w  超SPY 13w\n───────────────────────────────────────────────────────────\n1      XLC        通訊服務  +4.27    -0.76%    +8.99%    +4.99%\n2      XLV          醫療  +2.09    -4.26%    -1.61%   +11.00%\n3     XLRE         房地產  +1.95    -1.79%    +1.37%    +9.67%\n4      XLY       非必需消費  +1.86    -1.39%    -0.40%   +10.50%\n5      XLP        必需消費  +1.71    -3.63%    -2.74%   +14.47%\n6      XLU        公用事業  +1.23    -0.70%    -2.03%   +11.34%\n7      XLE          能源  +0.16    -1.38%    -3.32%    +1.80%\n8      XLK          科技  -0.09    +4.35%    +2.78%    -7.99%\n9      XLI          工業  -0.53    -1.97%    +0.92%    +3.30%\n10     XLF          金融  -0.68    -2.36%    -3.15%    +3.88%\n11     XLB          材料  -2.44    -5.27%    -2.87%    +4.15%\n</pre>\n\n🎯 <b>重點摘要</b>\n　🟢 重倉 Top 3: XLC, XLV, XLRE\n　🔴 避開 Bottom 3: XLI, XLF, XLB\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>如何用 (ABCD 策略加權過濾)</b>\nTop 3 sector 內成分股 → 維持或加倉\nBottom 3 sector 內成分股 → 降倉或避開\nXLE/RS 排名 = 觀察板塊輪動訊號\n\n_基於 IBD/O'Neil RS Rating 改進算法_"
    },
    "category": "交易掃描"
   },
@@ -373,14 +373,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/orb_scanner.py",
-   "last_run_at": "2026-12-18T22:45:54.241142+08:00",
+   "last_run_at": "2026-12-21T22:45:45.420021+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T21:00:00+08:00",
+   "next_run_at": "2026-12-22T21:00:00+08:00",
    "output": {
-    "file": "2026-12-18_22-45-54.md",
-    "mtime": 1797605154.216864,
-    "text": "# Cron Job: 交易輔助_ORB_盤中每15分鐘\n\n**Job ID:** b1d7b306ab78\n**Run Time:** 2026-12-18 22:45:54\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-21_22-45-45.md",
+    "mtime": 1797864345.3957222,
+    "text": "# Cron Job: 交易輔助_ORB_盤中每15分鐘\n\n**Job ID:** b1d7b306ab78\n**Run Time:** 2026-12-21 22:45:45\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -391,14 +391,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/vcp_scanner.py",
-   "last_run_at": "2026-12-18T20:31:04.176998+08:00",
+   "last_run_at": "2026-12-21T20:30:55.498610+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T20:30:00+08:00",
+   "next_run_at": "2026-12-22T20:30:00+08:00",
    "output": {
-    "file": "2026-12-18_20-31-02.md",
-    "mtime": 1797597062.0720003,
-    "text": "# Cron Job: 交易輔助_VCP_盤前掃描\n\n**Job ID:** 833082f43ccb\n**Run Time:** 2026-12-18 20:31:02\n**Mode:** no_agent (script)\n\n---\n\n📊 <b>VCP 變盤 訊號</b> (2026-12-18 HKT)\nTrend Template + VCP 形態 | 掃描 30 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📋 <b>VCP setup 列表</b> (4 隻)\n<pre>\n代碼       Trend       當前    Pivot                  收縮序列     量能爆發\n───────────────────────────────────────────────────────────────\nPLTR       9/9   194.80   192.22          18.9% → 9.9%      — 否\nMETA       8/9   703.80   647.95         24.3% → 13.8%      — 否\nAMD        7/9   507.18   492.77         37.6% → 18.3%      — 否\nAVGO       7/9   389.05   346.06         24.7% → 13.1%      — 否\n</pre>\n\n🎯 <b>META 評估 (各 setup)</b>\n<code>PLTR</code>: META ⚠️ PLTR (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6\n<code>META</code>: META ⚠️ META (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6\n<code>AMD</code>: META ⚠️ AMD (vcp): 1/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ❌ E5 |   ✅ E6\n<code>AVGO</code>: META ⚠️ AVGO (vcp): 1/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ❌ E5 |   ✅ E6\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>VCP 玩法</b>\n突破 Pivot 價買入, 止損 = VCP 區間低端\nVCP = Mark Minervini 核心策略, 歷史勝率 60-70%"
+    "file": "2026-12-21_20-30-53.md",
+    "mtime": 1797856253.4298475,
+    "text": "# Cron Job: 交易輔助_VCP_盤前掃描\n\n**Job ID:** 833082f43ccb\n**Run Time:** 2026-12-21 20:30:53\n**Mode:** no_agent (script)\n\n---\n\n📊 <b>VCP 變盤 訊號</b> (2026-12-21 HKT)\nTrend Template + VCP 形態 | 掃描 30 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📋 <b>VCP setup 列表</b> (4 隻)\n<pre>\n代碼       Trend       當前    Pivot                  收縮序列     量能爆發\n───────────────────────────────────────────────────────────────\nAMZN       9/9   264.38   267.00         13.6% → 13.9%      🔥 是\nPLTR       9/9   204.26   192.22          18.9% → 9.9%      🔥 是\nMETA       8/9   712.46   647.95         24.3% → 13.8%      — 否\nAMD        8/9   512.84   492.77         37.6% → 18.3%      — 否\n</pre>\n\n🎯 <b>META 評估 (各 setup)</b>\n<code>AMZN</code>: META ⚠️ AMZN (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6\n<code>PLTR</code>: META ⚠️ PLTR (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6\n<code>META</code>: META ⚠️ META (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6\n<code>AMD</code>: META ⚠️ AMD (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>VCP 玩法</b>\n突破 Pivot 價買入, 止損 = VCP 區間低端\nVCP = Mark Minervini 核心策略, 歷史勝率 60-70%"
    },
    "category": "交易掃描"
   },
@@ -409,14 +409,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/export_to_excel.py",
-   "last_run_at": "2026-12-21T00:30:48.047378+08:00",
+   "last_run_at": "2026-12-22T00:30:55.505867+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T01:00:00+08:00",
+   "next_run_at": "2026-12-22T01:00:00+08:00",
    "output": {
-    "file": "2026-12-21_00-30-45.md",
-    "mtime": 1797784245.992268,
-    "text": "# Cron Job: 交易輔助_Excel統一報告\n\n**Job ID:** e83182ddf4ce\n**Run Time:** 2026-12-21 00:30:45\n**Mode:** no_agent (script)\n\n---\n\n📊 Excel 報告: /home/jasonckfan/美股投資/交易記錄/unified_signals_20261221.xlsx\n   總信號: 0\n   ℹ️  保留現有 Excel (unified_signals_20261221.xlsx, mtime=00:00:48), 不覆寫\n   ℹ️  今日無新信號, 跳過 Telegram 附件推送"
+    "file": "2026-12-22_00-30-52.md",
+    "mtime": 1797870652.4415636,
+    "text": "# Cron Job: 交易輔助_Excel統一報告\n\n**Job ID:** e83182ddf4ce\n**Run Time:** 2026-12-22 00:30:52\n**Mode:** no_agent (script)\n\n---\n\n📊 Excel 報告: /home/jasonckfan/美股投資/交易記錄/unified_signals_20261222.xlsx\n   總信號: 8\n   F ORB 突破: 8 個 (LCID, CCL, QLYS, FORM, VECO, PTCT, UPST, BCRX)\n\n   ✅ Telegram 附件已推送\nMEDIA:/home/jasonckfan/美股投資/交易記錄/unified_signals_20261222.xlsx"
    },
    "category": "交易掃描"
   },
@@ -445,14 +445,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "market_monitor/kelileo_watcher.py",
-   "last_run_at": "2026-12-21T00:00:52.182491+08:00",
+   "last_run_at": "2026-12-22T00:00:49.756299+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T06:00:00+08:00",
+   "next_run_at": "2026-12-22T06:00:00+08:00",
    "output": {
-    "file": "2026-12-21_00-00-51.md",
-    "mtime": 1797782451.1286204,
-    "text": "# Cron Job: 茄利略CUP_新影片監控\n\n**Job ID:** f03d4ac0fb8f\n**Run Time:** 2026-12-21 00:00:51\n**Mode:** no_agent (script)\n\n---\n\n📺 **茄利略 CUP 發佈新影片**\n\n🟢 **AI 做交易研究的問題：為何換甚麼模型，答案都一樣？【中文字幕/ English Subtitle】**\n📅 2026-12-20\n\n📝 重點:\n- **AI分析結論偏向「人云亦云」，唔可以照單全收**：影片主講人問AI美股由10月6號見頂後係牛市調整定熊市反彈，AI用六分鐘得出結論「最似2000年科網爆煲」，但論點大部分係周街都睇到嘅大路嘢，換model再問套路差唔多，AI仲會講錯方向。**投資建議**：唔好倚賴AI直接畀結論或預測，尤其係「見底未」呢類判斷，AI只係搬字過紙，冇獨立優勢。\n\n- **正確用法係「自己提假設，叫AI用獨有數據驗證」**：片中用兩個真實例子示範——12月15號標普500跌穿11月低位後，用自己嘅市寬紀錄去睇；同埋用二十幾年數據檢驗自己交易系統入面一道閘到底有無用。**投資建議**：投資者應該先有自己嘅假設同框架，再叫AI幫手翻查一手年報、獨有數據庫去做驗證，咁先至有增值；唔好調轉頭叫AI幫你諗結論。\n\n- **冇數據庫嘅投資者要識避開「AI slop」**：影片最後講到，如果你冇自己嘅數據庫，就要小心AI生成嘅垃圾內容（AI slop），避免被似是而非嘅分析誤導。**目標股票/市場**：影片聚焦**美股大市（標普500）**嘅見底判斷同市寬指標，並以**2000年科網股爆破**作為歷史對照；文中冇點名個別目標股票，重點係提醒投資者唔好因為AI話「最似2000年」就貿然行動。\n\n🔗 https://www.youtube.com/watch?v=XXcuWDTg36c"
+    "file": "2026-12-22_00-00-49.md",
+    "mtime": 1797868849.6694355,
+    "text": "# Cron Job: 茄利略CUP_新影片監控\n\n**Job ID:** f03d4ac0fb8f\n**Run Time:** 2026-12-22 00:00:49\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "KOL／專題監控"
   },
@@ -463,14 +463,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/abcd_notes_sync.py",
-   "last_run_at": "2026-12-21T00:35:44.308296+08:00",
+   "last_run_at": "2026-12-22T00:35:44.427169+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T01:05:00+08:00",
+   "next_run_at": "2026-12-22T01:05:00+08:00",
    "output": {
-    "file": "2026-12-21_00-35-44.md",
-    "mtime": 1797784544.2816162,
-    "text": "# Cron Job: 交易輔助_ABCD策略備忘錄\n\n**Job ID:** 0f52af1be96c\n**Run Time:** 2026-12-21 00:35:44\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-22_00-35-44.md",
+    "mtime": 1797870944.4036207,
+    "text": "# Cron Job: 交易輔助_ABCD策略備忘錄\n\n**Job ID:** 0f52af1be96c\n**Run Time:** 2026-12-22 00:35:44\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "交易掃描"
   },
@@ -481,14 +481,14 @@
    "enabled": true,
    "deliver": "local",
    "script": "trading_assistant/atr_squeeze_scanner.py",
-   "last_run_at": "2026-12-18T21:02:03.570548+08:00",
+   "last_run_at": "2026-12-21T21:01:52.724400+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T21:00:00+08:00",
+   "next_run_at": "2026-12-22T21:00:00+08:00",
    "output": {
-    "file": "2026-12-18_21-02-03.md",
-    "mtime": 1797598923.5400143,
-    "text": "# Cron Job: G ATR Squeeze daily scanner\n\n**Job ID:** 057a1bc30424\n**Run Time:** 2026-12-18 21:02:03\n**Mode:** no_agent (script)\n\n---\n\n🌀 <b>ATR 收縮 突破訊號</b> (2026-12-18 HKT)\n低波壓縮 + 上軌突破 + 量能確認 | 掃描 501 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\n⚠️ <b>掃描結果</b>\n目前無可交易 setup。\n💡 條件:\n　• 找連續壓縮後爆破嘅股票\n　• 結合上升趨勢過濾 (close > 50SMA > 200SMA)\n　• 嚴守止損 = max(20SMA, entry - 1.5ATR)\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>玩法</b>\n突破 BB 上軌 + 量能確認時買入, 持倉 3-15 日\nATR Squeeze = TTM Squeeze 變體, 配合趨勢過濾勝率 60%+"
+    "file": "2026-12-21_21-01-52.md",
+    "mtime": 1797858112.6939344,
+    "text": "# Cron Job: G ATR Squeeze daily scanner\n\n**Job ID:** 057a1bc30424\n**Run Time:** 2026-12-21 21:01:52\n**Mode:** no_agent (script)\n\n---\n\n🌀 <b>ATR 收縮 突破訊號</b> (2026-12-21 HKT)\n低波壓縮 + 上軌突破 + 量能確認 | 掃描 501 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📋 <b>ATR 收縮 setup 列表</b> (1 隻)\n<pre>\n代碼            信心    Entry     Stop       T1  R:R     壓縮%     量能    距52W高\n────────────────────────────────────────────────────────────────────────\nCCL       74/100    31.25    29.67    34.42 2.00     27%  3.93x     6.6%\n</pre>\n\n🎯 <b>META 評估 (各 setup)</b>\n<code>CCL</code>: META ⚠️ CCL (atr_squeeze): 1/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ❌ E5 |   ✅ E6\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>玩法</b>\n突破 BB 上軌 + 量能確認時買入, 持倉 3-15 日\nATR Squeeze = TTM Squeeze 變體, 配合趨勢過濾勝率 60%+"
    },
    "category": "交易掃描"
   },
@@ -499,14 +499,14 @@
    "enabled": true,
    "deliver": "local",
    "script": "trading_assistant/bull_flag_scanner.py",
-   "last_run_at": "2026-12-21T00:46:45.769494+08:00",
+   "last_run_at": "2026-12-22T00:46:46.115394+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T01:00:00+08:00",
+   "next_run_at": "2026-12-22T01:00:00+08:00",
    "output": {
-    "file": "2026-12-21_00-46-45.md",
-    "mtime": 1797785205.7336595,
-    "text": "# Cron Job: H Bull Flag intraday scanner\n\n**Job ID:** cd2a7058a628\n**Run Time:** 2026-12-21 00:46:45\n**Mode:** no_agent (script)\n\n---\n\n🚩 <b>牛旗 突破訊號</b> (2026-12-21 HKT)\n急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\n⚠️ <b>掃描結果</b>\n目前無可交易 setup。\n💡 條件:\n　• Pole = 5-15 日急漲 ≥ +15%\n　• Flag = 5-15 日窄幅整理 (回撤 < 38.2%)\n　• 突破上沿 + 量能 1.5x = 進場\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>玩法</b>\n突破 Flag 上沿 + 量能買入, T1 = entry + Pole 高度\nBull Flag = O'Neil/Weinstein 經典形態, 勝率 55-65%"
+    "file": "2026-12-22_00-46-46.md",
+    "mtime": 1797871606.0819967,
+    "text": "# Cron Job: H Bull Flag intraday scanner\n\n**Job ID:** cd2a7058a628\n**Run Time:** 2026-12-22 00:46:46\n**Mode:** no_agent (script)\n\n---\n\n🚩 <b>牛旗 突破訊號</b> (2026-12-22 HKT)\n急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\n⚠️ <b>掃描結果</b>\n目前無可交易 setup。\n💡 條件:\n　• Pole = 5-15 日急漲 ≥ +15%\n　• Flag = 5-15 日窄幅整理 (回撤 < 38.2%)\n　• 突破上沿 + 量能 1.5x = 進場\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>玩法</b>\n突破 Flag 上沿 + 量能買入, T1 = entry + Pole 高度\nBull Flag = O'Neil/Weinstein 經典形態, 勝率 55-65%"
    },
    "category": "交易掃描"
   },
@@ -517,14 +517,14 @@
    "enabled": true,
    "deliver": "local",
    "script": "trading_assistant/cup_handle_scanner.py",
-   "last_run_at": "2026-12-18T20:31:57.695842+08:00",
+   "last_run_at": "2026-12-21T20:32:01.252249+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T20:30:00+08:00",
+   "next_run_at": "2026-12-22T20:30:00+08:00",
    "output": {
-    "file": "2026-12-18_20-31-57.md",
-    "mtime": 1797597117.6666114,
-    "text": "# Cron Job: J Cup &amp; Handle daily scanner\n\n**Job ID:** f60db0d978f4\n**Run Time:** 2026-12-18 20:31:57\n**Mode:** no_agent (script)\n\n---\n\n☕ <b>杯柄 突破訊號</b> (2026-12-18 HKT)\nO'Neil 杯柄形態 + Pivot 突破 | 掃描 501 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\n⚠️ <b>掃描結果</b>\n目前無可交易 setup。\n💡 條件:\n　• Cup 深 12-50%, U 字底 (非 V), 右壁回到左壁附近\n　• Handle 5-25 日輕微回撤 (≤ 12%)\n　• Pivot = Handle 高 + 0.1%, 量能 1.5x 50日均\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>玩法</b>\n突破 Pivot 買入, T1 = entry + Cup 深度\nCup & Handle = O'Neil CANSLIM 經典 base, 大牛市勝率 60%+"
+    "file": "2026-12-21_20-32-01.md",
+    "mtime": 1797856321.2206979,
+    "text": "# Cron Job: J Cup &amp; Handle daily scanner\n\n**Job ID:** f60db0d978f4\n**Run Time:** 2026-12-21 20:32:01\n**Mode:** no_agent (script)\n\n---\n\n☕ <b>杯柄 突破訊號</b> (2026-12-21 HKT)\nO'Neil 杯柄形態 + Pivot 突破 | 掃描 501 隻\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\n⚠️ <b>掃描結果</b>\n目前無可交易 setup。\n💡 條件:\n　• Cup 深 12-50%, U 字底 (非 V), 右壁回到左壁附近\n　• Handle 5-25 日輕微回撤 (≤ 12%)\n　• Pivot = Handle 高 + 0.1%, 量能 1.5x 50日均\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n💡 <b>玩法</b>\n突破 Pivot 買入, T1 = entry + Cup 深度\nCup & Handle = O'Neil CANSLIM 經典 base, 大牛市勝率 60%+"
    },
    "category": "交易掃描"
   },
@@ -535,14 +535,14 @@
    "enabled": true,
    "deliver": "local",
    "script": "backup_cron_jobs.sh",
-   "last_run_at": "2026-12-20T09:01:53.879392+08:00",
+   "last_run_at": "2026-12-21T09:01:53.849954+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T09:00:00+08:00",
+   "next_run_at": "2026-12-22T09:00:00+08:00",
    "output": {
-    "file": "2026-12-20_09-01-53.md",
-    "mtime": 1797728513.849398,
-    "text": "# Cron Job: Cron Jobs 自動備份至 Gitea\n\n**Job ID:** 46141cbff660\n**Run Time:** 2026-12-20 09:01:53\n**Mode:** no_agent (script)\n\n---\n\n⚠️  Local backup committed, Gitea push FAILED after retries: 39 jobs\n    Host may be down. Local backup preserved in /home/jasonckfan/backup-repos/jason-investment-agent-code/cron_backup"
+    "file": "2026-12-21_09-01-53.md",
+    "mtime": 1797814913.8069627,
+    "text": "# Cron Job: Cron Jobs 自動備份至 Gitea\n\n**Job ID:** 46141cbff660\n**Run Time:** 2026-12-21 09:01:53\n**Mode:** no_agent (script)\n\n---\n\n⚠️  Local backup committed, Gitea push FAILED after retries: 39 jobs\n    Host may be down. Local backup preserved in /home/jasonckfan/backup-repos/jason-investment-agent-code/cron_backup"
    },
    "category": "系統維護"
   },
@@ -553,14 +553,14 @@
    "enabled": true,
    "deliver": "local",
    "script": "regen_dashboard.sh",
-   "last_run_at": "2026-12-18T23:37:03.922857+08:00",
+   "last_run_at": "2026-12-21T23:36:54.703382+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T23:35:00+08:00",
+   "next_run_at": "2026-12-22T23:35:00+08:00",
    "output": {
-    "file": "2026-12-18_23-37-03.md",
-    "mtime": 1797608223.8934495,
-    "text": "# Cron Job: Dashboard 每日重生 + Push Gitea\n\n**Job ID:** 10ac3bae86d8\n**Run Time:** 2026-12-18 23:37:03\n**Mode:** no_agent (script)\n\n---\n\n[2026-12-18 23:35:53 CST] Start dashboard regen\n  ⚠️  push attempt 1/4 failed (rc=128), retrying in 10s...\n  ⚠️  push attempt 2/4 failed (rc=128), retrying in 20s...\n  ⚠️  push attempt 3/4 failed (rc=128), retrying in 40s...\n[2026-12-18 23:37:03 CST] ⚠️ Dashboard regenerated + committed, but Gitea push FAILED\n    Local commit preserved in /home/jasonckfan/backup-repos/jason-investment-agent-code. Gitea host may be down."
+    "file": "2026-12-21_23-36-54.md",
+    "mtime": 1797867414.6687915,
+    "text": "# Cron Job: Dashboard 每日重生 + Push Gitea\n\n**Job ID:** 10ac3bae86d8\n**Run Time:** 2026-12-21 23:36:54\n**Mode:** no_agent (script)\n\n---\n\n[2026-12-21 23:35:44 CST] Start dashboard regen\n  ⚠️  push attempt 1/4 failed (rc=128), retrying in 10s...\n  ⚠️  push attempt 2/4 failed (rc=128), retrying in 20s...\n  ⚠️  push attempt 3/4 failed (rc=128), retrying in 40s...\n[2026-12-21 23:36:54 CST] ⚠️ Dashboard regenerated + committed, but Gitea push FAILED\n    Local commit preserved in /home/jasonckfan/backup-repos/jason-investment-agent-code. Gitea host may be down."
    },
    "category": "系統維護"
   },
@@ -571,14 +571,14 @@
    "enabled": true,
    "deliver": "local",
    "script": "trading_funnel_daily.sh",
-   "last_run_at": "2026-12-18T23:31:48.992490+08:00",
+   "last_run_at": "2026-12-21T23:31:51.041009+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T23:30:00+08:00",
+   "next_run_at": "2026-12-22T23:30:00+08:00",
    "output": {
-    "file": "2026-12-18_23-31-48.md",
-    "mtime": 1797607908.9690986,
-    "text": "# Cron Job: funnel-analyzer-daily\n\n**Job ID:** de5c6acb19f4\n**Run Time:** 2026-12-18 23:31:48\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
+    "file": "2026-12-21_23-31-51.md",
+    "mtime": 1797867111.0179782,
+    "text": "# Cron Job: funnel-analyzer-daily\n\n**Job ID:** de5c6acb19f4\n**Run Time:** 2026-12-21 23:31:50\n**Mode:** no_agent (script)\n**Status:** silent (empty output)"
    },
    "category": "系統維護"
   },
@@ -643,14 +643,14 @@
    "enabled": true,
    "deliver": "telegram",
    "script": "trading_assistant/watchlist_monitor.py",
-   "last_run_at": "2026-12-21T00:30:47.542953+08:00",
+   "last_run_at": "2026-12-22T00:30:52.902971+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T01:00:00+08:00",
+   "next_run_at": "2026-12-22T01:00:00+08:00",
    "output": {
-    "file": "2026-12-21_00-30-45.md",
-    "mtime": 1797784245.456262,
-    "text": "# Cron Job: 交易輔助_WatchlistCurated_監控\n\n**Job ID:** 2c537592c42e\n**Run Time:** 2026-12-21 00:30:45\n**Mode:** no_agent (script)\n\n---\n\nℹ No curated watchlist for today"
+    "file": "2026-12-22_00-30-48.md",
+    "mtime": 1797870648.7576232,
+    "text": "# Cron Job: 交易輔助_WatchlistCurated_監控\n\n**Job ID:** 2c537592c42e\n**Run Time:** 2026-12-22 00:30:48\n**Mode:** no_agent (script)\n\n---\n\nℹ No curated watchlist for today"
    },
    "category": "交易掃描"
   },
@@ -661,14 +661,14 @@
    "enabled": true,
    "deliver": "origin",
    "script": null,
-   "last_run_at": "2026-12-20T23:07:05.765841+08:00",
-   "last_status": "error",
-   "last_error": "RuntimeError: Connection error.",
-   "next_run_at": "2026-12-21T23:00:00+08:00",
+   "last_run_at": "2026-12-21T23:03:02.901772+08:00",
+   "last_status": "ok",
+   "last_error": null,
+   "next_run_at": "2026-12-22T23:00:00+08:00",
    "output": {
-    "file": "2026-12-20_23-07-03.md",
-    "mtime": 1797779223.5440524,
-    "text": "# Cron Job: 每日工作報告 (FAILED)\n\n**Job ID:** 69aaca70973e\n**Run Time:** 2026-12-20 23:07:03\n**Schedule:** 0 23 * * *\n\n## Prompt\n\n[IMPORTANT: The user has invoked the \"hermes-cron-operations\" skill, indicating they want you to follow its instructions. The full skill content is loaded below.]\n\n---\nname: hermes-cron-operations\ndescription: Use when diagnosing Hermes cron job failures, doing a dry-run of scheduled jobs, fixing delivery errors (Discord 404, Telegram 403, channel routing), checking host connectivity for backup/SSH endpoints, or auditing the cron health of a deployed system. Covers hermes cron list, jobs.json schema, scheduler.py delivery routing, and the dry-run methodology that distinguishes syntax bugs from runtime bugs from data-source bugs.\nversion: 1.0.0\nauthor: Hermes Agent\nlicense: MIT\nmetadata:\n  hermes:\n    tags: [cron, operations, diagnostics, delivery, hermes, health-check, dry-run]\n    related_skills: [hermes-agent, trading-assistant-system, webhook-subscriptions]\n---\n\n# Hermes Cron Operations\n\nOperational playbook for diagnosing and maintaining Hermes cron jobs in a deployed environment. The skill is **about** the class of work that comes after you've written a cron job: how do you tell a syntax bug from a runtime bug from a data-source bug? How do you triage `last_delivery_error` fields that linger from a previous failure? How do you know if it's your script, your env, your delivery target, or your data feed?\n\n## When to Use\n\n- User says \"dry-run my cron jobs\", \"why is my cron not working\", \"cron job failing\", \"delivery error\"\n- `hermes cron list` shows a job with `error: ...` or stale `last_delivery_error`\n- A `no-agent` push script is silently dying (script exits 1 with no Telegram/Discord message)\n- A backup / SSH / web endpoint that a cron job depends on has gone away\n- A previously-working pipeline suddenly starts failing after a config change\n- After adding a new platform (Discord, Slack, etc.) and wondering why cron still goes to old place\n- Code audit / health check across the whole cron fleet (30+ jobs)\n- **Bulk-switching LLM model/provider across cron jobs** (rotating API key, migrating from one provider to another, changing the global fallback chain, fixing `auxiliary.vision` config drift)\n\n**Don't use for:** writing a new cron job (just use the `cronjob` tool / `hermes cron create`), or debugging a specific script's logic (use `systematic-debugging`).\n\n## TL;DR — The 4-Layer Diagnostic Stack\n\nCron job failures have **four layers**, and the wrong fix targets the wrong layer. Always diagnose in this order:\n\n| Layer | Question | Tool | Symptom |\n|---|---|---|---|\n| **1. Syntax** | Does the script even parse? | `bash -n script.sh` / `py_compile.compile(..., doraise=True)` | Import error on import, syntax error on run |\n| **2. Runtime** | Does it run end-to-end? | `--dry-run` flag or `timeout 30 script.py` | Exit code 1, traceback mid-execution |\n| **3. Data source** | Does the external API work? | `curl -I <endpoint>` directly | HTTP 429, JSONDecodeError, network timeout |\n| **4. Delivery** | Does the result reach the user? | `hermes cron list` `last_delivery_error` field | \"no message received\", silent failures |\n\nA real dry-run walks all four layers. **The most common mistake is stopping at layer 1.** A script that passes `bash -n` and `import` can still be broken because Yahoo returned 429, the LLM timed out, or the Telegram bot token expired.\n\n## File Layout\n\n```\n~/.hermes/\n├── config.yaml                 # Main config (model, providers, fallbacks)\n├── .env                        # API keys + env vars (chmod 600)\n├── channel_directory.json      # Multi-platform channel routing\n├── cron/\n│   ├── jobs.json               # ⭐ Cron job definitions + state\n│   ├── scheduler.py            # ⭐ Delivery routing logic (read this to understand env vars)\n│   └── runs/                   # Per-job run history\n├── scripts/                    # Custom push scripts (cron usually calls these)\n├── hermes-agent/cron/          # Source code (if git-installed)\n│   ├── jobs.py\n│   └── scheduler.py\n└── logs/                       # gateway.log, agent.log\n```\n\n`jobs.json` is the **ground truth** for cron state — not `hermes cron list` (paginated, visual scrollback can hide rows). Always `jq` it.\n\n## CLI Reference\n\n```bash\n# List jobs\nhermes cron list                # Paginated table (10 rows visible)\nhermes cron list --all          # Include disabled\n\n# Count + audit (the right way)\njq 'length' ~/.hermes/cron/jobs.json                           # Total count\njq '[.[] | .deliver] | group_by(.) | map({deliver: .[0], count: length})' \\\n  ~/.hermes/cron/jobs.json                                     # Deliver distribution\njq '[.[] | select(.last_delivery_error != null) | {name, deliver, last_delivery_error}]' \\\n  ~/.hermes/cron/jobs.json                                     # ⭐ Stale errors\n\n# Inspect a single job\nhermes cron status <id>         # Verbose\njq '.[] | select(.name == \"美股每日晨報\")' ~/.hermes/cron/jobs.json\n\n# Run / control\nhermes cron run <id>            # Trigger on next tick\nhermes cron pause <id>\nhermes cron resume <id>\nhermes cron edit <id>           # Edit schedule, prompt, delivery\nhermes cron remove <id>\nhermes cron status              # Scheduler status (is the loop even running?)\n```\n\n## Layer 1 — Syntax / Import Audit (Bash)\n\n```bash\n# Bash scripts\nfor f in ~/.hermes/scripts/*.sh; do\n  echo \"=== $f ===\"; bash -n \"$f\" || echo \"❌ $f\"\ndone\n\n# Inline Python in heredocs (bash scripts that embed python3 - <<'PY' ... PY)\nfor f in ~/.hermes/scripts/*.sh; do\n  if grep -q \"^python3 - <<\" \"$f\"; then\n    echo \"=== $f (heredoc Python) ===\"\n    awk '/^python3 - <</{flag=1; next} /^[^A-Z]/{flag=0} flag' \"$f\" \\\n      | python3 -c \"import sys, py_compile; py_compile.compile(sys.stdin.read(), doraise=True)\" \\\n      && echo \"✅ heredoc OK\" || echo \"❌ $f heredoc\"\n  fi\ndone\n```\n\n## Layer 1 — Syntax / Import Audit (Python)\n\n```bash\n# Single file\npython3 -c \"import py_compile; py_compile.c"
+    "file": "2026-12-21_23-02-57.md",
+    "mtime": 1797865377.6848097,
+    "text": "# Cron Job: 每日工作報告\n\n**Job ID:** 69aaca70973e\n**Run Time:** 2026-12-21 23:02:57\n**Schedule:** 0 23 * * *\n\n**Prompt Characters:** 43623\n## Prompt\n\n[IMPORTANT: The user has invoked the \"hermes-cron-operations\" skill, indicating they want you to follow its instructions. The full skill content is loaded below.]\n\n---\nname: hermes-cron-operations\ndescription: Use when diagnosing Hermes cron job failures, doing a dry-run of scheduled jobs, fixing delivery errors (Discord 404, Telegram 403, channel routing), checking host connectivity for backup/SSH endpoints, or auditing the cron health of a deployed system. Covers hermes cron list, jobs.json schema, scheduler.py delivery routing, and the dry-run methodology that distinguishes syntax bugs from runtime bugs from data-source bugs.\nversion: 1.0.0\nauthor: Hermes Agent\nlicense: MIT\nmetadata:\n  hermes:\n    tags: [cron, operations, diagnostics, delivery, hermes, health-check, dry-run]\n    related_skills: [hermes-agent, trading-assistant-system, webhook-subscriptions]\n---\n\n# Hermes Cron Operations\n\nOperational playbook for diagnosing and maintaining Hermes cron jobs in a deployed environment. The skill is **about** the class of work that comes after you've written a cron job: how do you tell a syntax bug from a runtime bug from a data-source bug? How do you triage `last_delivery_error` fields that linger from a previous failure? How do you know if it's your script, your env, your delivery target, or your data feed?\n\n## When to Use\n\n- User says \"dry-run my cron jobs\", \"why is my cron not working\", \"cron job failing\", \"delivery error\"\n- `hermes cron list` shows a job with `error: ...` or stale `last_delivery_error`\n- A `no-agent` push script is silently dying (script exits 1 with no Telegram/Discord message)\n- A backup / SSH / web endpoint that a cron job depends on has gone away\n- A previously-working pipeline suddenly starts failing after a config change\n- After adding a new platform (Discord, Slack, etc.) and wondering why cron still goes to old place\n- Code audit / health check across the whole cron fleet (30+ jobs)\n- **Bulk-switching LLM model/provider across cron jobs** (rotating API key, migrating from one provider to another, changing the global fallback chain, fixing `auxiliary.vision` config drift)\n\n**Don't use for:** writing a new cron job (just use the `cronjob` tool / `hermes cron create`), or debugging a specific script's logic (use `systematic-debugging`).\n\n## TL;DR — The 4-Layer Diagnostic Stack\n\nCron job failures have **four layers**, and the wrong fix targets the wrong layer. Always diagnose in this order:\n\n| Layer | Question | Tool | Symptom |\n|---|---|---|---|\n| **1. Syntax** | Does the script even parse? | `bash -n script.sh` / `py_compile.compile(..., doraise=True)` | Import error on import, syntax error on run |\n| **2. Runtime** | Does it run end-to-end? | `--dry-run` flag or `timeout 30 script.py` | Exit code 1, traceback mid-execution |\n| **3. Data source** | Does the external API work? | `curl -I <endpoint>` directly | HTTP 429, JSONDecodeError, network timeout |\n| **4. Delivery** | Does the result reach the user? | `hermes cron list` `last_delivery_error` field | \"no message received\", silent failures |\n\nA real dry-run walks all four layers. **The most common mistake is stopping at layer 1.** A script that passes `bash -n` and `import` can still be broken because Yahoo returned 429, the LLM timed out, or the Telegram bot token expired.\n\n## File Layout\n\n```\n~/.hermes/\n├── config.yaml                 # Main config (model, providers, fallbacks)\n├── .env                        # API keys + env vars (chmod 600)\n├── channel_directory.json      # Multi-platform channel routing\n├── cron/\n│   ├── jobs.json               # ⭐ Cron job definitions + state\n│   ├── scheduler.py            # ⭐ Delivery routing logic (read this to understand env vars)\n│   └── runs/                   # Per-job run history\n├── scripts/                    # Custom push scripts (cron usually calls these)\n├── hermes-agent/cron/          # Source code (if git-installed)\n│   ├── jobs.py\n│   └── scheduler.py\n└── logs/                       # gateway.log, agent.log\n```\n\n`jobs.json` is the **ground truth** for cron state — not `hermes cron list` (paginated, visual scrollback can hide rows). Always `jq` it.\n\n## CLI Reference\n\n```bash\n# List jobs\nhermes cron list                # Paginated table (10 rows visible)\nhermes cron list --all          # Include disabled\n\n# Count + audit (the right way)\njq 'length' ~/.hermes/cron/jobs.json                           # Total count\njq '[.[] | .deliver] | group_by(.) | map({deliver: .[0], count: length})' \\\n  ~/.hermes/cron/jobs.json                                     # Deliver distribution\njq '[.[] | select(.last_delivery_error != null) | {name, deliver, last_delivery_error}]' \\\n  ~/.hermes/cron/jobs.json                                     # ⭐ Stale errors\n\n# Inspect a single job\nhermes cron status <id>         # Verbose\njq '.[] | select(.name == \"美股每日晨報\")' ~/.hermes/cron/jobs.json\n\n# Run / control\nhermes cron run <id>            # Trigger on next tick\nhermes cron pause <id>\nhermes cron resume <id>\nhermes cron edit <id>           # Edit schedule, prompt, delivery\nhermes cron remove <id>\nhermes cron status              # Scheduler status (is the loop even running?)\n```\n\n## Layer 1 — Syntax / Import Audit (Bash)\n\n```bash\n# Bash scripts\nfor f in ~/.hermes/scripts/*.sh; do\n  echo \"=== $f ===\"; bash -n \"$f\" || echo \"❌ $f\"\ndone\n\n# Inline Python in heredocs (bash scripts that embed python3 - <<'PY' ... PY)\nfor f in ~/.hermes/scripts/*.sh; do\n  if grep -q \"^python3 - <<\" \"$f\"; then\n    echo \"=== $f (heredoc Python) ===\"\n    awk '/^python3 - <</{flag=1; next} /^[^A-Z]/{flag=0} flag' \"$f\" \\\n      | python3 -c \"import sys, py_compile; py_compile.compile(sys.stdin.read(), doraise=True)\" \\\n      && echo \"✅ heredoc OK\" || echo \"❌ $f heredoc\"\n  fi\ndone\n```\n\n## Layer 1 — Syntax / Import Audit (Python)\n\n```bash\n# Single file\npython3 -c \"import py_c"
    },
    "category": "系統維護"
   },
@@ -697,23 +697,23 @@
    "enabled": true,
    "deliver": "origin",
    "script": "etf_forecast/run_report.sh",
-   "last_run_at": "2026-12-18T20:01:08.315365+08:00",
+   "last_run_at": "2026-12-21T20:00:58.262479+08:00",
    "last_status": "ok",
    "last_error": null,
-   "next_run_at": "2026-12-21T20:00:00+08:00",
+   "next_run_at": "2026-12-22T20:00:00+08:00",
    "output": {
-    "file": "2026-12-18_20-01-06.md",
-    "mtime": 1797595266.2555764,
-    "text": "# Cron Job: VOO/QQQ 預測_開市前\n\n**Job ID:** 9c2c9c4238d0\n**Run Time:** 2026-12-18 20:01:06\n**Mode:** no_agent (script)\n\n---\n\n📊 VOO/QQQ 趨勢預測 (盤前報告) — 2026-12-18 20:01 HKT\n\n**VOO** — 🔴 下跌 | 信心 58% | 收市 660.95\n  2 週預測區間: **596.9 – 668.07** (中值 632.48)\n  回測命中 (walk-forward, 757 樣本): **55%**\n  UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)\n  四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 UP / 波動率 DOWN\n  當刻建議: ⏸️ 持有觀望 (無明顯 edge)\n\n**QQQ** — 🟡 橫行 | 信心 48% | 收市 667.39\n  2 週預測區間: **618.23 – 716.55** (中值 667.39)\n  回測命中 (walk-forward, 1336 樣本): **46%**\n  UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)\n  四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 FLAT\n  當刻建議: ⏸️ 持有觀望 (無明顯 edge)\n\n_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_\n  send VOO_20261218_2000.png: OK\n  send QQQ_20261218_2001.png: OK"
+    "file": "2026-12-21_20-00-56.md",
+    "mtime": 1797854456.2020314,
+    "text": "# Cron Job: VOO/QQQ 預測_開市前\n\n**Job ID:** 9c2c9c4238d0\n**Run Time:** 2026-12-21 20:00:56\n**Mode:** no_agent (script)\n\n---\n\n📊 VOO/QQQ 趨勢預測 (盤前報告) — 2026-12-21 20:00 HKT\n\n**VOO** — 🔴 下跌 | 信心 58% | 收市 670.7\n  2 週預測區間: **604.91 – 678.01** (中值 641.46)\n  回測命中 (walk-forward, 757 樣本): **55%**\n  UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)\n  四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 UP / 波動率 DOWN\n  當刻建議: ⏸️ 持有觀望 (無明顯 edge)\n\n**QQQ** — 🟡 橫行 | 信心 48% | 收市 677.9\n  2 週預測區間: **631.06 – 724.74** (中值 677.9)\n  回測命中 (walk-forward, 1336 樣本): **46%**\n  UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)\n  四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 FLAT\n  當刻建議: ⏸️ 持有觀望 (無明顯 edge)\n\n_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_\n  send VOO_20261221_2000.png: OK\n  send QQQ_20261221_2000.png: OK"
    },
    "category": "市場報告"
   }
  ],
  "reports": [
   {
-   "file": "bull_flag_20261221.md",
-   "mtime": 1797785205.5286674,
-   "text": "# Bull Flag 突破訊號 — 2026-12-21\n\n> 掃描時間: 2026-12-21 00:46 HKT\n> 掃描範圍: 501 隻\n> 過濾: 上升趨勢 + Pole ≥ +15.0% + Flag 5-15 日 + 上沿突破 + 量能 1.5x\n\n## Setup 列表\n\n| Ticker | 信心 | 進場 | 止損 | T1 | T2 | R:R | Pole% | Flag 日 | 緊度 | 量能 |\n|--------|------|------|------|------|------|-----|-------|---------|------|------|\n| — | — | — | — | — | — | — | — | — | — | — |\n\n## 策略說明\n\n**Bull Flag** 係 O'Neil/Weinstein 經典形態:\n- **Pole**: 急漲段, 5-15 日 +15% 或更多\n- **Flag**: 急漲後窄幅整理, 5-15 日, 回撤不超過 Pole 38.2% Fibonacci\n- **突破**: Flag 上沿 + 量能 1.5x = 續勢爆發\n- **量度目標** (Flag pole projection): T1 = entry + Pole 高度\n\n## 風控\n\n- Stop = Flag 低位 × 0.99 (旗下緣失守 = 形態失效)\n- T1 = entry + Pole 高度\n- T2 = entry + 1.5× Pole 高度 (跑長線)\n- R:R 必須 ≥ 1.5, 否則棄置\n\n_由 Hermes bull_flag_scanner 自動生成_\n_不構成投資建議_"
+   "file": "bull_flag_20261222.md",
+   "mtime": 1797871605.9109979,
+   "text": "# Bull Flag 突破訊號 — 2026-12-22\n\n> 掃描時間: 2026-12-22 00:46 HKT\n> 掃描範圍: 501 隻\n> 過濾: 上升趨勢 + Pole ≥ +15.0% + Flag 5-15 日 + 上沿突破 + 量能 1.5x\n\n## Setup 列表\n\n| Ticker | 信心 | 進場 | 止損 | T1 | T2 | R:R | Pole% | Flag 日 | 緊度 | 量能 |\n|--------|------|------|------|------|------|-----|-------|---------|------|------|\n| — | — | — | — | — | — | — | — | — | — | — |\n\n## 策略說明\n\n**Bull Flag** 係 O'Neil/Weinstein 經典形態:\n- **Pole**: 急漲段, 5-15 日 +15% 或更多\n- **Flag**: 急漲後窄幅整理, 5-15 日, 回撤不超過 Pole 38.2% Fibonacci\n- **突破**: Flag 上沿 + 量能 1.5x = 續勢爆發\n- **量度目標** (Flag pole projection): T1 = entry + Pole 高度\n\n## 風控\n\n- Stop = Flag 低位 × 0.99 (旗下緣失守 = 形態失效)\n- T1 = entry + Pole 高度\n- T2 = entry + 1.5× Pole 高度 (跑長線)\n- R:R 必須 ≥ 1.5, 否則棄置\n\n_由 Hermes bull_flag_scanner 自動生成_\n_不構成投資建議_"
   }
  ]
 }
