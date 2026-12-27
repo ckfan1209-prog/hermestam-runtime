@@ -75,71 +75,132 @@ td.job-name summary{font-size:15.5px}
 <header>
 <div class="eyebrow">HermesTam Runtime · .240 美股投資助手</div>
 <h1>每日運行報告</h1>
-<div class="sub">更新：2026-12-27 00:47 HKT · 資料來源：.240 Hermes cron 系統，每日自動同步一次</div>
-<div class="verdict warn">今日有 3 個 job 出錯：美股每日晨報、美股收市後深度分析、每日工作報告。其餘全部正常。</div>
+<div class="sub">更新：2026-12-28 00:47 HKT · 資料來源：.240 Hermes cron 系統，每日自動同步一次</div>
+<div class="verdict warn">今日有 10 個 job 出錯：美股每日晨報、美股收市後深度分析、投資助理_本地Git備份、G ATR Squeeze daily scanner、J Cup &amp; Handle daily scanner、Cron Jobs 自動備份至 Gitea、Dashboard 每日重生 + Push Gitea、funnel-analyzer-daily、F_ORB_r_multiple_daily_scan、MAE/MFE 週報 (週六 HKT 09:00)。其餘全部正常。</div>
 <div class="stats">
 <div class="stat"><b>39</b><span>Job 總數</span></div>
 <div class="stat"><b>37</b><span>啟用中</span></div>
-<div class="stat"><b style="color:var(--ok)">34</b><span>最近運行正常</span></div>
-<div class="stat"><b style="color:var(--err)">3</b><span>最近出錯</span></div>
+<div class="stat"><b style="color:var(--ok)">27</b><span>最近運行正常</span></div>
+<div class="stat"><b style="color:var(--err)">10</b><span>最近出錯</span></div>
 </div>
 </header>
 <main>
 <section class="attention-sec"><h2>今日要留意</h2><div class="attention err">
   <div class="att-title"><span class="dot err"></span><span>美股每日晨報</span><span class="badge err">出錯</span></div>
-  <div class="att-err">RuntimeError: Request timed out.</div>
-  <div class="att-meta">最後運行 12-26 07:46 · 下次 12-29 07:30 · 頻率 <code>30 7 * * 2-6</code></div>
+  <div class="att-err">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-29 07:30 · 頻率 <code>30 7 * * 2-6</code></div>
 </div><div class="attention err">
   <div class="att-title"><span class="dot err"></span><span>美股收市後深度分析</span><span class="badge err">出錯</span></div>
-  <div class="att-err">RuntimeError: Request timed out.</div>
-  <div class="att-meta">最後運行 12-26 05:46 · 下次 12-29 05:30 · 頻率 <code>30 5 * * 2-6</code></div>
-</div><div class="attention err">
-  <div class="att-title"><span class="dot err"></span><span>每日工作報告</span><span class="badge err">出錯</span></div>
   <div class="att-err">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div>
-  <div class="att-meta">最後運行 12-26 23:28 · 下次 12-27 23:00 · 頻率 <code>0 23 * * *</code></div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-29 05:30 · 頻率 <code>30 5 * * 2-6</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>投資助理_本地Git備份</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Script exited with code 127
+stderr:
+/home/jasonckfan/.hermes/scripts/backup_investment_agent_git.sh: line 24: git: command not found</div>
+  <div class="att-meta">最後運行 12-27 17:58 · 下次 12-28 09:15 · 頻率 <code>15 9 * * *</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>G ATR Squeeze daily scanner</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-28 21:00 · 頻率 <code>0 21 * * 1-5</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>J Cup &amp;amp; Handle daily scanner</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-28 20:30 · 頻率 <code>30 20 * * 1-5</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>Cron Jobs 自動備份至 Gitea</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Script exited with code 127
+stderr:
+/home/jasonckfan/.hermes/scripts/backup_cron_jobs.sh: line 69: git: command not found</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-28 09:00 · 頻率 <code>0 9 * * *</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>Dashboard 每日重生 + Push Gitea</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-28 23:35 · 頻率 <code>35 23 * * 1-5</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>funnel-analyzer-daily</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Restart-safe cron worker dispatch failed: cron external worker exited before ownership acknowledgement (exit 1); worker stderr: Failed to start transient scope unit: Transaction for hermes-worker-cron-de5c6acb19f4-exec-37a693a23ee3475fbd9e953882c01b3e.scope/start is destructive (exit.target has &#x27;sta</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-28 23:30 · 頻率 <code>30 23 * * 1-5</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>F_ORB_r_multiple_daily_scan</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Restart-safe cron worker dispatch failed: cron external worker exited before ownership acknowledgement (exit 1); worker stderr: Failed to start transient scope unit: Transaction for hermes-worker-cron-1acafb14a4cc-exec-ba3012cd22f84e50a7bd136104880cd8.scope/start is destructive (app.slice has &#x27;stop&#x27;</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 12-29 05:45 · 頻率 <code>45 5 * * 2-6</code></div>
+</div><div class="attention err">
+  <div class="att-title"><span class="dot err"></span><span>MAE/MFE 週報 (週六 HKT 09:00)</span><span class="badge err">出錯</span></div>
+  <div class="att-err">Restart-safe cron worker dispatch failed: cron external worker exited before ownership acknowledgement (exit 1); worker stderr: Failed to start transient scope unit: Transaction for hermes-worker-cron-91bf166f6454-exec-0e27e18c957344838e1e1c97197c2ca8.scope/start is destructive (exit.target has &#x27;sta</div>
+  <div class="att-meta">最後運行 12-27 17:59 · 下次 01-02 09:00 · 頻率 <code>0 9 * * 6</code></div>
 </div></section>
 <section><h2>今日市場報告</h2><p class="sec-note">以下係今日最新嘅市場報告，按最近更新排序，直接睇得，唔使逐個撳開。</p><article class="article">
-  <div class="art-head"><h3>美股科技股新聞推送</h3><span class="art-time">最後更新 12-27 00:00</span></div>
-  <div class="art-meta">頻率 <code>0 */2 * * *</code> · 下次 12-27 02:00 · 推送 telegram</div>
-  <div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-27 00:00:44</p>
+  <div class="art-head"><h3>美股科技股新聞推送</h3><span class="art-time">最後更新 12-28 00:00</span></div>
+  <div class="art-meta">頻率 <code>0 */2 * * *</code> · 下次 12-28 02:00 · 推送 telegram</div>
+  <div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-28 00:00:31</p>
 <hr>
-<p>✅ 已從本地配置載入 API Keys (default model=group/deepseek-v4.1-flash, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=group/deepseek-v4.1-flash, portfolio_analysis=group/deepseek-v4.1-flash<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
+<p>✅ 已從本地配置載入 API Keys (default model=gemini-4-neon-xhigh, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=gemini-4-neon-xhigh, portfolio_analysis=gemini-4-neon-xhigh<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
 <p>📭 沒有找到符合條件的新聞</p>
 <p>[敏感行已遮蔽]</p></div>
 </article>
 <article class="article">
-  <div class="art-head"><h3>動能股技術指標日報</h3><span class="art-time">最後更新 12-26 08:00</span></div>
-  <div class="art-meta">頻率 <code>0 8 * * 2-6</code> · 下次 12-29 08:00 · 推送 telegram</div>
-  <div class="md"><p>🎯 <strong>動能股技術指標 (Daily)</strong><br>_2026-12-26 08:00 HKT_</p>
-<p><strong>NVDA</strong> — $141.83<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $133.17 | 20DMA $137.58 | 50DMA $167.21 | 200DMA $198.07<br>📏 50DMA 偏離 -15.2% | ATR 5.0%/日 | RSI 52<br>🎯 距 52週高位 $243.37 (-41.7%)<br>🛑 建議止損: $131.25 (-7.5%)<br>─────────────────────────<br><strong>TSLA</strong> — $393.52<br>📈 趨勢: 🟢 上升趨勢<br>📊 10DMA $378.21 | 20DMA $385.50 | 50DMA $382.97 | 200DMA $378.92<br>📏 50DMA 偏離 +2.8% | ATR 4.4%/日 | RSI 43<br>🎯 距 52週高位 $489.09 (-19.5%)<br>🛑 建議止損: $367.71 (-6.6%)<br>─────────────────────────<br><strong>SOXL</strong> — $38.77<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $38.21 | 20DMA $38.22 | 50DMA $56.74 | 200DMA $120.97<br>📏 50DMA 偏離 -31.7% | ATR 13.9%/日 | RSI 51<br>🎯 距 52週高位 $302.00 (-87.2%)<br>🛑 建議止損: $37.07 (-4.4%)<br>─────────────────────────<br><strong>AMD</strong> — $481.10<br>📈 趨勢: 🟡 趨勢分歧<br>📊 10DMA $466.83 | 20DMA $453.83 | 50DMA $485.44 | 200DMA $458.08<br>📏 50DMA 偏離 -0.9% | ATR 6.2%/日 | RSI 56<br>🎯 距 52週高位 $658.52 (-26.9%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $452.83 (-5.9%)<br>─────────────────────────<br><strong>QQQ</strong> — $680.84<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $658.84 | 20DMA $657.03 | 50DMA $672.84 | 200DMA $688.55<br>📏 50DMA 偏離 +1.2% | ATR 2.2%/日 | RSI 60<br>🎯 距 52週高位 $762.86 (-10.8%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $658.80 (-3.2%)<br>─────────────────────────</p>
-<p>⚠️ 僅供參考，不構成投資建議<br>💡 框架: 茄利略 CUP (@KelileoCUP) Hard Penny Market 識別法</p></div>
-</article>
-<article class="article">
-  <div class="art-head"><h3>美股每日晨報</h3><span class="art-time">最後更新 12-26 07:46</span></div>
-  <div class="art-meta">頻率 <code>30 7 * * 2-6</code> · 下次 12-29 07:30 · 推送 telegram</div>
-  <div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div>
-</article>
-<article class="article">
-  <div class="art-head"><h3>美股收市後深度分析</h3><span class="art-time">最後更新 12-26 05:46</span></div>
+  <div class="art-head"><h3>美股收市後深度分析</h3><span class="art-time">最後更新 12-27 17:59</span></div>
   <div class="art-meta">頻率 <code>30 5 * * 2-6</code> · 下次 12-29 05:30 · 推送 telegram</div>
-  <div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div>
+  <div class="md"><h4 class="md-h1">🧠 2026-12-11 收市深度分析 · Hard Penny Market 警號檢查</h4>
+<h5 class="md-h2">🔴 五大警號儀表板</h5>
+<ul><li><strong>警號 1 市寬收窄 — 🔴 觸發</strong>: T2108 = <strong>31.6%</strong>，8 日內由 62% 腰斬至 32%；20日新低 131 隻 vs 新高 14 隻（淨 -117）</li><li><strong>警號 2 過度延伸 — ⚪ 形態反轉</strong>: 唔係過熱而係過度破位 — NVDA dev50 <strong>-31%</strong>、SOXL -55%、TSLA -8.6%；僅 META (+5.0%) / AVGO (+4.8%) 獨強</li><li><strong>警號 3 突破失敗 — 🔴 觸發</strong>: 市寬代理 35 隻中僅 5 隻在 50DMA 之上；結構破位股 41 隻 (8.2%)。此環境下 VCP/ORB 突破勝率大降</li><li><strong>警號 4 波幅飆升 — 🟠 半觸發</strong>: VIX 23.25 (50DMA 之上 +12.7%，21日 +24%)，但今日 -11.4% 回落；SOXL ATR 21% 屬墳場級波動</li><li><strong>警號 5 壞消息反應 — 🟠 半觸發</strong>: 日經 -3.76%、SMH -15.7% 深破位，但今日 NVDA/AVGO (+8.7%)/MU (+6.6%) 有承接反彈，警號未完全成立</li></ul>
+<p><strong>總評: 2紅 + 2橙 + 1反轉 = ⚠️ 黃燈偏紅</strong></p>
+<p>[持倉章節已於公開版遮蔽]</p>
+<h5 class="md-h2">🎯 操作建議</h5>
+<ol><li>dev50&lt;-15% 嘅動能持倉嚴格止損，唔好「等反彈」（⚠️ 本機搵唔到 holdings.csv/trades.csv，未能逐隻核對 IBKR 截圖）</li><li>SOXL 類槓桿倉只可短線對沖，唔可持有過夜等奇蹟</li><li>新突破候選等 T2108 修復 &gt;45% 先入場</li><li>相對強勢參考： META / AVGO / QLYS / FTNT，倉位減半</li></ol>
+<p>報告已 append 至 <code>市況匯總.md</code> (## 🧠 AI 深度分析)。附註: footer helper script 路徑已失效 (magpie_usage_footer.py 不存在)，本次未能附加 token 統計。</p></div>
 </article>
 <article class="article">
-  <div class="art-head"><h3>VOO/QQQ 預測_收市後</h3><span class="art-time">最後更新 12-26 05:31</span></div>
-  <div class="art-meta">頻率 <code>30 5 * * 2-6</code> · 下次 12-29 05:30 · 推送 origin</div>
-  <div class="md"><p>📊 VOO/QQQ 趨勢預測 (收市報告) — 2026-12-26 05:30 HKT</p>
-<p><strong>VOO</strong> — 🟡 橫行 | 信心 38% | 收市 680.68<br>2 週預測區間: <strong>652.1 – 709.26</strong> (中值 680.68)<br>回測命中 (walk-forward, 758 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 UP / 均值回歸 DOWN / 季節性 UP / 波動率 DOWN<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
-<p><strong>QQQ</strong> — 🔴 下跌 | 信心 74% | 收市 680.84<br>2 週預測區間: <strong>612.57 – 688.43</strong> (中值 650.5)<br>回測命中 (walk-forward, 1337 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)<br>四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 DOWN<br>當刻建議: 🛑 減持/避險傾向</p>
-<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261226_0530.png: OK<br>send QQQ_20261226_0530.png: OK</p></div>
+  <div class="art-head"><h3>美股每日晨報</h3><span class="art-time">最後更新 12-27 17:59</span></div>
+  <div class="art-meta">頻率 <code>30 7 * * 2-6</code> · 下次 12-29 07:30 · 推送 telegram</div>
+  <div class="md"><h4 class="md-h1">📊 美股市場晨報</h4>
+<p><strong>報告日期</strong>：2026-12-12（週六）｜<strong>數據交易日</strong>：12月11日（週五）收盤<br><strong>資料來源</strong>：CNBC Quote Cache、AP / Investopedia / Motley Fool 交叉核對</p>
+<hr>
+<h5 class="md-h2">一、主要指數表現（12/11 收盤）</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">指數</th><th style="text-align:left">收盤</th><th style="text-align:left">漲跌</th><th style="text-align:left">漲跌幅</th><th style="text-align:left">週表現</th></tr></thead><tbody><tr><td style="text-align:left">標普 500</td><td style="text-align:left">7,066.17</td><td style="text-align:left">+19.60</td><td style="text-align:left">🟢 +0.28%</td><td style="text-align:left">🔴 -3.2%</td></tr><tr><td style="text-align:left">納斯達克綜合</td><td style="text-align:left">23,587.96</td><td style="text-align:left">+253.62</td><td style="text-align:left">🟢 +1.09%</td><td style="text-align:left">🔴 -2.5%</td></tr><tr><td style="text-align:left">道瓊斯工業</td><td style="text-align:left">48,993.88</td><td style="text-align:left">-154.71</td><td style="text-align:left">🔴 -0.31%</td><td style="text-align:left">🔴 -3.5%</td></tr><tr><td style="text-align:left">羅素 2000</td><td style="text-align:left">2,646.16</td><td style="text-align:left">-6.87</td><td style="text-align:left">🔴 -0.26%</td><td style="text-align:left">🔴 -4.6%</td></tr></tbody></table></div>
+<p>📌 週五反彈但未扭轉跌勢：三大指數連續第二週收黑，羅素2000 跌幅最深（-4.6%）。S&amp;P 500 今年至今僅 +3%，距 10/6 歷史高點 7,818.93 約 -9.6%。</p>
+<h5 class="md-h2">二、市場情緒指標</h5>
+<ul><li><strong>VIX：23.25</strong>（-2.98，-11.4%）— 🟠 偏謹慎（Elevated），52週區間 13.38–40.03</li><li><strong>評估</strong>：VIX 從恐慌區回落但仍高於 20，屬「受驚後喘息」格局。Fed 週鷹派點陣圖（2027 再加息兩碼）+ 11月 CPI 3.7% 黏著 → 波動料持續至明年初。</li></ul>
+<h5 class="md-h2">三、板塊表現</h5>
+<p><strong>🟢 漲幅前 3</strong></p>
+<ol><li>通訊服務 (XLC) +1.32%</li><li>科技 (XLK) +1.21%</li><li>非必需消費 (XLY) +0.80%</li></ol>
+<p><strong>🔴 跌幅前 3</strong></p>
+<ol><li>能源 (XLE) -4.81%（原油崩跌）</li><li>公用事業 (XLU) -2.50%</li><li>必需消費 (XLP) -0.70%</li></ol>
+<p>📌 <strong>輪動訊號</strong>：資金回流 AI/晶片等成長股，防禦性板塊與受油價拖累的能源股遭拋售 — 風險偏好局部修復。</p>
+<h5 class="md-h2">四、個股亮點</h5>
+<p><strong>🚀 漲幅前列</strong></p>
+<ul><li><strong>AVGO</strong> Broadcom $350.80 <strong>+8.72%</strong> ⭐（FQ4 營收 $35.4B 年增 97%，上調 AI 晶片指引 + 派息加 11%；成交量 57.1M ≈ 3個月均值 2.1 倍 ⭐）</li><li><strong>META</strong> $687.34 +5.85%（機構看好其 AI 產品）</li><li><strong>UAL</strong> United Airlines +10.81% ⭐（油價崩跌，航空股集體大漲：LUV/DAL 各 +7%）</li><li><strong>AMD</strong> +3.15%、<strong>NFLX</strong> +3.17%、<strong>GE</strong> +3.34%</li></ul>
+<p><strong>📉 跌幅前列</strong></p>
+<ul><li><strong>CVX</strong> Chevron $198.47 -5.53%（油價 4 個月低位，道指領跌）</li><li><strong>XOM</strong> ExxonMobil $152.54 -5.26%</li><li><strong>CRM</strong> Salesforce -2.87%、<strong>COST</strong> -1.64%</li></ul>
+<p><strong>成交量異常</strong>：AVGO 2.1x 均量 ⭐；DELL 據報供應鏈調整大跌 -8.85%。<strong>NVDA</strong> 僅 +1.5% 回穩（自 10 月高點已腰斬）。</p>
+<h5 class="md-h2">五、宏觀因素</h5>
+<div class="tbl-wrap"><table><thead><tr><th style="text-align:left">指標</th><th style="text-align:left">數值</th><th style="text-align:left">變化</th></tr></thead><tbody><tr><td style="text-align:left">10年期美債殖利率</td><td style="text-align:left">4.88%</td><td style="text-align:left">🔴 -4.6 bps</td></tr><tr><td style="text-align:left">美元指數 DXY</td><td style="text-align:left">105.49</td><td style="text-align:left">🔴 -0.18</td></tr><tr><td style="text-align:left">WTI 原油</td><td style="text-align:left">$76.95</td><td style="text-align:left">🔴 <strong>-4.96 (-6%)</strong>，8月以來最低</td></tr><tr><td style="text-align:left">黃金</td><td style="text-align:left">$3,753</td><td style="text-align:left">🟢 +7.60</td></tr></tbody></table></div>
+<p>📌 油價急跌是當日最大宏觀主題：中東局勢緩和（美眾院通過終止對伊朗軍事行動議案、以色列政權更迭）+ 航空/運輸股受惠；殖利率回落利好債市。</p>
+<h5 class="md-h2">六、市場要聞摘要</h5>
+<ol><li><strong>Fed 週鷹派收緊</strong>：聯儲局加息一碼，點陣圖預示 2027 年再加息兩碼 — 市場定價已跟隨</li><li><strong>11月 CPI 3.7%</strong>：通脹黏著，強化「更高更久」利率路徑</li><li><strong>AI 建設融資疑慮</strong>：Nvidia 支持的 Nscale 暫停 Anthropic 數據中心建設 → 週四大跌；週五 AVGO 財報帶動晶片股反彈修復</li><li><strong>中東局勢緩和 → 油價 4 個月新低</strong>，航空股暴漲、能源股重挫</li><li><strong>Fed 主席 Warsh</strong>：金融條件不算緊、勞動市場平衡、核心通脹未惡化 — 語調偏「鷹派溫和」</li></ol>
+<h5 class="md-h2">七、技術面簡評</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">指數</th><th style="text-align:left">收盤</th><th style="text-align:left">距 52W 高</th><th style="text-align:left">支撐</th><th style="text-align:left">阻力</th><th style="text-align:left">趨勢</th></tr></thead><tbody><tr><td style="text-align:left">S&amp;P 500</td><td style="text-align:left">7,066</td><td style="text-align:left">-9.9%</td><td style="text-align:left">~7,000 整數關 / 6,976（5日低）</td><td style="text-align:left">7,121（週五盤中高）→ 7,200</td><td style="text-align:left">🟡</td></tr><tr><td style="text-align:left">Nasdaq</td><td style="text-align:left">23,588</td><td style="text-align:left">-14.9%</td><td style="text-align:left">23,335（5日低）</td><td style="text-align:left">23,695–23,800</td><td style="text-align:left">🟢 短線修復</td></tr><tr><td style="text-align:left">Dow</td><td style="text-align:left">48,994</td><td style="text-align:left">-10.5%</td><td style="text-align:left">48,800</td><td style="text-align:left">49,500–50,000</td><td style="text-align:left">🔴 偏弱</td></tr><tr><td style="text-align:left">Russell 2000</td><td style="text-align:left">2,646</td><td style="text-align:left">-13.8%</td><td style="text-align:left">2,600</td><td style="text-align:left">2,700</td><td style="text-align:left">🔴 最弱</td></tr></tbody></table></div>
+<p>📌 短期判斷：納指受 AVGO/晶片反彈帶動最先修復，但 S&amp;P 距高點近 10%、小型股持續新低 — 進入 12 月波動區間，鷹派 Fed 背景下反彈屬技術性，未扭轉中期下行壓力。</p>
+<h5 class="md-h2">八、下週關注（12/14–18）</h5>
+<p><strong>經濟數據（ET）</strong></p>
+<ul><li>週二 8:30：<strong>11月 PPI</strong>（共識 -0.2% MoM）+ Empire State 製造業</li><li>週三 8:30：<strong>11月零售銷售</strong>（共識 ~持平）+ 工業生產 + S&amp;P Global 12月 PMI 初值</li><li>週四 8:30：初請失業金 + 11月房屋開工/建築許可 + 費城 Fed</li><li>週五：密大消費者信心終值 + Q3 經常帳 + <strong>四巫日</strong>（2026 最後一次）</li></ul>
+<p><strong>央行（海外）</strong>：週四 ECB、英倫銀行決議（市場預期雙雙加息）；週五 日本央行（預期加息）</p>
+<p><strong>財報</strong></p>
+<ul><li>週一盤後：<strong>Oracle (ORCL)</strong> ⭐</li><li>週四盤後：<strong>Micron (MU)</strong> ⭐、Nike (NKE)、Accenture (ACN)、General Mills</li><li>週五盤前：Carnival、Darden</li></ul>
+<p><strong>Fed 官員</strong>：FOMC 會後靜默期後進入講話密集期；留意週一白宮對 Fed 理事 Lisa Cook 的調查聽證。高門檻：市場需看到通脹數據降溫才能穩定。</p>
+<hr>
+<p><strong>免責聲明</strong>：本報告僅供資訊參考，不構成任何投資建議。投資有風險，決策需謹慎。</p>
+<p>— ⚙️ 模型 glm-5.3-flash · 注腳統計 helper 缺失，本次僅報告內容</p></div>
 </article>
 <article class="article">
-  <div class="art-head"><h3>美股開市前簡報</h3><span class="art-time">最後更新 12-25 21:00</span></div>
+  <div class="art-head"><h3>美股開市前簡報</h3><span class="art-time">最後更新 12-27 17:57</span></div>
   <div class="art-meta">頻率 <code>0 21 * * 1-5</code> · 下次 12-28 21:00 · 推送 telegram</div>
-  <div class="md"><p>🌅 <strong>美股開市前簡報</strong> (2026-12-25 21:00 HKT)</p>
+  <div class="md"><p>🌅 <strong>美股開市前簡報</strong> (2026-12-27 17:57 HKT)</p>
 <h5 class="md-h2">🌏 隔夜全球市場</h5>
-<ul><li>日經 225: 60,245.04 (-0.61%) 🔴</li><li>恒指: 22,697.41 (+0.46%) ⚪</li><li>歐洲 STOXX 50: 6,257.19 (+1.36%) 🟢</li><li>VIX 波幅: 14.82 (+0.00%) ⚪</li><li>10Y 美債息率: 5.03 (+0.04%) ⚪</li><li>美元指數 DXY: 106.05 (-0.01%) ⚪</li></ul>
+<ul><li>日經 225: 60,245.04 (-0.61%) 🔴</li><li>恒指: 22,697.41 (+0.46%) ⚪</li><li>歐洲 STOXX 50: 6,257.19 (+1.36%) 🟢</li><li>VIX 波幅: 14.82 (+0.00%) ⚪</li><li>10Y 美債息率: 5.03 (+0.04%) ⚪</li><li>美元指數 DXY: 106.06 (+0.00%) ⚪</li></ul>
 <h5 class="md-h2">📊 美股期貨指示</h5>
-<ul><li>S&amp;P 500 期貨: 7,493.50 (-0.01%) ⚪</li><li>Nasdaq 100 期貨: 28,267.25 (-0.02%) ⚪</li><li>道指期貨: 50,874.00 (-0.01%) ⚪</li></ul>
+<ul><li>S&amp;P 500 期貨: 7,494.25 (+0.00%) ⚪</li><li>Nasdaq 100 期貨: 28,272.50 (+0.00%) ⚪</li><li>道指期貨: 50,880.00 (+0.00%) ⚪</li></ul>
 <h5 class="md-h2">🚀 大型科技股盤前</h5>
 <ul><li>NVDA: $140.86 (+0.04%) ⚪</li><li>TSLA: $392.14 (-0.48%) ⚪</li><li>AMD: $479.70 (-1.62%) 🔴</li><li>MSFT: $465.23 (+1.09%) 🟢</li><li>META: $736.25 (+0.83%) 🟢</li><li>GOOGL: $291.73 (+0.80%) 🟢</li><li>AAPL: $345.53 (+0.91%) 🟢</li><li>QQQ: $679.75 (+0.37%) ⚪</li><li>SOXL: $38.38 (-4.17%) 🔴⚠️</li></ul>
 <p>[持倉章節已於公開版遮蔽]</p>
@@ -151,86 +212,154 @@ td.job-name summary{font-size:15.5px}
 <p>_⚠️ 盤前報價成交量薄,實際開市後可能反轉。不構成投資建議_</p></div>
 </article>
 <article class="article">
-  <div class="art-head"><h3>VOO/QQQ 預測_開市前</h3><span class="art-time">最後更新 12-25 20:00</span></div>
+  <div class="art-head"><h3>動能股技術指標日報</h3><span class="art-time">最後更新 12-27 17:57</span></div>
+  <div class="art-meta">頻率 <code>0 8 * * 2-6</code> · 下次 12-29 08:00 · 推送 telegram</div>
+  <div class="md"><p>🎯 <strong>動能股技術指標 (Daily)</strong><br>_2026-12-27 17:57 HKT_</p>
+<p><strong>NVDA</strong> — $141.83<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $133.17 | 20DMA $137.58 | 50DMA $167.21 | 200DMA $198.07<br>📏 50DMA 偏離 -15.2% | ATR 5.0%/日 | RSI 52<br>🎯 距 52週高位 $243.37 (-41.7%)<br>🛑 建議止損: $131.25 (-7.5%)<br>─────────────────────────<br><strong>TSLA</strong> — $393.52<br>📈 趨勢: 🟢 上升趨勢<br>📊 10DMA $378.21 | 20DMA $385.50 | 50DMA $382.97 | 200DMA $378.92<br>📏 50DMA 偏離 +2.8% | ATR 4.4%/日 | RSI 43<br>🎯 距 52週高位 $469.40 (-16.2%)<br>🛑 建議止損: $367.71 (-6.6%)<br>─────────────────────────<br><strong>SOXL</strong> — $38.77<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $38.21 | 20DMA $38.22 | 50DMA $56.74 | 200DMA $120.97<br>📏 50DMA 偏離 -31.7% | ATR 13.9%/日 | RSI 51<br>🎯 距 52週高位 $302.00 (-87.2%)<br>🛑 建議止損: $37.07 (-4.4%)<br>─────────────────────────<br><strong>AMD</strong> — $481.10<br>📈 趨勢: 🟡 趨勢分歧<br>📊 10DMA $466.83 | 20DMA $453.83 | 50DMA $485.44 | 200DMA $458.08<br>📏 50DMA 偏離 -0.9% | ATR 6.2%/日 | RSI 56<br>🎯 距 52週高位 $658.52 (-26.9%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $452.83 (-5.9%)<br>─────────────────────────<br><strong>QQQ</strong> — $680.84<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $658.84 | 20DMA $657.03 | 50DMA $672.84 | 200DMA $688.55<br>📏 50DMA 偏離 +1.2% | ATR 2.2%/日 | RSI 60<br>🎯 距 52週高位 $762.86 (-10.8%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $658.80 (-3.2%)<br>─────────────────────────</p>
+<p>⚠️ 僅供參考，不構成投資建議<br>💡 框架: 茄利略 CUP (@KelileoCUP) Hard Penny Market 識別法</p></div>
+</article>
+<article class="article">
+  <div class="art-head"><h3>VOO/QQQ 預測_收市後</h3><span class="art-time">最後更新 12-12 23:37</span></div>
+  <div class="art-meta">頻率 <code>30 5 * * 2-6</code> · 下次 12-29 05:30 · 推送 origin</div>
+  <div class="md"><p>📊 VOO/QQQ 趨勢預測 (收市報告) — 2026-12-12 23:37 HKT</p>
+<p><strong>VOO</strong> — 🟢 上漲 | 信心 64% | 收市 648.43<br>2 週預測區間: <strong>643.7 – 691.04</strong> (中值 667.37)<br>回測命中 (walk-forward, 756 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 FLAT / 均值回歸 UP / 季節性 UP / 波動率 FLAT<br>當刻建議: 🛒 買入傾向 (歷史同狀態下 10 日平均為正)</p>
+<p><strong>QQQ</strong> — 🟡 橫行 | 信心 30% | 收市 640.57<br>2 週預測區間: <strong>604.92 – 676.22</strong> (中值 640.57)<br>回測命中 (walk-forward, 1335 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=186)<br>四模型: 動量 FLAT / 均值回歸 FLAT / 季節性 FLAT / 波動率 FLAT<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
+<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261212_2337.png: OK<br>send QQQ_20261212_2337.png: OK</p></div>
+</article>
+<article class="article">
+  <div class="art-head"><h3>VOO/QQQ 預測_開市前</h3><span class="art-time">最後更新 12-12 23:37</span></div>
   <div class="art-meta">頻率 <code>0 20 * * 1-5</code> · 下次 12-28 20:00 · 推送 origin</div>
-  <div class="md"><p>📊 VOO/QQQ 趨勢預測 (盤前報告) — 2026-12-25 20:00 HKT</p>
-<p><strong>VOO</strong> — 🟡 橫行 | 信心 38% | 收市 680.68<br>2 週預測區間: <strong>652.1 – 709.26</strong> (中值 680.68)<br>回測命中 (walk-forward, 758 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 UP / 均值回歸 DOWN / 季節性 UP / 波動率 DOWN<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
-<p><strong>QQQ</strong> — 🔴 下跌 | 信心 74% | 收市 680.84<br>2 週預測區間: <strong>612.57 – 688.43</strong> (中值 650.5)<br>回測命中 (walk-forward, 1337 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)<br>四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 DOWN<br>當刻建議: 🛑 減持/避險傾向</p>
-<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261225_2000.png: OK<br>send QQQ_20261225_2000.png: OK</p></div>
+  <div class="md"><p>📊 VOO/QQQ 趨勢預測 (收市報告) — 2026-12-12 23:37 HKT</p>
+<p><strong>VOO</strong> — 🟢 上漲 | 信心 64% | 收市 648.43<br>2 週預測區間: <strong>643.7 – 691.04</strong> (中值 667.37)<br>回測命中 (walk-forward, 756 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 FLAT / 均值回歸 UP / 季節性 UP / 波動率 FLAT<br>當刻建議: 🛒 買入傾向 (歷史同狀態下 10 日平均為正)</p>
+<p><strong>QQQ</strong> — 🟡 橫行 | 信心 30% | 收市 640.57<br>2 週預測區間: <strong>604.92 – 676.22</strong> (中值 640.57)<br>回測命中 (walk-forward, 1335 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=186)<br>四模型: 動量 FLAT / 均值回歸 FLAT / 季節性 FLAT / 波動率 FLAT<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
+<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261212_2337.png: OK<br>send QQQ_20261212_2337.png: OK</p></div>
 </article></section>
-
+<section><h2>今日市場分析輸出</h2><article class="article"><div class="art-head"><h3>bull_flag_20261228.md</h3></div><div class="md"><h4 class="md-h1">Bull Flag 突破訊號 — 2026-12-28</h4>
+<blockquote>掃描時間: 2026-12-28 00:46 HKT<br>掃描範圍: 501 隻<br>過濾: 上升趨勢 + Pole ≥ +15.0% + Flag 5-15 日 + 上沿突破 + 量能 1.5x</blockquote>
+<h5 class="md-h2">Setup 列表</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">Ticker</th><th style="text-align:left">信心</th><th style="text-align:left">進場</th><th style="text-align:left">止損</th><th style="text-align:left">T1</th><th style="text-align:left">T2</th><th style="text-align:left">R:R</th><th style="text-align:left">Pole%</th><th style="text-align:left">Flag 日</th><th style="text-align:left">緊度</th><th style="text-align:left">量能</th></tr></thead><tbody><tr><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td><td style="text-align:left">—</td></tr></tbody></table></div>
+<h5 class="md-h2">策略說明</h5>
+<p><strong>Bull Flag</strong> 係 O&#x27;Neil/Weinstein 經典形態:</p>
+<ul><li><strong>Pole</strong>: 急漲段, 5-15 日 +15% 或更多</li><li><strong>Flag</strong>: 急漲後窄幅整理, 5-15 日, 回撤不超過 Pole 38.2% Fibonacci</li><li><strong>突破</strong>: Flag 上沿 + 量能 1.5x = 續勢爆發</li><li><strong>量度目標</strong> (Flag pole projection): T1 = entry + Pole 高度</li></ul>
+<h5 class="md-h2">風控</h5>
+<ul><li>Stop = Flag 低位 × 0.99 (旗下緣失守 = 形態失效)</li><li>T1 = entry + Pole 高度</li><li>T2 = entry + 1.5× Pole 高度 (跑長線)</li><li>R:R 必須 ≥ 1.5, 否則棄置</li></ul>
+<p>_由 Hermes bull_flag_scanner 自動生成_<br>_不構成投資建議_</p></div></article></section>
 <section><h2>全部 Job 狀態</h2>
 <p class="sec-note">共 39 個 job（啟用 37 個）。撳 job 名稱可以睇最新輸出。</p>
-<div class="filters"><button data-f="all" class="chip on">全部 39</button><button data-f="err" class="chip">出錯 3</button><button data-f="ok" class="chip">正常 34</button><button data-f="off" class="chip">已停用 2</button></div>
+<div class="filters"><button data-f="all" class="chip on">全部 39</button><button data-f="err" class="chip">出錯 10</button><button data-f="ok" class="chip">正常 27</button><button data-f="off" class="chip">已停用 2</button></div>
 <input id="search" type="search" placeholder="搜尋 job 名稱…">
 <div class="tbl-wrap"><table class="status"><thead><tr><th>狀態</th><th>Job</th><th class="hide-m">類別</th><th class="hide-m">頻率</th><th>上次運行</th><th>下次</th></tr></thead><tbody>
 <tr class="job" data-name="voo/qqq 預測_收市後" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>VOO/QQQ 預測_收市後</summary><div class="row-out"><div class="md"><p>📊 VOO/QQQ 趨勢預測 (收市報告) — 2026-12-26 05:30 HKT</p>
-<p><strong>VOO</strong> — 🟡 橫行 | 信心 38% | 收市 680.68<br>2 週預測區間: <strong>652.1 – 709.26</strong> (中值 680.68)<br>回測命中 (walk-forward, 758 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 UP / 均值回歸 DOWN / 季節性 UP / 波動率 DOWN<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
-<p><strong>QQQ</strong> — 🔴 下跌 | 信心 74% | 收市 680.84<br>2 週預測區間: <strong>612.57 – 688.43</strong> (中值 650.5)<br>回測命中 (walk-forward, 1337 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)<br>四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 DOWN<br>當刻建議: 🛑 減持/避險傾向</p>
-<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261226_0530.png: OK<br>send QQQ_20261226_0530.png: OK</p></div></div></details></td>
+  <td class="job-name"><details><summary>VOO/QQQ 預測_收市後</summary><div class="row-out"><div class="md"><p>📊 VOO/QQQ 趨勢預測 (收市報告) — 2026-12-12 23:37 HKT</p>
+<p><strong>VOO</strong> — 🟢 上漲 | 信心 64% | 收市 648.43<br>2 週預測區間: <strong>643.7 – 691.04</strong> (中值 667.37)<br>回測命中 (walk-forward, 756 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 FLAT / 均值回歸 UP / 季節性 UP / 波動率 FLAT<br>當刻建議: 🛒 買入傾向 (歷史同狀態下 10 日平均為正)</p>
+<p><strong>QQQ</strong> — 🟡 橫行 | 信心 30% | 收市 640.57<br>2 週預測區間: <strong>604.92 – 676.22</strong> (中值 640.57)<br>回測命中 (walk-forward, 1335 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=186)<br>四模型: 動量 FLAT / 均值回歸 FLAT / 季節性 FLAT / 波動率 FLAT<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
+<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261212_2337.png: OK<br>send QQQ_20261212_2337.png: OK</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>30 5 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 05:31</td>
+  <td class="nowrap" data-label="上次運行">12-12 23:37</td>
   <td class="nowrap" data-label="下次">12-29 05:30</td>
 </tr>
 <tr class="job" data-name="voo/qqq 預測_開市前" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>VOO/QQQ 預測_開市前</summary><div class="row-out"><div class="md"><p>📊 VOO/QQQ 趨勢預測 (盤前報告) — 2026-12-25 20:00 HKT</p>
-<p><strong>VOO</strong> — 🟡 橫行 | 信心 38% | 收市 680.68<br>2 週預測區間: <strong>652.1 – 709.26</strong> (中值 680.68)<br>回測命中 (walk-forward, 758 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 UP / 均值回歸 DOWN / 季節性 UP / 波動率 DOWN<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
-<p><strong>QQQ</strong> — 🔴 下跌 | 信心 74% | 收市 680.84<br>2 週預測區間: <strong>612.57 – 688.43</strong> (中值 650.5)<br>回測命中 (walk-forward, 1337 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=187)<br>四模型: 動量 FLAT / 均值回歸 DOWN / 季節性 FLAT / 波動率 DOWN<br>當刻建議: 🛑 減持/避險傾向</p>
-<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261225_2000.png: OK<br>send QQQ_20261225_2000.png: OK</p></div></div></details></td>
+  <td class="job-name"><details><summary>VOO/QQQ 預測_開市前</summary><div class="row-out"><div class="md"><p>📊 VOO/QQQ 趨勢預測 (收市報告) — 2026-12-12 23:37 HKT</p>
+<p><strong>VOO</strong> — 🟢 上漲 | 信心 64% | 收市 648.43<br>2 週預測區間: <strong>643.7 – 691.04</strong> (中值 667.37)<br>回測命中 (walk-forward, 756 樣本): <strong>55%</strong><br>UP訊號勝率 64% (n=525) | DOWN訊號勝率 34% (n=53)<br>四模型: 動量 FLAT / 均值回歸 UP / 季節性 UP / 波動率 FLAT<br>當刻建議: 🛒 買入傾向 (歷史同狀態下 10 日平均為正)</p>
+<p><strong>QQQ</strong> — 🟡 橫行 | 信心 30% | 收市 640.57<br>2 週預測區間: <strong>604.92 – 676.22</strong> (中值 640.57)<br>回測命中 (walk-forward, 1335 樣本): <strong>46%</strong><br>UP訊號勝率 62% (n=730) | DOWN訊號勝率 51% (n=186)<br>四模型: 動量 FLAT / 均值回歸 FLAT / 季節性 FLAT / 波動率 FLAT<br>當刻建議: ⏸️ 持有觀望 (無明顯 edge)</p>
+<p>_預測基於 20 年 walk-forward 回測; 勝率係歷史統計, 唔係保證。_<br>send VOO_20261212_2337.png: OK<br>send QQQ_20261212_2337.png: OK</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>0 20 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 20:00</td>
+  <td class="nowrap" data-label="上次運行">12-12 23:37</td>
   <td class="nowrap" data-label="下次">12-28 20:00</td>
 </tr>
 <tr class="job" data-name="動能股技術指標日報" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>動能股技術指標日報</summary><div class="row-out"><div class="md"><p>🎯 <strong>動能股技術指標 (Daily)</strong><br>_2026-12-26 08:00 HKT_</p>
-<p><strong>NVDA</strong> — $141.83<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $133.17 | 20DMA $137.58 | 50DMA $167.21 | 200DMA $198.07<br>📏 50DMA 偏離 -15.2% | ATR 5.0%/日 | RSI 52<br>🎯 距 52週高位 $243.37 (-41.7%)<br>🛑 建議止損: $131.25 (-7.5%)<br>─────────────────────────<br><strong>TSLA</strong> — $393.52<br>📈 趨勢: 🟢 上升趨勢<br>📊 10DMA $378.21 | 20DMA $385.50 | 50DMA $382.97 | 200DMA $378.92<br>📏 50DMA 偏離 +2.8% | ATR 4.4%/日 | RSI 43<br>🎯 距 52週高位 $489.09 (-19.5%)<br>🛑 建議止損: $367.71 (-6.6%)<br>─────────────────────────<br><strong>SOXL</strong> — $38.77<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $38.21 | 20DMA $38.22 | 50DMA $56.74 | 200DMA $120.97<br>📏 50DMA 偏離 -31.7% | ATR 13.9%/日 | RSI 51<br>🎯 距 52週高位 $302.00 (-87.2%)<br>🛑 建議止損: $37.07 (-4.4%)<br>─────────────────────────<br><strong>AMD</strong> — $481.10<br>📈 趨勢: 🟡 趨勢分歧<br>📊 10DMA $466.83 | 20DMA $453.83 | 50DMA $485.44 | 200DMA $458.08<br>📏 50DMA 偏離 -0.9% | ATR 6.2%/日 | RSI 56<br>🎯 距 52週高位 $658.52 (-26.9%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $452.83 (-5.9%)<br>─────────────────────────<br><strong>QQQ</strong> — $680.84<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $658.84 | 20DMA $657.03 | 50DMA $672.84 | 200DMA $688.55<br>📏 50DMA 偏離 +1.2% | ATR 2.2%/日 | RSI 60<br>🎯 距 52週高位 $762.86 (-10.8%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $658.80 (-3.2%)<br>─────────────────────────</p>
+  <td class="job-name"><details><summary>動能股技術指標日報</summary><div class="row-out"><div class="md"><p>🎯 <strong>動能股技術指標 (Daily)</strong><br>_2026-12-27 17:57 HKT_</p>
+<p><strong>NVDA</strong> — $141.83<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $133.17 | 20DMA $137.58 | 50DMA $167.21 | 200DMA $198.07<br>📏 50DMA 偏離 -15.2% | ATR 5.0%/日 | RSI 52<br>🎯 距 52週高位 $243.37 (-41.7%)<br>🛑 建議止損: $131.25 (-7.5%)<br>─────────────────────────<br><strong>TSLA</strong> — $393.52<br>📈 趨勢: 🟢 上升趨勢<br>📊 10DMA $378.21 | 20DMA $385.50 | 50DMA $382.97 | 200DMA $378.92<br>📏 50DMA 偏離 +2.8% | ATR 4.4%/日 | RSI 43<br>🎯 距 52週高位 $469.40 (-16.2%)<br>🛑 建議止損: $367.71 (-6.6%)<br>─────────────────────────<br><strong>SOXL</strong> — $38.77<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $38.21 | 20DMA $38.22 | 50DMA $56.74 | 200DMA $120.97<br>📏 50DMA 偏離 -31.7% | ATR 13.9%/日 | RSI 51<br>🎯 距 52週高位 $302.00 (-87.2%)<br>🛑 建議止損: $37.07 (-4.4%)<br>─────────────────────────<br><strong>AMD</strong> — $481.10<br>📈 趨勢: 🟡 趨勢分歧<br>📊 10DMA $466.83 | 20DMA $453.83 | 50DMA $485.44 | 200DMA $458.08<br>📏 50DMA 偏離 -0.9% | ATR 6.2%/日 | RSI 56<br>🎯 距 52週高位 $658.52 (-26.9%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $452.83 (-5.9%)<br>─────────────────────────<br><strong>QQQ</strong> — $680.84<br>📈 趨勢: 🔴 下跌趨勢<br>📊 10DMA $658.84 | 20DMA $657.03 | 50DMA $672.84 | 200DMA $688.55<br>📏 50DMA 偏離 +1.2% | ATR 2.2%/日 | RSI 60<br>🎯 距 52週高位 $762.86 (-10.8%)<br>⚠️ 警號: 🟢 短線強勢 (10&gt;20DMA)<br>🛑 建議止損: $658.80 (-3.2%)<br>─────────────────────────</p>
 <p>⚠️ 僅供參考，不構成投資建議<br>💡 框架: 茄利略 CUP (@KelileoCUP) Hard Penny Market 識別法</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>0 8 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 08:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">12-29 08:00</td>
 </tr>
 <tr class="job" data-name="美股收市後深度分析" data-status="err">
   <td data-label="狀態"><span class="dot err"></span> 出錯</td>
-  <td class="job-name"><details><summary>美股收市後深度分析</summary><div class="row-out"><div class="err-msg">RuntimeError: Request timed out.</div><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
+  <td class="job-name"><details><summary>美股收市後深度分析</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div><div class="md"><h4 class="md-h1">🧠 2026-12-11 收市深度分析 · Hard Penny Market 警號檢查</h4>
+<h5 class="md-h2">🔴 五大警號儀表板</h5>
+<ul><li><strong>警號 1 市寬收窄 — 🔴 觸發</strong>: T2108 = <strong>31.6%</strong>，8 日內由 62% 腰斬至 32%；20日新低 131 隻 vs 新高 14 隻（淨 -117）</li><li><strong>警號 2 過度延伸 — ⚪ 形態反轉</strong>: 唔係過熱而係過度破位 — NVDA dev50 <strong>-31%</strong>、SOXL -55%、TSLA -8.6%；僅 META (+5.0%) / AVGO (+4.8%) 獨強</li><li><strong>警號 3 突破失敗 — 🔴 觸發</strong>: 市寬代理 35 隻中僅 5 隻在 50DMA 之上；結構破位股 41 隻 (8.2%)。此環境下 VCP/ORB 突破勝率大降</li><li><strong>警號 4 波幅飆升 — 🟠 半觸發</strong>: VIX 23.25 (50DMA 之上 +12.7%，21日 +24%)，但今日 -11.4% 回落；SOXL ATR 21% 屬墳場級波動</li><li><strong>警號 5 壞消息反應 — 🟠 半觸發</strong>: 日經 -3.76%、SMH -15.7% 深破位，但今日 NVDA/AVGO (+8.7%)/MU (+6.6%) 有承接反彈，警號未完全成立</li></ul>
+<p><strong>總評: 2紅 + 2橙 + 1反轉 = ⚠️ 黃燈偏紅</strong></p>
+<p>[持倉章節已於公開版遮蔽]</p>
+<h5 class="md-h2">🎯 操作建議</h5>
+<ol><li>dev50&lt;-15% 嘅動能持倉嚴格止損，唔好「等反彈」（⚠️ 本機搵唔到 holdings.csv/trades.csv，未能逐隻核對 IBKR 截圖）</li><li>SOXL 類槓桿倉只可短線對沖，唔可持有過夜等奇蹟</li><li>新突破候選等 T2108 修復 &gt;45% 先入場</li><li>相對強勢參考： META / AVGO / QLYS / FTNT，倉位減半</li></ol>
+<p>報告已 append 至 <code>市況匯總.md</code> (## 🧠 AI 深度分析)。附註: footer helper script 路徑已失效 (magpie_usage_footer.py 不存在)，本次未能附加 token 統計。</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>30 5 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 05:46</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-29 05:30</td>
 </tr>
 <tr class="job" data-name="美股每日晨報" data-status="err">
   <td data-label="狀態"><span class="dot err"></span> 出錯</td>
-  <td class="job-name"><details><summary>美股每日晨報</summary><div class="row-out"><div class="err-msg">RuntimeError: Request timed out.</div><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
+  <td class="job-name"><details><summary>美股每日晨報</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div><div class="md"><h4 class="md-h1">📊 美股市場晨報</h4>
+<p><strong>報告日期</strong>：2026-12-12（週六）｜<strong>數據交易日</strong>：12月11日（週五）收盤<br><strong>資料來源</strong>：CNBC Quote Cache、AP / Investopedia / Motley Fool 交叉核對</p>
+<hr>
+<h5 class="md-h2">一、主要指數表現（12/11 收盤）</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">指數</th><th style="text-align:left">收盤</th><th style="text-align:left">漲跌</th><th style="text-align:left">漲跌幅</th><th style="text-align:left">週表現</th></tr></thead><tbody><tr><td style="text-align:left">標普 500</td><td style="text-align:left">7,066.17</td><td style="text-align:left">+19.60</td><td style="text-align:left">🟢 +0.28%</td><td style="text-align:left">🔴 -3.2%</td></tr><tr><td style="text-align:left">納斯達克綜合</td><td style="text-align:left">23,587.96</td><td style="text-align:left">+253.62</td><td style="text-align:left">🟢 +1.09%</td><td style="text-align:left">🔴 -2.5%</td></tr><tr><td style="text-align:left">道瓊斯工業</td><td style="text-align:left">48,993.88</td><td style="text-align:left">-154.71</td><td style="text-align:left">🔴 -0.31%</td><td style="text-align:left">🔴 -3.5%</td></tr><tr><td style="text-align:left">羅素 2000</td><td style="text-align:left">2,646.16</td><td style="text-align:left">-6.87</td><td style="text-align:left">🔴 -0.26%</td><td style="text-align:left">🔴 -4.6%</td></tr></tbody></table></div>
+<p>📌 週五反彈但未扭轉跌勢：三大指數連續第二週收黑，羅素2000 跌幅最深（-4.6%）。S&amp;P 500 今年至今僅 +3%，距 10/6 歷史高點 7,818.93 約 -9.6%。</p>
+<h5 class="md-h2">二、市場情緒指標</h5>
+<ul><li><strong>VIX：23.25</strong>（-2.98，-11.4%）— 🟠 偏謹慎（Elevated），52週區間 13.38–40.03</li><li><strong>評估</strong>：VIX 從恐慌區回落但仍高於 20，屬「受驚後喘息」格局。Fed 週鷹派點陣圖（2027 再加息兩碼）+ 11月 CPI 3.7% 黏著 → 波動料持續至明年初。</li></ul>
+<h5 class="md-h2">三、板塊表現</h5>
+<p><strong>🟢 漲幅前 3</strong></p>
+<ol><li>通訊服務 (XLC) +1.32%</li><li>科技 (XLK) +1.21%</li><li>非必需消費 (XLY) +0.80%</li></ol>
+<p><strong>🔴 跌幅前 3</strong></p>
+<ol><li>能源 (XLE) -4.81%（原油崩跌）</li><li>公用事業 (XLU) -2.50%</li><li>必需消費 (XLP) -0.70%</li></ol>
+<p>📌 <strong>輪動訊號</strong>：資金回流 AI/晶片等成長股，防禦性板塊與受油價拖累的能源股遭拋售 — 風險偏好局部修復。</p>
+<h5 class="md-h2">四、個股亮點</h5>
+<p><strong>🚀 漲幅前列</strong></p>
+<ul><li><strong>AVGO</strong> Broadcom $350.80 <strong>+8.72%</strong> ⭐（FQ4 營收 $35.4B 年增 97%，上調 AI 晶片指引 + 派息加 11%；成交量 57.1M ≈ 3個月均值 2.1 倍 ⭐）</li><li><strong>META</strong> $687.34 +5.85%（機構看好其 AI 產品）</li><li><strong>UAL</strong> United Airlines +10.81% ⭐（油價崩跌，航空股集體大漲：LUV/DAL 各 +7%）</li><li><strong>AMD</strong> +3.15%、<strong>NFLX</strong> +3.17%、<strong>GE</strong> +3.34%</li></ul>
+<p><strong>📉 跌幅前列</strong></p>
+<ul><li><strong>CVX</strong> Chevron $198.47 -5.53%（油價 4 個月低位，道指領跌）</li><li><strong>XOM</strong> ExxonMobil $152.54 -5.26%</li><li><strong>CRM</strong> Salesforce -2.87%、<strong>COST</strong> -1.64%</li></ul>
+<p><strong>成交量異常</strong>：AVGO 2.1x 均量 ⭐；DELL 據報供應鏈調整大跌 -8.85%。<strong>NVDA</strong> 僅 +1.5% 回穩（自 10 月高點已腰斬）。</p>
+<h5 class="md-h2">五、宏觀因素</h5>
+<div class="tbl-wrap"><table><thead><tr><th style="text-align:left">指標</th><th style="text-align:left">數值</th><th style="text-align:left">變化</th></tr></thead><tbody><tr><td style="text-align:left">10年期美債殖利率</td><td style="text-align:left">4.88%</td><td style="text-align:left">🔴 -4.6 bps</td></tr><tr><td style="text-align:left">美元指數 DXY</td><td style="text-align:left">105.49</td><td style="text-align:left">🔴 -0.18</td></tr><tr><td style="text-align:left">WTI 原油</td><td style="text-align:left">$76.95</td><td style="text-align:left">🔴 <strong>-4.96 (-6%)</strong>，8月以來最低</td></tr><tr><td style="text-align:left">黃金</td><td style="text-align:left">$3,753</td><td style="text-align:left">🟢 +7.60</td></tr></tbody></table></div>
+<p>📌 油價急跌是當日最大宏觀主題：中東局勢緩和（美眾院通過終止對伊朗軍事行動議案、以色列政權更迭）+ 航空/運輸股受惠；殖利率回落利好債市。</p>
+<h5 class="md-h2">六、市場要聞摘要</h5>
+<ol><li><strong>Fed 週鷹派收緊</strong>：聯儲局加息一碼，點陣圖預示 2027 年再加息兩碼 — 市場定價已跟隨</li><li><strong>11月 CPI 3.7%</strong>：通脹黏著，強化「更高更久」利率路徑</li><li><strong>AI 建設融資疑慮</strong>：Nvidia 支持的 Nscale 暫停 Anthropic 數據中心建設 → 週四大跌；週五 AVGO 財報帶動晶片股反彈修復</li><li><strong>中東局勢緩和 → 油價 4 個月新低</strong>，航空股暴漲、能源股重挫</li><li><strong>Fed 主席 Warsh</strong>：金融條件不算緊、勞動市場平衡、核心通脹未惡化 — 語調偏「鷹派溫和」</li></ol>
+<h5 class="md-h2">七、技術面簡評</h5>
+<div class="tbl-wrap"><table class="wide"><thead><tr><th style="text-align:left">指數</th><th style="text-align:left">收盤</th><th style="text-align:left">距 52W 高</th><th style="text-align:left">支撐</th><th style="text-align:left">阻力</th><th style="text-align:left">趨勢</th></tr></thead><tbody><tr><td style="text-align:left">S&amp;P 500</td><td style="text-align:left">7,066</td><td style="text-align:left">-9.9%</td><td style="text-align:left">~7,000 整數關 / 6,976（5日低）</td><td style="text-align:left">7,121（週五盤中高）→ 7,200</td><td style="text-align:left">🟡</td></tr><tr><td style="text-align:left">Nasdaq</td><td style="text-align:left">23,588</td><td style="text-align:left">-14.9%</td><td style="text-align:left">23,335（5日低）</td><td style="text-align:left">23,695–23,800</td><td style="text-align:left">🟢 短線修復</td></tr><tr><td style="text-align:left">Dow</td><td style="text-align:left">48,994</td><td style="text-align:left">-10.5%</td><td style="text-align:left">48,800</td><td style="text-align:left">49,500–50,000</td><td style="text-align:left">🔴 偏弱</td></tr><tr><td style="text-align:left">Russell 2000</td><td style="text-align:left">2,646</td><td style="text-align:left">-13.8%</td><td style="text-align:left">2,600</td><td style="text-align:left">2,700</td><td style="text-align:left">🔴 最弱</td></tr></tbody></table></div>
+<p>📌 短期判斷：納指受 AVGO/晶片反彈帶動最先修復，但 S&amp;P 距高點近 10%、小型股持續新低 — 進入 12 月波動區間，鷹派 Fed 背景下反彈屬技術性，未扭轉中期下行壓力。</p>
+<h5 class="md-h2">八、下週關注（12/14–18）</h5>
+<p><strong>經濟數據（ET）</strong></p>
+<ul><li>週二 8:30：<strong>11月 PPI</strong>（共識 -0.2% MoM）+ Empire State 製造業</li><li>週三 8:30：<strong>11月零售銷售</strong>（共識 ~持平）+ 工業生產 + S&amp;P Global 12月 PMI 初值</li><li>週四 8:30：初請失業金 + 11月房屋開工/建築許可 + 費城 Fed</li><li>週五：密大消費者信心終值 + Q3 經常帳 + <strong>四巫日</strong>（2026 最後一次）</li></ul>
+<p><strong>央行（海外）</strong>：週四 ECB、英倫銀行決議（市場預期雙雙加息）；週五 日本央行（預期加息）</p>
+<p><strong>財報</strong></p>
+<ul><li>週一盤後：<strong>Oracle (ORCL)</strong> ⭐</li><li>週四盤後：<strong>Micron (MU)</strong> ⭐、Nike (NKE)、Accenture (ACN)、General Mills</li><li>週五盤前：Carnival、Darden</li></ul>
+<p><strong>Fed 官員</strong>：FOMC 會後靜默期後進入講話密集期；留意週一白宮對 Fed 理事 Lisa Cook 的調查聽證。高門檻：市場需看到通脹數據降溫才能穩定。</p>
+<hr>
+<p><strong>免責聲明</strong>：本報告僅供資訊參考，不構成任何投資建議。投資有風險，決策需謹慎。</p>
+<p>— ⚙️ 模型 glm-5.3-flash · 注腳統計 helper 缺失，本次僅報告內容</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>30 7 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 07:46</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-29 07:30</td>
 </tr>
 <tr class="job" data-name="美股科技股新聞推送" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>美股科技股新聞推送</summary><div class="row-out"><div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-27 00:00:44</p>
+  <td class="job-name"><details><summary>美股科技股新聞推送</summary><div class="row-out"><div class="md"><p>🚀 美股科技股投資新聞推送系統 (完整中文版)<br>⏰ 執行時間: 2026-12-28 00:00:31</p>
 <hr>
-<p>✅ 已從本地配置載入 API Keys (default model=group/deepseek-v4.1-flash, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=group/deepseek-v4.1-flash, portfolio_analysis=group/deepseek-v4.1-flash<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
+<p>✅ 已從本地配置載入 API Keys (default model=gemini-4-neon-xhigh, temp=0.3)<br>Available models: GLM-5.3-flash, gemini-4-neon-xhigh<br>Per-task models: translation=gemini-4-neon-xhigh, portfolio_analysis=gemini-4-neon-xhigh<br>🌙 靜音時段, 跳過 (HKT 23-06, 現在 0:00)</p>
 <p>📭 沒有找到符合條件的新聞</p>
 <p>[敏感行已遮蔽]</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>0 */2 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-27 00:00</td>
-  <td class="nowrap" data-label="下次">12-27 02:00</td>
+  <td class="nowrap" data-label="上次運行">12-28 00:00</td>
+  <td class="nowrap" data-label="下次">12-28 02:00</td>
 </tr>
 <tr class="job" data-name="美股開市前簡報" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>美股開市前簡報</summary><div class="row-out"><div class="md"><p>🌅 <strong>美股開市前簡報</strong> (2026-12-25 21:00 HKT)</p>
+  <td class="job-name"><details><summary>美股開市前簡報</summary><div class="row-out"><div class="md"><p>🌅 <strong>美股開市前簡報</strong> (2026-12-27 17:57 HKT)</p>
 <h5 class="md-h2">🌏 隔夜全球市場</h5>
-<ul><li>日經 225: 60,245.04 (-0.61%) 🔴</li><li>恒指: 22,697.41 (+0.46%) ⚪</li><li>歐洲 STOXX 50: 6,257.19 (+1.36%) 🟢</li><li>VIX 波幅: 14.82 (+0.00%) ⚪</li><li>10Y 美債息率: 5.03 (+0.04%) ⚪</li><li>美元指數 DXY: 106.05 (-0.01%) ⚪</li></ul>
+<ul><li>日經 225: 60,245.04 (-0.61%) 🔴</li><li>恒指: 22,697.41 (+0.46%) ⚪</li><li>歐洲 STOXX 50: 6,257.19 (+1.36%) 🟢</li><li>VIX 波幅: 14.82 (+0.00%) ⚪</li><li>10Y 美債息率: 5.03 (+0.04%) ⚪</li><li>美元指數 DXY: 106.06 (+0.00%) ⚪</li></ul>
 <h5 class="md-h2">📊 美股期貨指示</h5>
-<ul><li>S&amp;P 500 期貨: 7,493.50 (-0.01%) ⚪</li><li>Nasdaq 100 期貨: 28,267.25 (-0.02%) ⚪</li><li>道指期貨: 50,874.00 (-0.01%) ⚪</li></ul>
+<ul><li>S&amp;P 500 期貨: 7,494.25 (+0.00%) ⚪</li><li>Nasdaq 100 期貨: 28,272.50 (+0.00%) ⚪</li><li>道指期貨: 50,880.00 (+0.00%) ⚪</li></ul>
 <h5 class="md-h2">🚀 大型科技股盤前</h5>
 <ul><li>NVDA: $140.86 (+0.04%) ⚪</li><li>TSLA: $392.14 (-0.48%) ⚪</li><li>AMD: $479.70 (-1.62%) 🔴</li><li>MSFT: $465.23 (+1.09%) 🟢</li><li>META: $736.25 (+0.83%) 🟢</li><li>GOOGL: $291.73 (+0.80%) 🟢</li><li>AAPL: $345.53 (+0.91%) 🟢</li><li>QQQ: $679.75 (+0.37%) ⚪</li><li>SOXL: $38.38 (-4.17%) 🔴⚠️</li></ul>
 <p>[持倉章節已於公開版遮蔽]</p>
@@ -242,7 +371,7 @@ td.job-name summary{font-size:15.5px}
 <p>_⚠️ 盤前報價成交量薄,實際開市後可能反轉。不構成投資建議_</p></div></div></details></td>
   <td class="hide-m">市場報告</td>
   <td class="hide-m"><code>0 21 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 21:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">12-28 21:00</td>
 </tr>
 <tr class="job" data-name="aapl trigger alert @ $302.67" data-status="off">
@@ -253,62 +382,50 @@ td.job-name summary{font-size:15.5px}
   <td class="nowrap" data-label="上次運行">07-20 20:07</td>
   <td class="nowrap" data-label="下次">07-20 20:08</td>
 </tr>
-<tr class="job" data-name="f_orb_r_multiple_daily_scan" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>F_ORB_r_multiple_daily_scan</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
+<tr class="job" data-name="f_orb_r_multiple_daily_scan" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>F_ORB_r_multiple_daily_scan</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker dispatch failed: cron external worker exited before ownership acknowledgement (exit 1); worker stderr: Failed to start transient scope unit: Transaction for hermes-worker-cron-1acafb14a4cc-exec-ba3012cd22f84e50a7bd136104880cd8.scope/start is destructive (app.slice has &#x27;stop&#x27;</div><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>45 5 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 05:45</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-29 05:45</td>
 </tr>
-<tr class="job" data-name="g atr squeeze daily scanner" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>G ATR Squeeze daily scanner</summary><div class="row-out"><div class="md"><p>🌀 &lt;b&gt;ATR 收縮 突破訊號&lt;/b&gt; (2026-12-25 HKT)<br>低波壓縮 + 上軌突破 + 量能確認 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p>⚠️ &lt;b&gt;掃描結果&lt;/b&gt;<br>目前無可交易 setup。<br>💡 條件:</p>
-<ul><li>找連續壓縮後爆破嘅股票</li><li>結合上升趨勢過濾 (close &gt; 50SMA &gt; 200SMA)</li><li>嚴守止損 = max(20SMA, entry - 1.5ATR)</li></ul>
-<p>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p>💡 &lt;b&gt;玩法&lt;/b&gt;<br>突破 BB 上軌 + 量能確認時買入, 持倉 3-15 日<br>ATR Squeeze = TTM Squeeze 變體, 配合趨勢過濾勝率 60%+</p></div></div></details></td>
+<tr class="job" data-name="g atr squeeze daily scanner" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>G ATR Squeeze daily scanner</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div><div class="md"><p>Interpreter not found: ~/.hermes/scripts/.venv_trader/bin/python3</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0 21 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 21:01</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-28 21:00</td>
 </tr>
 <tr class="job" data-name="h bull flag intraday scanner" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>H Bull Flag intraday scanner</summary><div class="row-out"><div class="md"><p>🚩 &lt;b&gt;牛旗 突破訊號&lt;/b&gt; (2026-12-25 HKT)<br>急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+  <td class="job-name"><details><summary>H Bull Flag intraday scanner</summary><div class="row-out"><div class="md"><p>🚩 &lt;b&gt;牛旗 突破訊號&lt;/b&gt; (2026-12-28 HKT)<br>急漲 + 旗形整理 + 突破上沿 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>⚠️ &lt;b&gt;掃描結果&lt;/b&gt;<br>目前無可交易 setup。<br>💡 條件:</p>
 <ul><li>Pole = 5-15 日急漲 ≥ +15%</li><li>Flag = 5-15 日窄幅整理 (回撤 &lt; 38.2%)</li><li>突破上沿 + 量能 1.5x = 進場</li></ul>
 <p>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>💡 &lt;b&gt;玩法&lt;/b&gt;<br>突破 Flag 上沿 + 量能買入, T1 = entry + Pole 高度<br>Bull Flag = O&#x27;Neil/Weinstein 經典形態, 勝率 55-65%</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/15 22-23,0-3 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:48</td>
-  <td class="nowrap" data-label="下次">12-28 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-28 00:46</td>
+  <td class="nowrap" data-label="下次">12-28 01:00</td>
 </tr>
-<tr class="job" data-name="j cup &amp;amp; handle daily scanner" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>J Cup &amp;amp; Handle daily scanner</summary><div class="row-out"><div class="md"><p>☕ &lt;b&gt;杯柄 突破訊號&lt;/b&gt; (2026-12-25 HKT)<br>O&#x27;Neil 杯柄形態 + Pivot 突破 | 掃描 501 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p>⚠️ &lt;b&gt;掃描結果&lt;/b&gt;<br>目前無可交易 setup。<br>💡 條件:</p>
-<ul><li>Cup 深 12-50%, U 字底 (非 V), 右壁回到左壁附近</li><li>Handle 5-25 日輕微回撤 (≤ 12%)</li><li>Pivot = Handle 高 + 0.1%, 量能 1.5x 50日均</li></ul>
-<p>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p>💡 &lt;b&gt;玩法&lt;/b&gt;<br>突破 Pivot 買入, T1 = entry + Cup 深度<br>Cup &amp; Handle = O&#x27;Neil CANSLIM 經典 base, 大牛市勝率 60%+</p></div></div></details></td>
+<tr class="job" data-name="j cup &amp;amp; handle daily scanner" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>J Cup &amp;amp; Handle daily scanner</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div><div class="md"><p>Interpreter not found: ~/.hermes/scripts/.venv_trader/bin/python3</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 20 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 20:33</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-28 20:30</td>
 </tr>
-<tr class="job" data-name="mae/mfe 週報 (週六 hkt 09:00)" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>MAE/MFE 週報 (週六 HKT 09:00)</summary><div class="row-out"><div class="md"><p>📐 MAE/MFE 週報完成，Telegram 已推送成功（近 7 日 16 筆 outcomes）：</p>
-<p><strong>各策略偏移分佈</strong></p>
-<ul><li><strong>趨勢接刀</strong> (n=3): 中位 MAE -22.59% / MFE +17.36% — 止損緊 3 筆，目標遠 2 筆</li><li><strong>ORB 區間突破</strong> (n=13): 中位 MAE -13.59% / MFE +55.62% — 止損緊 7 筆，目標遠 9 筆</li></ul>
-<p><strong>七書框架提示</strong></p>
-<ul><li>兩個策略都觸發「止損偏緊」警號（ORB 中位 6.79R、接刀 11.29R，均遠超 Schwager 建議 ≤1R）</li><li>兩個策略也觸發「目標偏遠」（Livermore: 1.5–2.5R 為佳）</li></ul>
-<p>Log 已存檔：<code>mae_mfe_weekly_20261226.log</code></p>
-<p>— ⚙️ 模型 group/glm-5.3-flash · 用量數據暫缺</p></div></div></details></td>
+<tr class="job" data-name="mae/mfe 週報 (週六 hkt 09:00)" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>MAE/MFE 週報 (週六 HKT 09:00)</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker dispatch failed: cron external worker exited before ownership acknowledgement (exit 1); worker stderr: Failed to start transient scope unit: Transaction for hermes-worker-cron-91bf166f6454-exec-0e27e18c957344838e1e1c97197c2ca8.scope/start is destructive (exit.target has &#x27;sta</div><div class="md"><p>📐 <strong>MAE/MFE 週報已推送</strong> (近 7 日， 7 筆 outcomes)</p>
+<ul><li><strong>ORB 區間突破</strong> (n=7): 中位 MAE <strong>-9.52%</strong>, 中位 MFE <strong>+46.35%</strong></li><li>止損太緊 = <strong>4 筆</strong> (中位止損 4.76R &gt; 1.2R 基準 — Schwager 建議 ≤ 1R)</li><li>目標太遠 = <strong>4 筆</strong> (中位目標 23.18R &gt; 2.5R — Livermore 順勢讓利， 1.5–2.5R 為佳)</li></ul>
+<p>✅ Telegram 推送成功， log 已存檔：</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0 9 * * 6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 09:01</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">01-02 09:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_abcd策略備忘錄" data-status="ok">
@@ -316,24 +433,23 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_ABCD策略備忘錄</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>5,35 * * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:35</td>
-  <td class="nowrap" data-label="下次">12-28 00:05</td>
+  <td class="nowrap" data-label="上次運行">12-28 00:35</td>
+  <td class="nowrap" data-label="下次">12-28 01:05</td>
 </tr>
 <tr class="job" data-name="交易輔助_excel統一報告" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_Excel統一報告</summary><div class="row-out"><div class="md"><p>📊 Excel 報告: ~/美股投資/交易記錄/unified_signals_20261225.xlsx<br>總信號: 14<br>E VCP 形態: 3 個 (PLTR, AMZN, META)<br>I 板塊相對強度: 11 個 (XLC, XLI, XLE, XLY, XLP, XLB, XLK, XLV, XLU, XLRE, XLF)</p>
-<p>✅ Telegram 附件已推送</p></div></div></details></td>
+  <td class="job-name"><details><summary>交易輔助_Excel統一報告</summary><div class="row-out"><div class="md"><p>📊 Excel 報告: ~/美股投資/交易記錄/unified_signals_20261228.xlsx<br>總信號: 0<br>ℹ️  保留現有 Excel (unified_signals_20261228.xlsx, mtime=00:00:32), 不覆寫<br>ℹ️  今日無新信號, 跳過 Telegram 附件推送</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 21-23,0-5 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:30</td>
-  <td class="nowrap" data-label="下次">12-28 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-28 00:30</td>
+  <td class="nowrap" data-label="下次">12-28 01:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_humbled_scannera_盤前gappers" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_Humbled_ScannerA_盤前Gappers</summary><div class="row-out"><div class="md"><p>Premarket Gappers: 0 names. Top:</p></div></div></details></td>
+  <td class="job-name"><details><summary>交易輔助_Humbled_ScannerA_盤前Gappers</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 20 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 20:34</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-28 20:30</td>
 </tr>
 <tr class="job" data-name="交易輔助_humbled_scannerb_tjl_凌晨段" data-status="ok">
@@ -341,7 +457,7 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_Humbled_ScannerB_TJL_凌晨段</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0,30 0-1 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 01:30</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-29 00:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_humbled_scannerb_tjl_晚段" data-status="ok">
@@ -349,7 +465,7 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_Humbled_ScannerB_TJL_晚段</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0,30 22-23 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:30</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-28 22:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_orb_盤中每15分鐘" data-status="ok">
@@ -357,19 +473,19 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_ORB_盤中每15分鐘</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/15 21-22 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 22:45</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-28 21:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_vcp_盤前掃描" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_VCP_盤前掃描</summary><div class="row-out"><div class="md"><p>📊 &lt;b&gt;VCP 變盤 訊號&lt;/b&gt; (2026-12-25 HKT)<br>Trend Template + VCP 形態 | 掃描 30 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+  <td class="job-name"><details><summary>交易輔助_VCP_盤前掃描</summary><div class="row-out"><div class="md"><p>📊 &lt;b&gt;VCP 變盤 訊號&lt;/b&gt; (2026-12-27 HKT)<br>Trend Template + VCP 形態 | 掃描 30 隻<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>📋 &lt;b&gt;VCP setup 列表&lt;/b&gt; (3 隻)<br>&lt;pre&gt;<br>代碼       Trend       當前    Pivot                  收縮序列     量能爆發<br>───────────────────────────────────────────────────────────────<br>AMZN       9/9   274.21   267.00          13.9% → 8.0%      — 否<br>PLTR       9/9   208.16   192.22          18.9% → 9.9%      — 否<br>META       8/9   736.89   647.95         24.3% → 13.8%      — 否<br>&lt;/pre&gt;</p>
 <p>🎯 &lt;b&gt;META 評估 (各 setup)&lt;/b&gt;<br>&lt;code&gt;AMZN&lt;/code&gt;: META ⚠️ AMZN (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6<br>&lt;code&gt;PLTR&lt;/code&gt;: META ⚠️ PLTR (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6<br>&lt;code&gt;META&lt;/code&gt;: META ⚠️ META (vcp): 2/6 NEEDS MORE EDGES |   ❌ E1 |   ❌ E2 |   ❌ E3 |   ❌ E4 |   ✅ E5 |   ✅ E6</p>
 <p>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>💡 &lt;b&gt;VCP 玩法&lt;/b&gt;<br>突破 Pivot 價買入, 止損 = VCP 區間低端<br>VCP = Mark Minervini 核心策略, 歷史勝率 60-70%</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 20 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 20:31</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-28 20:30</td>
 </tr>
 <tr class="job" data-name="交易輔助_watchlistcurated_監控" data-status="ok">
@@ -377,8 +493,8 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_WatchlistCurated_監控</summary><div class="row-out"><div class="md"><p>ℹ No curated watchlist for today</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 20-23,0-4 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:30</td>
-  <td class="nowrap" data-label="下次">12-28 00:00</td>
+  <td class="nowrap" data-label="上次運行">12-28 00:30</td>
+  <td class="nowrap" data-label="下次">12-28 01:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_月度universe更新" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
@@ -392,7 +508,7 @@ td.job-name summary{font-size:15.5px}
 </tr>
 <tr class="job" data-name="交易輔助_板塊rs_sector_rs" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_板塊RS_Sector_RS</summary><div class="row-out"><div class="md"><p>📊 &lt;b&gt;板塊相對強度 報告&lt;/b&gt; (2026-12-25 HKT)<br>基準 SPY: 1週 +3.27% | 4週 +3.62% | 13週 -3.72%<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+  <td class="job-name"><details><summary>交易輔助_板塊RS_Sector_RS</summary><div class="row-out"><div class="md"><p>📊 &lt;b&gt;板塊相對強度 報告&lt;/b&gt; (2026-12-27 HKT)<br>基準 SPY: 1週 +3.27% | 4週 +3.62% | 13週 -3.72%<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 <p>📋 &lt;b&gt;完整排名&lt;/b&gt; (RS Score 降序)<br>&lt;pre&gt;</p>
 <h4 class="md-h1">ETF          板塊     RS   超SPY 1w   超SPY 4w  超SPY 13w</h4>
 <p>───────────────────────────────────────────────────────────<br>1      XLC        通訊服務  +6.63    +3.30%    +8.75%    +8.55%<br>2      XLE          能源  +3.34    +3.21%    -1.00%    +4.45%<br>3     XLRE         房地產  +2.72    -0.10%    +0.37%   +13.47%<br>4      XLY       非必需消費  +1.99    +0.13%    -2.09%   +11.61%<br>5      XLV          醫療  +1.65    -0.79%    -4.42%   +10.46%<br>6      XLU        公用事業  +1.59    -0.16%    -2.61%   +15.21%<br>7      XLP        必需消費  +0.82    -1.12%    -6.21%   +13.29%<br>8      XLF          金融  +0.65    +0.54%    -3.96%    +6.42%<br>9      XLI          工業  +0.48    +0.75%    +0.84%    +3.60%<br>10     XLB          材料  -1.21    +0.18%    -5.71%    +4.41%<br>11     XLK          科技  -2.60    -1.86%    +4.10%   -10.78%<br>&lt;/pre&gt;</p>
@@ -402,7 +518,7 @@ td.job-name summary{font-size:15.5px}
 <p>_基於 IBD/O&#x27;Neil RS Rating 改進算法_</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0 20 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 20:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-28 20:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_盤中監控_上半段" data-status="ok">
@@ -410,7 +526,7 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_盤中監控_上半段</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>*/30 21-23 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:30</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">12-28 21:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_盤中監控_後半段" data-status="ok">
@@ -418,7 +534,7 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_盤中監控_後半段</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0,30 0-3 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 03:30</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">12-29 00:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_盤中監控_收市檢查" data-status="ok">
@@ -426,59 +542,50 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_盤中監控_收市檢查</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0 4 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 04:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-29 04:00</td>
 </tr>
 <tr class="job" data-name="交易輔助_盤前掃描" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_盤前掃描</summary><div class="row-out"><div class="md"><p>📊 <strong>盤前掃描</strong> (2026-12-25 HKT)<br>掃描 499 隻股, 找到 <strong>9</strong> 個 setup<br>━━━━━━━━━━━━━━━</p>
+  <td class="job-name"><details><summary>交易輔助_盤前掃描</summary><div class="row-out"><div class="md"><p>📊 <strong>盤前掃描</strong> (2026-12-27 HKT)<br>掃描 499 隻股, 找到 <strong>9</strong> 個 setup<br>━━━━━━━━━━━━━━━</p>
 <p><strong>1. 🔄 NCLH</strong> — 趨勢回調 (分數 0.78)<br><code>當前 $18.45</code><br><code>Trigger $19.69 | Stop $18.21 | Target $22.65</code><br><code>R:R 1:2.0 | 3189 股 (≈$62,791, 風險 2.0%)</code><br>RSI 52.1 · 量 0.39x · 50DMA 斜率 2.03%</p>
-<p><strong>NCLH｜趨勢回調（20/50DMA）</strong></p>
-<ul><li><strong>買點邏輯</strong>：50DMA 斜率仍向上，股價貼著 20DMA 窄幅回踩卻未破趨勢結構，RSI 中性代表這是換手而非動能崩壞，是強勢股拉回後的健康回檔。</li><li><strong>進場執行</strong>：等突破觸發價、且<strong>量能明顯放大</strong>才進場；目前量能只有均量約 0.39 倍，若突破時沒有放量配合，就視為假突破，直接放棄，不追價。</li><li><strong>失效條件</strong>：收盤跌破止損價即無條件出場，不攤平、不往下加碼；進場前先依帳戶風險上限鎖定倉位規模。</li><li><strong>大師原則</strong>：Livermore 說「只在關鍵點位出手」，這筆交易的關鍵點就是那個觸發價；沒到價、沒放量，就不是他的交易。</li><li><strong>機率思維</strong>：1:2 的風險報酬比加上明確止損，單筆勝負不重要，重要的是長期重複執行同一套條件。</li></ul>
+<p><strong>買點邏輯</strong>：NCLH 中期趨勢強勁上揚，目前回測短期均線且成交量大幅萎縮，顯示浮額已洗淨、賣壓枯竭，屬於標準的強勢股健康回調。<br><strong>進場執行</strong>：切勿急著左側摸底，耐心等待價格突破上方關鍵壓力、確認多頭動能重啟後，再依既定風控倉位果斷順勢建倉並上看波段目標。<br><strong>風險與失效</strong>：最大風險在於反彈無量或大盤拖累；一旦跌破本次回調低點支撐即宣告多頭結構破壞，必須無條件執行止損，絕不凹單。<br><strong>大師心法</strong>：正如 Livermore 強調「別預測市場，只在關鍵點確認阻力最小的方向時出手」，耐心等訊號確認、錯了立刻認賠，讓盈虧比替你賺錢。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>2. 🔄 DLTR</strong> — 趨勢回調 (分數 0.769)<br><code>當前 $147.31</code><br><code>Trigger $152.34 | Stop $142.26 | Target $172.5</code><br><code>R:R 1:2.0 | 468 股 (≈$71,295, 風險 1.999%)</code><br>RSI 53.1 · 量 0.36x · 50DMA 斜率 2.13%</p>
-<p>(1) 50DMA 斜率向上、股價貼近 20DMA 且 RSI 中性，屬強勢股健康回踩，等突破確認再進場，不猜底。<br>(2) 突破觸發價且量能放大即進場，量能未配合則觀望，不追價。<br>(3) 跌破止損價代表回踩結構失效，果斷出場，不攤平、不凹單。<br>(4) Livermore：只買強勢股、順勢而為，錯了就認錯——這筆 R:R 1:2、風險控在 2% 內，用機率思考，不執著單筆。</p>
+<p><strong>買點邏輯</strong>：中期均線斜率強勁向上，股價精準回踩短期均線且量能極度萎縮，顯示浮額洗淨、賣壓枯竭，RSI 處於健康中軸，是標準強勢股的蓄勢格局。<br><strong>進場執行</strong>：切忌左側盲目摸底，耐心等待股價有效突破上方關鍵觸發點、確認買盤重掌主導權後，再按既定風險額度順勢進場，博弈具優勢的風險報酬比。<br><strong>止損條件</strong>：一旦股價跌破下檔支撐防線，代表短期均線防守失敗、回調演變為技術破位，多頭結構徹底失效，必須毫不猶豫立刻止損離場。<br><strong>核心風險</strong>：當前最大風險在於低量環境下缺乏主動買盤推升，進而引發突破失敗或陷入橫盤磨損。<br><strong>大師心法</strong>：呼應 O&#x27;Neil 強調的趨勢與量能共振原則——只在強勢股量縮回調、動能重新點火的瞬間出手，絕不在結構走壞後心存僥倖。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>3. 🔄 MGM</strong> — 趨勢回調 (分數 0.627)<br><code>當前 $33.26</code><br><code>Trigger $34.47 | Stop $32.51 | Target $38.38</code><br><code>R:R 1:2.0 | 2408 股 (≈$83,004, 風險 2.0%)</code><br>RSI 51.3 · 量 0.67x · 50DMA 斜率 1.16%</p>
-<p>MGM 回踩 20DMA 僅 -0.36%、50DMA 斜率向上 1.16%，強勢股健康整理、趨勢未破，是典型順勢回調買點。突破觸發價後進場，量能需放大至 1.5x 以上確認動能，否則觀望。止損設於跌破 50DMA 且收盤確認，代表趨勢結構失效即離場。O&#x27;Neil 原則：只買趨勢向上、量能配合的領導股，回調是上車機會而非警訊。RSI 51 中性、量能 0.67x 偏弱，等突破放量再動手，不追不搶。</p>
+<p><strong>買點邏輯：</strong> 中期趨勢均線穩定上揚，股價以量縮姿態精準回踩短期均線支撐，動能指標同步冷卻至中性健康區，顯示籌碼沉澱良好、賣壓枯竭。<br><strong>進場執行：</strong> 嚴守右側紀律，待股價明確轉強並突破整理區間上緣（最好伴隨量能放大）再順勢進場，切忌在確認前提前左側猜底。<br><strong>風險與失效：</strong> 主要風險為量能不足導致的假突破；一旦股價反向跌破近期回調低點、有效失守均線支撐，即宣告多頭節奏破壞，必須無條件執行止損。<br><strong>大師原則：</strong> 貫徹 O&#x27;Neil 的動能交易精髓——在上升趨勢的「量縮整理」中耐心潛伏，只在趨勢與買盤動能重新共振的瞬間果斷出手，並嚴控下檔風險。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>4. 🔄 STE</strong> — 趨勢回調 (分數 0.614)<br><code>當前 $252.4</code><br><code>Trigger $255.49 | Stop $244.69 | Target $277.1</code><br><code>R:R 1:2.0 | 437 股 (≈$111,649, 風險 2.0%)</code><br>RSI 52.7 · 量 0.51x · 50DMA 斜率 1.42%</p>
-<p><strong>STE 趨勢回調買點</strong></p>
-<ol><li><strong>為何是買點</strong>:50DMA 斜率穩定向上(五日 +1.4%),股價貼近 20DMA 而未破線,回調期間量能萎縮到 0.51 倍——這是強勢股洗盤而非派貨,RSI 回落至中性區,意味著超買壓力已釋放、上攻空間重新打開。</li></ol>
-<ol><li><strong>觸發後動作</strong>:突破觸發價同時收復 20DMA 才進場,並要求當日量能放大至均量 1.5 倍以上;若突破伴隨縮量,視為誘多不追。進場後掛好止損單再離開螢幕。</li></ol>
-<ol><li><strong>失效條件</strong>:收盤跌破 50DMA 下緣即認錯出場,不討論、不等反彈。屆時趨勢斜率轉平,setup 的前提及理由已經消失——這不是「小虧損」,而是「訊號作廢」。</li></ol>
-<ol><li><strong>大師原則</strong>:Livermore 的關鍵點法則——只在上攻確認的那一刻買進,錯了立刻認錯,絕不攤平。本倉位以帳戶 2% 為上限(Schwager 風險法則),正是為了讓單筆判斷失誤不影響下一次出手。</li></ol>
-<ol><li><strong>管理</strong>:日成交額偏薄,以限價單分批執行避免滑價;觸及目標前先減碼一半鎖定獲利,Taleb 的原則——下檔已用止損封死,就讓上檔自由奔跑。</li></ol>
+<p>STE 中期均線穩健上揚，股價縮量回踩短期均線且動能指標健康修正，顯示籌碼沉澱良好、賣壓近乎枯竭，屬典型的強勢股回調買點。<br>切忌在整理區間提前摸底，務必耐心等待價格向上突破觸發區間、確認買盤重新主導後，再依既定倉位果斷進場。<br>潛在風險在於該股日成交額偏溫和，盤中需防範滑價，且若突破時未能伴隨量能放大，極易演變為假突破並消耗時間成本。<br>一旦股價失守中期均線下方防線，即代表這波上升結構正式失效，必須無條件執行技術性止損，絕不向下攤平。<br>謹記 Schwager 的交易鐵律：嚴控單筆帳戶風險上限並只出手於具優勢風報比的機會，守住下檔，獲利自然水到渠成。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>5. 🔄 AWK</strong> — 趨勢回調 (分數 0.6)<br><code>當前 $153.79</code><br><code>Trigger $155.73 | Stop $150.07 | Target $167.05</code><br><code>R:R 1:2.0 | 833 股 (≈$129,723, 風險 1.998%)</code><br>RSI 53.1 · 量 0.3x · 50DMA 斜率 1.64%</p>
-<p>AWK 站穩 50DMA 上方且均線斜率向上，回踩 20DMA 僅小幅拉回，RSI 中性未過熱，屬強勢股健康回調的標準進場結構。<br>突破觸發價即進場，量能需放大至 1.5 倍以上確認動能，否則觀望不追。<br>跌破止損價代表回調結構失敗、50DMA 支撐失守，無條件出場不辯解。<br>Livermore：只買強勢股、順勢而為，錯了就砍——這筆 R:R 2:1、風險控在 2% 內，符合機率思維。</p>
+<p><strong>買點邏輯</strong>：AWK 中期均線穩步上揚，股價回踩 20 日線時量能急凍、RSI 修正至健康中性區，顯示籌碼沉澱且賣壓枯竭，是標準的強勢股趨勢回調。<br><strong>突破執行</strong>：目前股價尚未表態且整體交投偏清淡，切忌提前左側接刀，務必等待帶量突破上方觸發區、確認多頭動能重啟後再進場，順勢博取兩倍風險報酬比。<br><strong>風險與失效</strong>：最大風險在於量能不足導致假回調或整理失敗；一旦跌破下方支撐並威脅 50 日均線趨勢結構，代表多頭慣性失效，必須果斷執行止損絕不攤平。<br><strong>大師心法</strong>：正如 O&#x27;Neil 所強調的動能與量價原則，強勢股的極致量縮代表洗盤尾聲，但真正值得投入資金的，永遠是放量轉強確認主力歸隊的那一刻。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>6. 🔄 CMG</strong> — 趨勢回調 (分數 0.538)<br><code>當前 $37.17</code><br><code>Trigger $37.68 | Stop $35.1 | Target $42.82</code><br><code>R:R 1:2.0 | 1829 股 (≈$68,917, 風險 1.999%)</code><br>RSI 52.4 · 量 0.26x · 50DMA 斜率 1.59%</p>
-<p>CMG 為強勢股回踩 20DMA 的趨勢回調買點，50DMA 斜率向上、RSI 中性偏多，回調未破關鍵均線，屬 Livermore 所言「順勢而為、只買強勢股」的典型進場結構。<br>突破觸發價即進場，量能需放大確認（目前量能倍數僅 0.26x，屬縮量回踩，突破日必須補量）。<br>止損設於跌破 50DMA 下方，一旦收盤失守即無條件出場，不戀戰。<br>風險報酬比 1:2、帳戶風險控在 2% 內，符合 Schwager 的風險法則——先控下檔，再談上檔。<br>失效條件：跌破 50DMA 且斜率轉平或下彎，代表趨勢結構破壞，立即離場。</p>
+<p><strong>買點解讀</strong>：CMG 中期趨勢強勁向上，近期回踩短期均線時量能急劇萎縮，顯示籌碼沉澱良好、賣壓已近枯竭，搭配健康的中性動能指標，屬於標準的強勢股回調蓄勢格局。<br><strong>進場紀律</strong>：切忌提前左側摸底，耐心等待股價向上突破觸發點、確認買盤動能重新點火後順勢進場，若突破時伴隨量能放大將更具勝算。<br><strong>失效條件</strong>：一旦股價跌破本次回調的關鍵支撐區並威脅中期趨勢防線，代表洗盤失敗且多頭結構已遭破壞，必須無條件執行止損、絕不戀戰。<br><strong>大師心法</strong>：這完美契合 O&#x27;Neil「縮量整理、帶量轉強」的動能交易精髓；嚴守既定的倉位控管與風險報酬比，讓趨勢與機率站在你這邊。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>7. 🔄 ABNB</strong> — 趨勢回調 (分數 0.498)<br><code>當前 $184.62</code><br><code>Trigger $187.92 | Stop $177.67 | Target $208.4</code><br><code>R:R 1:2.0 | 460 股 (≈$86,443, 風險 1.998%)</code><br>RSI 53.8 · 量 0.23x · 50DMA 斜率 1.1%</p>
-<p><strong>ABNB｜趨勢回調（強勢股回踩 20/50DMA）交易摘要</strong></p>
-<ol><li><strong>為什麼買</strong>：50DMA 仍向上（5 日斜率正），股價貼近 20DMA 並未跌破，RSI 53.8 屬中性偏強，這顯示趨勢尚未被破壞，並非追高；這是在強勢股回檔時買進。</li></ol>
-<p>[敏感行已遮蔽]</p>
-<ol><li><strong>止損條件</strong>：一旦跌破止損價，代表股價回到 50DMA 以下且回檔結構失效，就無條件出場，不補倉、不移動止損。</li><li><strong>目標與管理</strong>：朝目標價 208.4 推進，獲利到 R:R 1:2 時減碼一半，或將止損移到成本價，讓剩下的倉位成本降至零。</li><li><strong>大師原則</strong>：Livermore 說「順勢而為，錯了立刻認錯」——問題不在於判斷對不對，而是在錯的時候只虧 2%，這才是這筆交易能做下去的原因。</li></ol>
+<p>ABNB 中期趨勢向上，目前股價緊貼月線整理且量能極度萎縮，顯示浮額清洗完畢、動能指標亦修正至健康區間，是標準的強勢股回調買點。<br>切忌左側提前猜底，務必等待股價突破短期壓力、確認買盤回流後再順勢切入，並依計畫持有以博取上檔趨勢利潤。<br>主要風險在於當前低迷量能若無法於突破時有效放大，容易演變為假突破；一旦反手跌破上揚中的季線支撐，即代表多頭結構失效，須無條件執行止損。<br>這筆佈局呼應 O&#x27;Neil 的動能與量價原則：縮量回踩是籌碼沉澱的訊號，唯有等價格與量能同步轉強再扣板機，才能在嚴控下檔的前提下捕捉主升段。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>8. 🔄 VMC</strong> — 趨勢回調 (分數 0.461)<br><code>當前 $286.24</code><br><code>Trigger $288.8 | Stop $274.28 | Target $317.83</code><br><code>R:R 1:2.0 | 325 股 (≈$93,860, 風險 2.0%)</code><br>RSI 54.7 · 量 0.35x · 50DMA 斜率 1.34%</p>
-<p>VMC 站穩 20DMA 上方、50DMA 斜率向上，趨勢結構完整，回踩不破是強勢股續攻的標準買點。突破觸發價後進場，量能需放大至 1.5 倍以上確認動能，否則觀望。跌破止損即認錯出場，50DMA 失守代表趨勢翻轉，不留戀。Livermore：只買強勢股，順勢而為，錯了就砍。倉位控在帳戶風險 2%，R:R 1:2 達標才動手。</p>
+<p>VMC 中期均線斜率強勁，股價在極度縮量下緊貼短期均線整理，顯示賣壓枯竭、籌碼鎖定良好，是標準的多頭趨勢回調買點。<br>切忌提前抄底，靜待價格向上突破整理區間、確認動能重啟後再果斷進場，並嚴格控管單筆帳戶風險以博取倍數報酬。<br>主要風險在於買盤後繼無力導致假突破；一旦跌破中期均線下方防守區，代表多頭結構破壞、設定失效，必須無條件止損出場。<br>正如 O&#x27;Neil 強調的趨勢與量能共振原則：在窒息量回踩時保持耐心，只在強勢動能再次點火的瞬間順勢出手。</p>
 <p>━━━━━━━━━━━━━━━</p>
 <p><strong>9. 🔄 DG</strong> — 趨勢回調 (分數 0.323)<br><code>當前 $139.51</code><br><code>Trigger $144.5 | Stop $136.47 | Target $160.55</code><br><code>R:R 1:2.0 | 587 股 (≈$84,822, 風險 1.997%)</code><br>RSI 54.8 · 量 0.3x · 50DMA 斜率 1.01%</p>
-<p><strong>為何是買點:</strong> 50DMA 斜率持續向上、回踩時量能萎縮到極低,這是「惜售型」健康回調而非出貨,R</p><p class="trunc">…（上為節錄）</p></div></div></details></td>
+<p><strong>買點解讀</strong>：DG 中期均線斜率穩健向上，股價緊貼短</p><p class="trunc">…（上為節錄）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 20 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 20:31</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-28 20:30</td>
 </tr>
 <tr class="job" data-name="交易輔助_盤後復盤" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_盤後復盤</summary><div class="row-out"><div class="md"><p>📊 <strong>盤後復盤</strong> (2026-12-26)</p>
+  <td class="job-name"><details><summary>交易輔助_盤後復盤</summary><div class="row-out"><div class="md"><p>📊 <strong>盤後復盤</strong> (2026-12-27)</p>
 <p>今日無任何 scanner 給出信號, 無需復盤。</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 5 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 05:30</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">12-29 05:30</td>
 </tr>
 <tr class="job" data-name="交易輔助_策略d_8ema中午swing" data-status="ok">
@@ -486,27 +593,30 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>交易輔助_策略D_8EMA中午Swing</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 0 * * 2-6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 00:30</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">12-29 00:30</td>
 </tr>
 <tr class="job" data-name="交易輔助_週六深度復盤" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>交易輔助_週六深度復盤</summary><div class="row-out"><div class="md"><p>📈 <strong>週六深度復盤</strong> (2026-12-26 HKT)<br>━━━━━━━━━━━━━━━</p>
-<p><strong>30 天統計</strong><br>總 setup: 40<br>勝率: 2/7 = 29% (含同日雙觸保守當輸)<br>累計 R: 4.69<br>平均 R: 0.12</p>
-<p><strong>分策略表現</strong><br>C: 勝率 0%, 平均 R -0.12<br>F: 勝率 29%, 平均 R 0.15</p>
+  <td class="job-name"><details><summary>交易輔助_週六深度復盤</summary><div class="row-out"><div class="md"><p>📈 <strong>週六深度復盤</strong> (2026-12-27 HKT)<br>━━━━━━━━━━━━━━━</p>
+<p><strong>30 天統計</strong><br>總 setup: 13<br>勝率: 0/1 = 0% (含同日雙觸保守當輸)<br>累計 R: 1.64<br>平均 R: 0.13</p>
+<p><strong>分策略表現</strong><br>F: 勝率 0%, 平均 R 0.13</p>
 <p>━━━━━━━━━━━━━━━<br><strong>🧠 LLM 策略分析</strong></p>
 <h5 class="md-h2">1. 表現診斷</h5>
-<ul><li><strong>F 策略（動能突破）是唯一有正向期望值的來源；C 策略目前沒有交易樣本，且整體處於虧損狀態</strong>：30 天內，F 有 35 筆 setup、7 筆結算，avg_r 為 +0.151；C 有 5 筆 setup、0 筆勝、0 筆負，avg_r 為 -0.118，代表其持倉全為浮虧（unrealized loss）。在沒有已結算交易樣本的情況下，C 不能判定好壞，只能視為「疑似進場後走勢與預期相反」，應停止加碼並觀察。</li><li><strong>止損太緊、目標太遠？無法判斷；MAE/MFE 樣本為空</strong>：30 天 MAE/MFE 分布是 <code>[]</code>，完全沒有可用來檢查深度回撤或最大有利幅度的資料。因此任何「止損從 2.0x ATR 放寬到 2.5x」或「目標縮近」的建議，都只是憑主觀看法，不是依據資料。</li></ul>
-<p>[敏感行已遮蔽]</p>
-<ul><li><strong>指標口徑要先釐清</strong>：<code>avg_r = total_r / total_setups</code>，也就是分母包含 open 與 not_triggered 的 setup。以 90 天實算：<code>10.4 / 228 = 0.0456</code> ✓。所以 0.0456 不是每筆交易的期望值，真正的已結算每筆期望值為 <strong>10.4 / 54 ≈ +0.19R</strong>。另外，30 天中 2 筆獲利、5 筆虧損，total_r 為 4.69，反推平均獲利約 +4.85R，這遠高於 1:2 下限；我要嗎認為是移動停利，要嗎認為 R 計算包含了未平倉的浮動盈虧。請先確認這點，否則所有 R 統計都不可信。</li><li><strong>90 天實際表現為 18 勝、36 負、5 ambiguous</strong>：勝率 33.3%，平均獲利 ≈2.58R，平均虧損 ≈1.0R；正好卡在 1:2 的損益兩</li></ul>
-<p>━━━━━━━━━━━━━━━<br>_完整提案: <code>~/.hermes/scripts/trading_assistant/data/weekly_review_2026-12-26.md</code>_<br>_⚠️ 若決定採納參數調整, 請手動編輯 <code>~/.hermes/scripts/trading_assistant/config/strategy_params.yaml</code></p>
+<ul><li><strong>策略歸因無法判斷</strong>：近 30 天分策略統計僅顯示代號 <code>&quot;F&quot;</code>，無法對應 <code>momentum_breakout</code> 與 <code>trend_pullback</code>，因此無從評估哪個策略表現較佳或較差。</li><li><strong>樣本量嚴重不足</strong>：近 7 天為 0 筆訊號、近 30 天僅 <strong>1 筆</strong>已結算交易（0 勝 1 負），完全不足以作為調整參數的統計依據。</li><li><strong>MAE/MFE 數據缺失</strong>：30 天 MAE/MFE 列表為空（<code>[]</code>），無法判斷 2.0x ATR 止損是否過緊、目標是否過遠，或入場時機有無偏差。</li><li><strong>中期勝率處於損益兩平邊緣</strong>：近 90 天已明確結算為 16 勝 33 負（勝率 32.7%），在 1:2.0 R:R 下略低於 33.3% 損益兩平點，但整體仍維持微幅正期望（Total R +5.89R）。</li><li><strong>數據追蹤疑有異常</strong>：近 90 天高達 122 筆（近 60%）仍處於 <code>open_trades</code>，且近 30 天 0 勝 1 負卻有 +1.64R（推測計入了未實現浮盈）；建議優先排查平倉追蹤機制與是否缺乏時間止損，再評估策略本身。</li></ul>
+<h5 class="md-h2">2. 參數調整建議</h5>
+<p><strong>本週不建議改動，保持原參數。</strong></p>
+<ul><li><strong>維持現狀理由</strong>：<ul><li>近 30 天僅 1 筆已結算交易，對單一虧損或短期訊號沉寂做參數微調屬於典型的過度擬合（Overfitting）。</li><li>缺少 MAE/MFE 分布與各策略獨立績效，現在調整 ATR 止損倍數、RSI 區間或量能門檻都形同盲調。</li></ul></li><li><strong>下一週期前建議優先處理（非參數面）</strong>：檢查系統的策略標籤映射（為何僅出現 <code>&quot;F&quot;</code>）、修復 MAE/MFE 寫入邏輯，並確認 90 天內 122 筆 <code>open_trades</code> 未結算是真實持倉還是回測／紀錄未正確觸發結算。</li></ul>
+<h5 class="md-h2">3. 心理面提醒</h5>
+<p>引用 <strong>Nassim Taleb（納西姆·塔雷伯）</strong> 的核心哲學：交易者最大的敵人往往不是市場，而是將「雜訊誤認為訊號」，並陷入「天真干預主義（Naive Interventionism）」。在樣本不足且儀表板數據尚不完整時，按兵不動、先校準測量工具而非頻繁修改規則，才是保護系統長期穩健性的專業做法。</p>
+<p>━━━━━━━━━━━━━━━<br>_完整提案: <code>~/.hermes/scripts/trading_assistant/data/weekly_review_2026-12-27.md</code>_<br>_⚠️ 若決定採納參數調整, 請手動編輯 <code>~/.hermes/scripts/trading_assistant/config/strategy_params.yaml</code></p>
 <p>━━━━━━━━━━━━━━━<br><strong>📋 本週待辦清單</strong> (persistent across reviews)</p>
 <p>🔍 <strong>IBKR reconciliation (2026-08-28 待辦)</strong>: 截圖 NLV +18.86% ≠ TQQQ +3.49%, 大概率是 8/27 全天累計未 reset 或 hidden positions. 用戶收市後查 IBKR Activity / Positions 全倉或拉 Statement 確認.</p>
 <p>[敏感行已遮蔽]</p>
 <p>[敏感行已遮蔽]</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>0 9 * * 6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 09:01</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
   <td class="nowrap" data-label="下次">01-02 09:00</td>
 </tr>
 <tr class="job" data-name="持倉價格警報 (盤前1h + 盤中)" data-status="off">
@@ -519,26 +629,15 @@ td.job-name summary{font-size:15.5px}
 </tr>
 <tr class="job" data-name="每日活躍美股top5掃描" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>每日活躍美股Top5掃描</summary><div class="row-out"><div class="md"><p>🚀 <strong>每日活躍美股 Top 5 即時掃描</strong> (2026-12-25 HKT)<br>掃描 23 隻活躍股，推薦 <strong>Top 5</strong><br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p><strong>1. 💎 AMZN</strong> — 評分 62.8<br><code>當前 $274.21 (+0.35%) | 量能 0.35x</code><br><code>RSI 72.0 | 20DMA $260 | 50DMA $258</code><br><code>52W距離 -0.5% | Fwd PE 25.084734</code></p>
-<p>_LLM 分析生成中..._<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p><strong>2. 💎 AVGO</strong> — 評分 62.3<br><code>當前 $398.38 (-0.32%) | 量能 0.29x</code><br><code>RSI 82.6 | 20DMA $350 | 50DMA $338</code><br><code>52W距離 -1.1% | Fwd PE 12.930826</code></p>
-<p>_LLM 分析生成中..._<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p><strong>3. ⚠️ PLTR</strong> — 評分 58.2<br><code>當前 $208.16 (+0.16%) | 量能 0.40x</code><br><code>RSI 75.8 | 20DMA $187 | 50DMA $181</code><br><code>52W距離 -2.2% | Fwd PE 81.11763</code></p>
-<p>_LLM 分析生成中..._<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p><strong>4. ⚠️ AAPL</strong> — 評分 55.4<br><code>當前 $345.67 (+0.95%) | 量能 0.30x</code><br><code>RSI 49.8 | 20DMA $343 | 50DMA $346</code><br><code>52W距離 -4.2% | Fwd PE 32.69384</code></p>
-<p>_LLM 分析生成中..._<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p><strong>5. ⚠️ TSLA</strong> — 評分 53.3<br><code>當前 $393.52 (-0.13%) | 量能 0.41x</code><br><code>RSI 42.8 | 20DMA $385 | 50DMA $383</code><br><code>52W距離 -8.6% | Fwd PE 181.76527</code></p>
-<p>_LLM 分析生成中..._<br>━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
-<p>_分析基於七書理論框架 | 不構成投資建議_<br>_檔案已存檔至 ~/美股投資/市場分析/_</p></div></div></details></td>
+  <td class="job-name"><details><summary>每日活躍美股Top5掃描</summary><div class="row-out"><div class="md"><p>📅 今日美股休市，無掃描。</p></div></div></details></td>
   <td class="hide-m">交易掃描</td>
   <td class="hide-m"><code>30 22 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 22:31</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">12-28 22:30</td>
 </tr>
 <tr class="job" data-name="hard penny market 週度檢查" data-status="ok">
   <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>Hard Penny Market 週度檢查</summary><div class="row-out"><div class="md"><p>📊 <strong>Hard Penny Market 週度檢查</strong><br>_2026-12-26 07:00 HKT_</p>
+  <td class="job-name"><details><summary>Hard Penny Market 週度檢查</summary><div class="row-out"><div class="md"><p>📊 <strong>Hard Penny Market 週度檢查</strong><br>_2026-12-27 17:57 HKT_</p>
 <p><strong>📈 主要指數狀態</strong></p>
 <ul><li>S&amp;P 500: 7430.93 | 50DMA偏離 +0.3% | ATR×0.3 🟢</li></ul>
 <p>趨勢: 200DMA 之上 🟢</p>
@@ -551,7 +650,7 @@ td.job-name summary{font-size:15.5px}
 <p>⚠️ 僅供參考，不構成投資建議</p></div></div></details></td>
   <td class="hide-m">KOL／專題監控</td>
   <td class="hide-m"><code>0 7 * * 6</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 07:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:57</td>
   <td class="nowrap" data-label="下次">01-02 07:00</td>
 </tr>
 <tr class="job" data-name="茄利略cup_新影片監控" data-status="ok">
@@ -559,48 +658,52 @@ td.job-name summary{font-size:15.5px}
   <td class="job-name"><details><summary>茄利略CUP_新影片監控</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">KOL／專題監控</td>
   <td class="hide-m"><code>0 */6 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-27 00:00</td>
-  <td class="nowrap" data-label="下次">12-27 06:00</td>
+  <td class="nowrap" data-label="上次運行">12-28 00:00</td>
+  <td class="nowrap" data-label="下次">12-28 06:00</td>
 </tr>
-<tr class="job" data-name="cron jobs 自動備份至 gitea" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>Cron Jobs 自動備份至 Gitea</summary><div class="row-out"><div class="md"><p>⚠️  Local backup committed, Gitea push FAILED after retries: 39 jobs<br>Host may be down. Local backup preserved in ~/backup-repos/jason-investment-agent-code/cron_backup</p></div></div></details></td>
+<tr class="job" data-name="cron jobs 自動備份至 gitea" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>Cron Jobs 自動備份至 Gitea</summary><div class="row-out"><div class="err-msg">Script exited with code 127
+stderr:
+/home/jasonckfan/.hermes/scripts/backup_cron_jobs.sh: line 69: git: command not found</div><div class="md"><p>Script exited with code 127<br>stderr:<br>~/.hermes/scripts/backup_cron_jobs.sh: line 69: git: command not found</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>0 9 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 09:01</td>
-  <td class="nowrap" data-label="下次">12-27 09:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
+  <td class="nowrap" data-label="下次">12-28 09:00</td>
 </tr>
-<tr class="job" data-name="dashboard 每日重生 + push gitea" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>Dashboard 每日重生 + Push Gitea</summary><div class="row-out"><div class="md"><p>[2026-12-25 23:35:43 CST] Start dashboard regen<br>⚠️  push attempt 1/4 failed (rc=128), retrying in 10s...<br>⚠️  push attempt 2/4 failed (rc=128), retrying in 20s...<br>⚠️  push attempt 3/4 failed (rc=128), retrying in 40s...<br>[2026-12-25 23:36:54 CST] ⚠️ Dashboard regenerated + committed, but Gitea push FAILED<br>Local commit preserved in ~/backup-repos/jason-investment-agent-code. Gitea host may be down.</p></div></div></details></td>
+<tr class="job" data-name="dashboard 每日重生 + push gitea" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>Dashboard 每日重生 + Push Gitea</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div><div class="md"><p>Script exited with code 127<br>stderr:<br>~/.hermes/scripts/regen_dashboard.sh: line 28: git: command not found<br>stdout:<br>[2026-12-27 17:59:48 CST] Start dashboard regen</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>35 23 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:36</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-28 23:35</td>
 </tr>
-<tr class="job" data-name="funnel-analyzer-daily" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>funnel-analyzer-daily</summary><div class="row-out"><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
+<tr class="job" data-name="funnel-analyzer-daily" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>funnel-analyzer-daily</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker dispatch failed: cron external worker exited before ownership acknowledgement (exit 1); worker stderr: Failed to start transient scope unit: Transaction for hermes-worker-cron-de5c6acb19f4-exec-37a693a23ee3475fbd9e953882c01b3e.scope/start is destructive (exit.target has &#x27;sta</div><div class="md"><p class="md-empty">（今次運行無輸出）</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>30 23 * * 1-5</code></td>
-  <td class="nowrap" data-label="上次運行">12-25 23:31</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:59</td>
   <td class="nowrap" data-label="下次">12-28 23:30</td>
 </tr>
-<tr class="job" data-name="投資助理_本地git備份" data-status="ok">
-  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
-  <td class="job-name"><details><summary>投資助理_本地Git備份</summary><div class="row-out"><div class="md"><p>Investment backup OK: changed=yes remote=failed head=2152a304</p></div></div></details></td>
+<tr class="job" data-name="投資助理_本地git備份" data-status="err">
+  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
+  <td class="job-name"><details><summary>投資助理_本地Git備份</summary><div class="row-out"><div class="err-msg">Script exited with code 127
+stderr:
+/home/jasonckfan/.hermes/scripts/backup_investment_agent_git.sh: line 24: git: command not found</div><div class="md"><p>Script exited with code 127<br>stderr:<br>~/.hermes/scripts/backup_investment_agent_git.sh: line 24: git: command not found</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>15 9 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 09:16</td>
-  <td class="nowrap" data-label="下次">12-27 09:15</td>
+  <td class="nowrap" data-label="上次運行">12-27 17:58</td>
+  <td class="nowrap" data-label="下次">12-28 09:15</td>
 </tr>
-<tr class="job" data-name="每日工作報告" data-status="err">
-  <td data-label="狀態"><span class="dot err"></span> 出錯</td>
-  <td class="job-name"><details><summary>每日工作報告</summary><div class="row-out"><div class="err-msg">Restart-safe cron worker exited with status -15 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown.; worker stderr: &lt;frozen runpy&gt;:130: RuntimeWarning: &#x27;cron.scheduler&#x27; found in sys.modules after import of package &#x27;cron&#x27;, but prior to executi</div><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
+<tr class="job" data-name="每日工作報告" data-status="ok">
+  <td data-label="狀態"><span class="dot ok"></span> 正常</td>
+  <td class="job-name"><details><summary>每日工作報告</summary><div class="row-out"><div class="md"><p class="md-empty">（此輸出以任務指令為主，暫無報告內容）</p></div></div></details></td>
   <td class="hide-m">系統維護</td>
   <td class="hide-m"><code>0 23 * * *</code></td>
-  <td class="nowrap" data-label="上次運行">12-26 23:28</td>
-  <td class="nowrap" data-label="下次">12-27 23:00</td>
+  <td class="nowrap" data-label="上次運行">12-27 23:09</td>
+  <td class="nowrap" data-label="下次">12-28 23:00</td>
 </tr>
 </tbody></table></div></section>
 </main>
